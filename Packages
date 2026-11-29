@@ -21227,24 +21227,6 @@ Name: 抖音插件收纳
 Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/DYStorage/js.json
 
 Package: com.xuuz.douyinhelper
-Version: 2.3-0
-Architecture: iphoneos-arm64
-Maintainer: XUUᶻ
-Installed-Size: 17808
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/抖音助手_2.3-0_无根.deb
-Size: 6875944
-MD5sum: 6fc4e456f8130c1bea5e0da573bb6130
-SHA1: 2f400f8fec5ac477e8b4add030887aa166c8b313
-SHA256: 200daf25ece13ba27aecbc211802a541ad50a42ca655d6c139d3a86917c78723
-Section: Tweaks
-Priority: optional
-Homepage: https://tc.uddz.cc/xuuz
-Description: 三指长按/设置页面/长按视频/聊天界面➕菜单 调出！
-Author: XUUᶻ
-Name: 抖音助手
-
-Package: com.xuuz.douyinhelper
 Version: 2.3-2
 Architecture: iphoneos-arm64
 Maintainer: XUUᶻ
@@ -21650,21 +21632,6 @@ Author: Junhong
 Name: 红果净化
 
 Package: hongguofn
-Version: 2.2.11
-Architecture: iphoneos-arm64
-Maintainer: Junhong
-Installed-Size: 15776
-Filename: debs/红果净化_2.2.11_arm64.deb
-Size: 8015626
-MD5sum: 6b38a59c7a88d5a8a55e810dac09e053
-SHA1: d0f9232c92fc63d610d601b08c0c12e3e9b9705e
-SHA256: ca6ac9d3e25093fa5b2acf356b000209df2511b884db76363cc609ff9ed3c0f1
-Section: Tweaks
-Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
-Author: Junhong
-Name: 红果净化
-
-Package: hongguofn
 Version: 2.2.12
 Architecture: iphoneos-arm64
 Maintainer: Junhong
@@ -21689,21 +21656,6 @@ Size: 8030248
 MD5sum: 986285107093898db84f104deb4a36a0
 SHA1: 7a06017b6f99b527f157de462f70477f2e336f6e
 SHA256: 20b88d29f477bd9eae7fc74219cf919787502ee1a5533f0c7e5b0b2ab9be3f62
-Section: Tweaks
-Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
-Author: Junhong
-Name: 红果净化 (Roothide)
-
-Package: hongguofn.roothide
-Version: 2.2.11
-Architecture: iphoneos-arm64e
-Maintainer: Junhong
-Installed-Size: 15984
-Filename: debs/红果净化_2.2.11_arm64e.deb
-Size: 8099482
-MD5sum: 821e0ce5a3c0addb7eb99bdae5152454
-SHA1: bfb8588025eb4c2579c65d6709dd7bec901d6fea
-SHA256: 9d06f95e28b5f208472c14be4dc283baa5c200902a127b63d8ed9d6d79150658
 Section: Tweaks
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
