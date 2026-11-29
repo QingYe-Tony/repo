@@ -21867,40 +21867,6 @@ Author: Junhong
 Name: 虚拟权限 · Fake Permission
 
 Package: im.mjh.fakeperm
-Version: 9.0.0
-Architecture: iphoneos-arm64
-Maintainer: Junhong
-Installed-Size: 3412
-Filename: debs/虚拟权限_9.0.0_arm64.deb
-Size: 1585104
-MD5sum: 39d2970edb6a163e1823dff5a43c6a8e
-SHA1: ee0eba7ba2d3053838891e40f679a7ed462d839f
-SHA256: 0f17250313b5cee81658a0ea75f6f48bc47dd6fe294df69c98f3b826923e3ab6
-Section: Tweaks
-Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
- 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
- Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
-Author: Junhong
-Name: 虚拟权限 · Fake Permission
-
-Package: im.mjh.fakeperm
-Version: 9.0.0
-Architecture: iphoneos-arm
-Maintainer: Junhong
-Installed-Size: 6820
-Filename: debs/虚拟权限_9.0.0_rootful.deb
-Size: 3041204
-MD5sum: 9ef53c67d9545c72f20cc6d3b6f65deb
-SHA1: b4fee6ca7bc655a826153227759bb8a251e48c88
-SHA256: 1f93e3badab16ecc05c44df8c7392ecdc61091dd3f75f626ed4c522eebba5370
-Section: Tweaks
-Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
- 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
- Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
-Author: Junhong
-Name: 虚拟权限 · Fake Permission
-
-Package: im.mjh.fakeperm
 Version: 9.0.1
 Architecture: iphoneos-arm
 Maintainer: Junhong
@@ -21960,23 +21926,6 @@ Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度�
  iPad 9 - iOS 15.4.1
   .
   其他设备请自行测试
-Author: Junhong
-Name: 虚拟权限 · Fake Permission (Roothide)
-
-Package: im.mjh.fakeperm.roothide
-Version: 9.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Junhong
-Installed-Size: 3428
-Filename: debs/虚拟权限_9.0.0_arm64e.deb
-Size: 1576896
-MD5sum: f4fb271bcbcb6bf813c3c64a7ab4bd7e
-SHA1: 799404cb600840b82fca1ab557ed6c6d7f1358dc
-SHA256: 15067ec1c9bbb47409b60ba2e6a8a54a15116163cb512d61ade3a5068269d925
-Section: Tweaks
-Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
- 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
- Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
 Author: Junhong
 Name: 虚拟权限 · Fake Permission (Roothide)
 
