@@ -3680,6 +3680,24 @@ Icon: https://axs66.github.io/pro/icon/hapticalert.png
 Name: Haptic Alert触感
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/hapticalert/js.json
 
+Package: com.Axs.hide2less
+Version: 0.1.3
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 580
+Depends: firmware (>= 15.0), dpkg (>= 1.21.18), ldid, shell-cmds
+Filename: debs/com.Axs.hide2less_0.1.3_iphoneos-arm64.deb
+Size: 163268
+MD5sum: 5c08ffd73d79e8745e705726dcf20de0
+SHA1: aaa0723a012892481b86d3f4329aea39f988ac69
+SHA256: c3eafd24f20c1e853dadf2b4483ec5490c1d09bda3656e39e489ae9a449b5ecf
+Section: Tweaks
+Description: 隐根插件转换为无根插件
+Author: Banana
+Icon: https://axs66.github.io/pro/icon/hide2less.png
+Name: Hide2Less 隐根转无根
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/hide2less/js.json
+
 Package: com.Axs.hidekbsettings
 Version: 1.0.7
 Architecture: iphoneos-arm64
