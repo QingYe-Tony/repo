@@ -18021,6 +18021,38 @@ Description: 灵动监测：CPU、帧率、电池和系统状态浮窗；长按�
 Author: MoWang
 Name: 灵动监测
 
+Package: com.sbcpu.floating
+Version: 6.6.8
+Architecture: iphoneos-arm64e
+Maintainer: MoWang
+Installed-Size: 3576
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.sbcpu.floating_6.6.8_5b8016929f8771b3120258825a1627cdedbe1d1e8baa8a3aad59121cb3721264.deb
+Size: 1248380
+MD5sum: eca412a7d4312d3cc57bb3c9ae2f4f38
+SHA1: 2fa2249e4ee2db9e63deeb964554a961572aedfc
+SHA256: 5b8016929f8771b3120258825a1627cdedbe1d1e8baa8a3aad59121cb3721264
+Section: Tweaks
+Description: 灵动监测：CPU、帧率、电池和系统状态浮窗；长按查看详细数据，支持充电管理、插件注入规则扫描与功能分类。保留系统与硬件热安全保护。
+Author: MoWang
+Name: 灵动监测
+
+Package: com.sbcpu.floating
+Version: 6.6.8
+Architecture: iphoneos-arm64
+Maintainer: MoWang
+Installed-Size: 3576
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.sbcpu.floating_6.6.8_c993e4718441469496fb62d6d895fbb135c1a6d132cdb28a74eb8851e548416f.deb
+Size: 1256338
+MD5sum: 183b2c8c34105c4b2ee1f004e21826ae
+SHA1: 62d274e8004aef0c35953fbfc4fdc0d7f4647884
+SHA256: c993e4718441469496fb62d6d895fbb135c1a6d132cdb28a74eb8851e548416f
+Section: Tweaks
+Description: 灵动监测：CPU、帧率、电池和系统状态浮窗；长按查看详细数据，支持充电管理、插件注入规则扫描与功能分类。保留系统与硬件热安全保护。
+Author: MoWang
+Name: 灵动监测
+
 Package: com.sbcpu.floating.ipadfix
 Version: 0.0.1
 Architecture: iphoneos-arm64e
