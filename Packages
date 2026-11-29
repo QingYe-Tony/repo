@@ -21752,6 +21752,34 @@ Description: 在系统商店购买流程中调整兼容性信息，辅助获取�
 Author: Junhong
 Name: AppBuyer
 
+Package: im.mjh.appbuyer
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Filename: debs/AppBuyer_1.0.2_rootful_arm64.deb
+Size: 1132030
+MD5sum: da937e7acc0716c354566738b01ac1a5
+SHA1: 01ce7f219e3dc9245626ba21e5e44cfac2d67568
+SHA256: 2a58917770dfa5af76d2e5f0215f49ee2ef011ef0e7e5590e12a68b10f691a83
+Section: Tweaks
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+Author: Junhong
+Name: AppBuyer
+
+Package: im.mjh.appbuyer
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Filename: debs/AppBuyer_1.0.2_rootless_arm64.deb
+Size: 1131836
+MD5sum: 43638a70a4cf26dc7370714901588a85
+SHA1: ef026437450a7f5d71e33898224435ad189e9644
+SHA256: 7852f268be9951ed4f9d270df13933c283577ecc32de01fe0d36db5397bc70fc
+Section: Tweaks
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+Author: Junhong
+Name: AppBuyer
+
 Package: im.mjh.appbuyer.roothide
 Version: 1.0.0
 Architecture: iphoneos-arm64e
@@ -21761,6 +21789,20 @@ Size: 1008374
 MD5sum: aea5cb7e753f4663cfe65cff9cf7efd2
 SHA1: 49e39f759e18515a7e7619460ed868b6379e9f7f
 SHA256: 3a956026cf0e7fb49a379f7bfac9766bb3f10b817323b6183dc63ea067f1c638
+Section: Tweaks
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+Author: Junhong
+Name: AppBuyer (Roothide)
+
+Package: im.mjh.appbuyer.roothide
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Filename: debs/AppBuyer_1.0.2_roothide_arm64e.deb
+Size: 1131632
+MD5sum: 2e6dcb6a28c43e59e00abe921039e264
+SHA1: bfe8a17ae13b350afd8723e91c290842fbe5074c
+SHA256: fb4e9eb722bbb96df9504d0f3715e1a3faeb3cbba676f8ecf61817a4ed9ee5a9
 Section: Tweaks
 Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
 Author: Junhong
