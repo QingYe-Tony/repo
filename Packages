@@ -17560,42 +17560,6 @@ Author: 清野
 Icon: /var/mobile/Library/Application Support/AirDropBoost/icon.png
 Name: AirDrop-pro
 
-Package: com.qingye.lynxdock
-Version: 4.9.1.2
-Architecture: iphoneos-arm64e
-Maintainer: 清野
-Installed-Size: 472
-Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader
-Filename: debs/com.qingye.lynxdock_4.9.1.2_iphoneos-arm64e.deb
-Size: 54470
-MD5sum: 8b28194052bd5659d08a18a6a4fe238b
-SHA1: 29f7ce7dcebd055c0c2486ebb705ab34c68fbacb
-SHA256: 8ce58b59281eda7d8b1cea4bebb677a74e5bfb5bd4131a7ca1dc3abdeef3ab10
-Section: Tweaks
-Description: Dock 增强：透明背景、图标数量、布局微调、浮动 Dock。
- 本版更新：布局微调可以点数字直接输入，滑块右侧的数值点一下就能敲，数值已右移、滑轨收短，不会再误触把值顶到最大。
- 功能：背景样式（默认 / 透明）、Dock 图标数量 4 ~ 10、布局微调（四向内缩与图标间距）、浮动 Dock（分隔线 / 边框 / 应用库 / 最近）、最近图标数量 0 ~ 10。
-Author: 清野
-Name: Dock
-
-Package: com.qingye.lynxdock
-Version: 4.9.1.2
-Architecture: iphoneos-arm64
-Maintainer: 清野
-Installed-Size: 472
-Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader
-Filename: debs/com.qingye.lynxdock_4.9.1.2_iphoneos-arm64.deb
-Size: 56666
-MD5sum: 0073846825b7a0ff27b50deda3ee7a33
-SHA1: 19390c1141a19feafa85b4924986517dee46f43e
-SHA256: 06a0866f26826429a1d997f86d0ea1693532b7d0db2de4c431eec38a39bbbffa
-Section: Tweaks
-Description: Dock 增强：透明背景、图标数量、布局微调、浮动 Dock。
- 本版更新：布局微调可以点数字直接输入，滑块右侧的数值点一下就能敲，数值已右移、滑轨收短，不会再误触把值顶到最大。
- 功能：背景样式（默认 / 透明）、Dock 图标数量 4 ~ 10、布局微调（四向内缩与图标间距）、浮动 Dock（分隔线 / 边框 / 应用库 / 最近）、最近图标数量 0 ~ 10。
-Author: 清野
-Name: Dock
-
 Package: com.qingye.plrename
 Version: 4.9.1.12
 Architecture: iphoneos-arm64e
@@ -19462,6 +19426,20 @@ Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/smoothinstall.png
 Name: SmoothInstall(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/smoothinstall/js.json
+
+Package: com.sjj.douyin-update-block
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: SJJ
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit | com.ex.substitute
+Filename: debs/屏蔽抖音检测更新_1.0.2_iphoneos-arm64.deb
+Size: 11940
+MD5sum: b41abb246f3ba7f32140880d26e021f4
+SHA1: a417c5e7335c0eb7ef97a026d1e1eac5fc1e27a0
+SHA256: 39deb05fbee0e7dbdcbd83f4194fb45e3d17295b01b9734136bd79b93b13eb06
+Section: Tweaks
+Description: 屏蔽抖音应用内更新提示，支持抖音多开，在抖音设置中管理。
+Name: 屏蔽抖音检测更新
 
 Package: com.snail.allowlocationonce
 Version: 1.0.2
@@ -21840,6 +21818,36 @@ Description: 在系统商店购买流程中调整兼容性信息，辅助获取�
 Author: Junhong
 Name: AppBuyer (Roothide)
 
+Package: im.mjh.ccbjailbreakshield
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 480
+Filename: debs/建行越狱检测屏蔽_1.0.0_arm64.deb
+Size: 191134
+MD5sum: 641bdb9c564af4e3324fcc0f7604147f
+SHA1: c61c071394d04f67a6400e4d633145ce4b68928d
+SHA256: a79acbd658bb9845c166d9e5cec5dbd85e23a807bc179c465d0a17e35835fd7f
+Section: Tweaks
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Author: Junhong
+Name: 建行越狱检测屏蔽
+
+Package: im.mjh.ccbjailbreakshield.roothide
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 464
+Filename: debs/建行越狱检测屏蔽_1.0.0_arm64e.deb
+Size: 191236
+MD5sum: 2e4b002d581e53ded6b6da8bffc6df0b
+SHA1: 34d0e1f908e4a7e76f7c63fd2e99d2ff794fbfe2
+SHA256: 971b2a0ddeac52ebb28f3ceef75cb521ab2e18d83c300e35169fbb835a1b5c25
+Section: Tweaks
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Author: Junhong
+Name: 建行越狱检测屏蔽 (Roothide)
+
 Package: im.mjh.fakeperm
 Version: 8.6.0
 Architecture: iphoneos-arm64
@@ -22110,6 +22118,36 @@ Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经�
 Author: junhong
 Name: 闲鱼助手
 
+Package: im.mjh.xianyuadblock
+Version: 3.2.7
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 2584
+Filename: debs/闲鱼助手_3.2.7_arm64.deb
+Size: 864698
+MD5sum: 933aa691625b8e6319730fb6b53583fc
+SHA1: b5d2d230f266f74d2dce4116d5376b3f27373627
+SHA256: bb002543c497a794b9524b82089f94c267e71b8c9de785de465ad1fc4eec39ad
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手
+
+Package: im.mjh.xianyuadblock
+Version: 3.2.7
+Architecture: iphoneos-arm
+Maintainer: junhong
+Installed-Size: 2584
+Filename: debs/闲鱼助手Rootful_3.2.7_arm64.deb
+Size: 861570
+MD5sum: f2d3cc0cfb7ea90a5af9cac3fcd4bf21
+SHA1: 11e5631d5bf841314c8ad0fa09655e43a73f0ee7
+SHA256: 13b3cabb41878b3dfd362e430891c6e38508482faf0bdf905d3851d19feccc81
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手 Rootful
+
 Package: im.mjh.xianyuadblock.roothide
 Version: 3.2.3
 Architecture: iphoneos-arm64e
@@ -22155,6 +22193,21 @@ Size: 864968
 MD5sum: e4a16c44d4a4a853e4a69d99c331b4e2
 SHA1: 884a528a15d012ec3961bf0ed0ee3748030eb032
 SHA256: 1c126ffc5eeba4cf5816fc2c3aee98e9813ddc7dd8ab44ee0f733dfbac65bbbc
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手 (Roothide)
+
+Package: im.mjh.xianyuadblock.roothide
+Version: 3.2.7
+Architecture: iphoneos-arm64e
+Maintainer: junhong
+Installed-Size: 2584
+Filename: debs/闲鱼助手_3.2.7_arm64e.deb
+Size: 867554
+MD5sum: 09d118da48b48b55cda9b6584d97360e
+SHA1: 6ff870f7ac51709419ea11714f5e0e3904c85c88
+SHA256: 0d0147626f5eaa9dda1db3ce5b6fc51c5697d5123f81ce5208225ce0e07ca08c
 Section: Tweaks
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
