@@ -13199,22 +13199,6 @@ Icon: https://axs66.github.io/pro/icon/CCSettings.png
 Name: CCLess++(rootless)
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/CCLess/js.json
 
-Package: com.hoangdus.speedster
-Version: 2.1.1
-Architecture: iphoneos-arm64
-Maintainer: Hoangdus
-Installed-Size: 380
-Depends: firmware (>= 13.0)
-Filename: debs/com.hoangdus.speedster_2.1.1_iphoneos-arm64.deb
-Size: 40920
-MD5sum: d76902392d81da76044095047d3d29bb
-SHA1: 8c2aded5afd982731993213289f42a82c1c37d8d
-SHA256: b3baadcc7362ee208e4f4a84dfd5a816a8844913174278d5858744b95ea7401a
-Section: Tweaks
-Description: Faster iOS animation.
-Author: Hoangdus
-Name: Speedster
-
 Package: com.huami.ChoicyConfigPin
 Version: 1.0-2
 Architecture: iphoneos-arm64
@@ -17656,52 +17640,6 @@ Author: 清野
 Icon: /var/mobile/Library/Application Support/AirDropBoost/icon.png
 Name: AirDrop-pro
 
-Package: com.qingye.dock
-Version: 4.9.1.1
-Architecture: iphoneos-arm64
-Maintainer: 清野
-Installed-Size: 276
-Depends: firmware (>=15.0), preferenceloader, mobilesubstrate
-Conflicts: com.qingye.prism.dock, com.qingye.prism, com.huayuarc.speedster
-Replaces: com.qingye.prism.dock, com.qingye.prism, com.huayuarc.speedster
-Filename: debs/com.qingye.dock_4.9.1.1_iphoneos-arm64.deb
-Size: 43942
-MD5sum: f99c1f014d76e9807012bfd7d1baaeb9
-SHA1: 4fca4b9ae666c1015c9de769ed18fb923f6be69a
-SHA256: f59b70b49f349cef40f79e6f8125941bd6b74f01a4db78dd98ad724d7702c367
-Section: Tweaks
-Description: Dock —— 程序坞增强，7 项功能
- 浮动 Dock / 透明 Dock 背景 / 隐藏 Dock 分隔线
- Dock 内容（最近、无） / 固定应用数量 1–10 / 最近应用数量 1–10
- 禁用场景（应用、切换器）
- .
- 自用
-Author: 清野
-Name: Dock
-
-Package: com.qingye.dock
-Version: 4.9.1.1
-Architecture: iphoneos-arm64e
-Maintainer: 清野
-Installed-Size: 268
-Depends: firmware (>=15.0), preferenceloader, mobilesubstrate
-Conflicts: com.qingye.prism.dock, com.qingye.prism, com.huayuarc.speedster
-Replaces: com.qingye.prism.dock, com.qingye.prism, com.huayuarc.speedster
-Filename: debs/com.qingye.dock_4.9.1.1_iphoneos-arm64e.deb
-Size: 44066
-MD5sum: d99d16b678b46ca888c3e8e81df982bf
-SHA1: 3feaef20fda3624a8bf5305c81632255ee2fb4a4
-SHA256: 3a1fd6d5dda212b653f1504c439ddd7b9334f635ea81de163d554884860827a7
-Section: Tweaks
-Description: Dock —— 程序坞增强，7 项功能
- 浮动 Dock / 透明 Dock 背景 / 隐藏 Dock 分隔线
- Dock 内容（最近、无） / 固定应用数量 1–10 / 最近应用数量 1–10
- 禁用场景（应用、切换器）
- .
- 自用
-Author: 清野
-Name: Dock
-
 Package: com.qingye.plrename
 Version: 4.9.1.12
 Architecture: iphoneos-arm64e
@@ -19552,6 +19490,42 @@ Author: alias20 & SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/fakesignalbar.png
 Name: FakeSignalBar(roothide)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/fakesignalbar/js.json
+
+Package: com.sini921.folderpro
+Version: 0.0.1-39
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 1524
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.sini921.folderpro_0.0.1-39_iphoneos-arm64.deb
+Size: 522726
+MD5sum: e992177db8fae57795711ab749fe231e
+SHA1: fdd09da6ee660cac7e4411e3a8f2b92edcf99d54
+SHA256: 38de7267be9f910b2939eb532938a9446a9d9431677bb92fa80ed5e8b11caaea
+Section: 越狱插件
+Description: 文件夹简单优化
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/folderpro.png
+Name: FolderPro(rootless)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/folderpro/js.json
+
+Package: com.sini921.folderpro
+Version: 0.0.1-39
+Architecture: iphoneos-arm64e
+Maintainer: SINI
+Installed-Size: 1524
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.sini921.folderpro_0.0.1-39_iphoneos-arm64e.deb
+Size: 520926
+MD5sum: 54880328e9d0b3d005722d818e683e5c
+SHA1: 797ce86cbc98b0c6acb766ed00d1df6efbef4eea
+SHA256: 49bbe6026806cb8bdd16de82df19a700e3e2803bef851411534d78f89af64ade
+Section: 越狱插件
+Description: 文件夹简单优化
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/folderpro.png
+Name: FolderPro(roothide)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/folderpro/js.json
 
 Package: com.sini921.indicators
 Version: 1.2-23
