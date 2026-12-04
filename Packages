@@ -22449,6 +22449,36 @@ Author: junhong
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Name: 闲鱼助手
 
+Package: im.mjh.xianyuadblock
+Version: 3.2.9
+Architecture: iphoneos-arm
+Maintainer: junhong
+Installed-Size: 2716
+Filename: debs/闲鱼助手Rootful_3.2.9_arm64.deb
+Size: 906720
+MD5sum: 1ab81f2d2bc7f6c8892559002d4de787
+SHA1: 668ffe8e5bcfa96ae900ea90adfa63dff0e53c2a
+SHA256: 795d5e4beb9b610125d45bbcb78497a98147a8dcdf660ea1304517883df6a93f
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手 Rootful
+
+Package: im.mjh.xianyuadblock
+Version: 3.2.9
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 2716
+Filename: debs/闲鱼助手_3.2.9_arm64.deb
+Size: 903412
+MD5sum: 9760b6cff9aec894ff74c9950b51cea8
+SHA1: 15296139e70ef42d5c83e3ca1658d9cd85f112b2
+SHA256: 8eede01ec6b4696157f0b0ecfe4a929c9920606226f954ea491e4ac85cd4f1de
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手
+
 Package: im.mjh.xianyuadblock.roothide
 Version: 3.2.3
 Architecture: iphoneos-arm64e
@@ -22509,6 +22539,21 @@ Size: 867554
 MD5sum: 09d118da48b48b55cda9b6584d97360e
 SHA1: 6ff870f7ac51709419ea11714f5e0e3904c85c88
 SHA256: 0d0147626f5eaa9dda1db3ce5b6fc51c5697d5123f81ce5208225ce0e07ca08c
+Section: Tweaks
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手 (Roothide)
+
+Package: im.mjh.xianyuadblock.roothide
+Version: 3.2.9
+Architecture: iphoneos-arm64e
+Maintainer: junhong
+Installed-Size: 2716
+Filename: debs/闲鱼助手_3.2.9_arm64e.deb
+Size: 904778
+MD5sum: b632b69e96149424d97f2482f0d07a34
+SHA1: cfd96968bd3e3b86966d71d08018631bf28b0f97
+SHA256: f0d75e96400151a1e47c7a742371ce5090642dff21db06773884d270ec613fdc
 Section: Tweaks
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
