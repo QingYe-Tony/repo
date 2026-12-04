@@ -21842,6 +21842,21 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 
+Package: hongguofn
+Version: 2.2.13
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 16112
+Filename: debs/红果净化_2.2.13_rootless.deb
+Size: 8173782
+MD5sum: cac7362e3be4b7cb63d48528abc60526
+SHA1: be922d8a57d7ffe8e0232e63c6d2965dce395373
+SHA256: 57c21137f468b1ab8a9c0d33ee222044935d8974d70da12b323a8a8c431ce23b
+Section: Tweaks
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
+Name: 红果净化
+
 Package: hongguofn.roothide
 Version: 2.2.10
 Architecture: iphoneos-arm64e
@@ -21867,6 +21882,21 @@ Size: 8090486
 MD5sum: dfddac721012be48b0ddeef87bc63dea
 SHA1: 3dbbd496978b2c6e02ec6e925b015f85d304075f
 SHA256: b43c7f81429a952f832c1bd8c22b5ce7e9d013d4a1e89df52c1789d42f116ce5
+Section: Tweaks
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
+Name: 红果净化 (Roothide)
+
+Package: hongguofn.roothide
+Version: 2.2.13
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 16016
+Filename: debs/红果净化_2.2.13_roothide.deb
+Size: 8138978
+MD5sum: 72388480ef6ce21b016c4ca810491654
+SHA1: c03d953d96fec2493224d15a97dcc8e1a5eda857
+SHA256: 1e961ec6406f35715e8bc344d2f28ff92f35713078a8825cce6dd191494c3963
 Section: Tweaks
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
