@@ -21439,6 +21439,37 @@ Author: gilshahar7, 0xkuj
 Icon: https://s1.imagehub.cc/images/2025/01/02/8ec09e4613791a26f568aed1a81478ef.png
 Name: DNDMyRecording
 
+Package: com.wkk.glasssuitex
+Version: 1.1-0-arm64e
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.wkk.glasssuitex_1.1-0-arm64e_iphoneos-arm64.deb
+Size: 397540
+MD5sum: 4927110ae7b5e2e2ff7b1c5effef4e2d
+SHA1: fa5f3fed0796845839678fda3f6b7d58f4ccea81
+SHA256: d4677b94d97a9c282fecfaf4aa7ac60b8ac16fe7b371b034a211023761837590
+Section: Tweaks
+Description: wkk 卖 20 的液态弹窗，只去授权，安不安全自测
+Author: wkk
+Name: GlassSuiteX（免授权）
+
+Package: com.wkk.glasssuitex
+Version: 1.1-0-arm64e
+Architecture: iphoneos-arm64e
+Maintainer: wkk
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.wkk.glasssuitex_1.1-0-arm64e_iphoneos-arm64e.deb
+Size: 395776
+MD5sum: e05644b2bbf066f1de580da77a745355
+SHA1: 178a5ab3987957241cb90a614dd6a6c81c27c059
+SHA256: 8cb99cd454c1e744834e8ffb1385fac68c7d4d7cefb536ec1534d5e1e1e25dfe
+Section: Tweaks
+Description: wkk 卖 20 的液态弹窗，只去授权，安不安全自测
+Author: wkk
+Name: GlassSuiteX（免授权）
+
 Package: com.xlzs001.dystorages
 Version: 1.2.76
 Architecture: iphoneos-arm64e
