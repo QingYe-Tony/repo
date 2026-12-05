@@ -22239,6 +22239,34 @@ Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置�
 Author: Junhong
 Name: 虚拟权限 · Fake Permission (Roothide)
 
+Package: im.mjh.gifclean.roothide
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Filename: debs/GIF净化_1.0.0_roothide.deb
+Size: 25254
+MD5sum: 2fc9fddbf9b896788a7ec695092ad87e
+SHA1: 37f475af1a43097696515d2a7df524c85823dc6a
+SHA256: bfa7b9b0445c1044b447cf001f4d3b1d738b76a62c5697e5e1f05e78a66d3311
+Section: Tweaks
+Description: 去除启动广告和水印
+Author: Junhong
+Name: GIF净化 (Roothide)
+
+Package: im.mjh.gifclean.rootless
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Filename: debs/GIF净化_1.0.0_rootless.deb
+Size: 25294
+MD5sum: b603fe01a671c784818ce2d835ca4c9e
+SHA1: d2ac0b38dc9752415a561e2a7d49da8f02da978c
+SHA256: 7d3a1273932d4cf1e9ee65d29f193b0263f81a3ab4fde9c5976cc9e3c718a598
+Section: Tweaks
+Description: 去除启动广告和水印
+Author: Junhong
+Name: GIF净化 (rootless)
+
 Package: im.mjh.icbcjailbreakbypass
 Version: 1.0.0
 Architecture: iphoneos-arm64
