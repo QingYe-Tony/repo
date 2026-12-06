@@ -10416,6 +10416,40 @@ Author: 清野
 Icon: https://bvnrepo999.github.io/icon/tinhchinh.png
 Name: CarCast VH(隐根)
 
+Package: com.bvn.niceios.rl
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: BVN
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.bvn.niceios.rl_1.0.0_iphoneos-arm64.deb
+Size: 31760
+MD5sum: a481e358c03ed415ed36477a9761b24c
+SHA1: 378acc5726175c377e22e80d30d958fdd9b6af6d
+SHA256: 1cb9bf991f82840442951ea7bbe503ecfcb10b713e9a95ae314cd0912298df3d
+Section: Tweaks
+Description: 破解nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Author: BVN
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Name: NiceIOS 离线授权
+
+Package: com.bvn.niceios.rl
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: BVN
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.bvn.niceios.rl_1.0.0_iphoneos-arm64e.deb
+Size: 31536
+MD5sum: 21d32f26b95b84ca96368a4543e49d07
+SHA1: 3f20b869a24f3be923579000c2bce4d37939fa1e
+SHA256: 1502947c259be8edee012b9a6b3ece712b73396ba8dc80de756f262319af6ada
+Section: Tweaks
+Description: 破解nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
+Author: BVN
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/nice.png
+Name: NiceIOS 离线授权
+
 Package: com.bvn.splitnative.r2.qy
 Version: 1.0
 Architecture: iphoneos-arm64
