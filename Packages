@@ -458,6 +458,60 @@ Description: 非激活码用户不要安装！！Do not install if you do not ha
 Author: SquidForce, Backup
 Name: CopyVault(激活码版)
 
+Package: cn.octoforce.copyvault
+Version: 1.9.0
+Architecture: iphoneos-arm64
+Maintainer: SquidForce, Backup
+Installed-Size: 6220
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.squidforce.copyvault
+Filename: debs/cn.octoforce.copyvault_1.9.0_iphoneos-arm64.deb
+Size: 1668360
+MD5sum: 53069810f64b0c8f9a9856280c8f3c4a
+SHA1: 44e79cd1bf49f0a5740d5dc59e4e01381838005c
+SHA256: aa127301e4b9e9c5bf5d85c66ed49304b85a58509d1acdb8d1afa9d219ebbf70
+Section: Tweaks
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
+Author: SquidForce, Backup
+Name: CopyVault(激活码版)
+Sileodepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+
+Package: cn.octoforce.copyvault
+Version: 1.9.0
+Architecture: iphoneos-arm64e
+Maintainer: SquidForce, Backup
+Installed-Size: 6380
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.squidforce.copyvault
+Filename: debs/cn.octoforce.copyvault_1.9.0_iphoneos-arm64e.deb
+Size: 1706700
+MD5sum: 1a5621471aca26b018ed683e98cd5310
+SHA1: 94cfacd0452d09fa12cbd37fd0be95627eb89ecf
+SHA256: 1c9cf44e27ee4d54d907784e3ac3178e8f5982487b217149a17027cc58cc7a9b
+Section: Tweaks
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
+Author: SquidForce, Backup
+Name: CopyVault(激活码版)
+Sileodepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+
+Package: cn.octoforce.copyvault
+Version: 1.9.0
+Architecture: iphoneos-arm
+Maintainer: SquidForce, Backup
+Installed-Size: 6236
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.squidforce.copyvault
+Filename: debs/cn.octoforce.copyvault_1.9.0_iphoneos-arm.deb
+Size: 1683254
+MD5sum: c369178f844cae33ccc9e14cad5dfdcd
+SHA1: 731fa6e8b1d9b59a7e550440abc0142eb9ef21b6
+SHA256: 82b877c324d96c7b684fa926705933ceac45bbc79a58ab6cc19aaaa48b8ccf85
+Section: Tweaks
+Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
+Author: SquidForce, Backup
+Name: CopyVault(激活码版)
+Sileodepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+
 Package: cn.octoforce.squidextender
 Version: 3.7.4
 Architecture: iphoneos-arm
@@ -2942,25 +2996,6 @@ Author: TomT000
 Icon: https://axs66.github.io/pro/icon/copylog.png
 Name: CopyLog剪贴板
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/copylog/js.json
-
-Package: com.Axs.copyvault
-Version: 1.9.0-1
-Architecture: iphoneos-arm64
-Maintainer: SquidForce, Backup
-Installed-Size: 6868
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
-Conflicts: com.squidforce.copyvault,cn.octoforce.copyvault
-Filename: debs/com.Axs.copyvault_1.9.0-1_iphoneos-arm64.deb
-Size: 1851480
-MD5sum: addc3c9f68aaba62f8ddcf65d08be19a
-SHA1: 54c7197eec177512c06ae5e30225dabaad70643f
-SHA256: 3822f1c66dae2a23bff392d1f7d8f23c50349f3bf1ca9153d821eff825201559
-Section: Tweaks
-Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！ [本包已内嵌 CCrack：安装后自动生成离线授权，无需激活码。CCrack 仅注入 SpringBoard。]
-Author: SquidForce, Backup
-Icon: https://axs66.github.io/pro/icon/copyvault.png
-Name: CopyVault 鱿鱼剪贴板
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/copyvault/js.json
 
 Package: com.Axs.cozybadges
 Version: 2.1
@@ -12051,6 +12086,40 @@ Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=shynotific
 Dev: lucaluca86
 Name: 通知不亮屏幕 (白名单)
 Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.dao.apptools15
+Version: 2.9.1
+Architecture: iphoneos-arm64
+Maintainer: aReo
+Depends: firmware (>=15.0), mobilesubstrate
+Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
+Filename: debs/com.dao.apptools15_2.9.1_iphoneos-arm64.deb
+Size: 2385664
+MD5sum: 2e39eb98f0704308a295766a3db1071e
+SHA1: 19a5867bec3b2642f88a35696ab42b15c2990c50
+SHA256: 9881a8232b6bb65600c1c0861c9d943aefd332eb973017311f7a5c713650dc29
+Section: 嗨-付费
+Description: AppTools for iOS15~17，强大的App类辅助插件，可以清理缓存、备份程序、清理角标、自定义分辨率、禁止插件插件注入等，系付费插件，自行购买。
+Author: aReo
+Name: AppTools（免授权）
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
+
+Package: com.dao.apptools15
+Version: 2.9.1
+Architecture: iphoneos-arm64e
+Maintainer: aReo
+Depends: firmware (>=15.0), mobilesubstrate
+Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
+Filename: debs/com.dao.apptools15_2.9.1_iphoneos-arm64e.deb
+Size: 2386684
+MD5sum: e7873b20f9d14b74710f136e84b42a00
+SHA1: 8e1a4ec790793cbcfc5a34194d6a5177bd7344c8
+SHA256: 2b5e4201d1a3f4c414f337605d1303b9db8f3e63c64769cdb6b4d8a58b32b1d7
+Section: 嗨-付费
+Description: AppTools for iOS15~17，强大的App类辅助插件，可以清理缓存、备份程序、清理角标、自定义分辨率、禁止插件插件注入等，系付费插件，自行购买。
+Author: aReo
+Name: AppTools（免授权）
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
 
 Package: com.dao.axon
 Version: 2.3.1
