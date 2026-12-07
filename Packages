@@ -5372,6 +5372,27 @@ Icon: https://axs66.github.io/pro/icon/shortlook.png
 Name: ShortLook 全屏通知
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/shortlook/js.json
 
+Package: com.Axs.sileotranslate
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: unknown
+Installed-Size: 87
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/com.Axs.sileotranslate_1.0.0_iphoneos-arm64.deb
+Size: 8864
+MD5sum: b9bf45c754f7c7b56261d29edb6aa9a2
+SHA1: 1916be4f73a306f2f770cba7b0331c17d17b1f19
+SHA256: 6bfd79bd503bafa5d9a7516b23adda4e46996b8fa26ab161566eaf1adf1ba549
+Section: Tweaks
+Description: 长按 Sileo 包的介绍或更新日志，用系统翻译面板显示中文
+ 在 Sileo 的包详情页或更新日志里长按任意一段文字，即弹出系统翻译面板显示中文。
+ 已经是中文的段落会直接跳过，不弹任何东西。
+ 面板由系统翻译服务提供，支持拷贝译文、朗读、收藏。
+Author: unknown
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo 翻译
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileotranslate/js.json
+
 Package: com.Axs.singlevpn
 Version: 2.1-2
 Architecture: iphoneos-arm64
@@ -22780,6 +22801,23 @@ Author: Litten
 Icon: https://axs66.github.io/pro/icon/rose.png
 Name: Rose 🌹
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/rose/js.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-18
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_5.2.0-18_iphoneos-arm64.deb
+Size: 2779680
+MD5sum: c98370f8647a685f78cf1bc4835e7be3
+SHA1: de3e41c7634f587bc81ac5196a70bbc7eed7d693
+SHA256: 05e920b2bc9b9b223269fb341fdbb08128fe82520eda2d28e0d545dbc8d2bcd7
+Section: Axs-Tweaks
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示等功能。
+Author: Amy While & Axs
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo 无根
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
 
 Package: org.mlgm.sileo
 Version: 2.5.1-22
