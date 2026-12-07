@@ -10616,10 +10616,10 @@ Maintainer: BVN
 Installed-Size: 240
 Depends: mobilesubstrate, firmware (>= 15.0)
 Filename: debs/com.bvn.niceios.rl_1.0.0_iphoneos-arm64e.deb
-Size: 31536
-MD5sum: 21d32f26b95b84ca96368a4543e49d07
-SHA1: 3f20b869a24f3be923579000c2bce4d37939fa1e
-SHA256: 1502947c259be8edee012b9a6b3ece712b73396ba8dc80de756f262319af6ada
+Size: 31584
+MD5sum: d12ce70847c4da1097456291038a258f
+SHA1: 1f41678962a3a098fc7fcb26d7bf5101857262fb
+SHA256: 36882e9946fb25b0add99eb4c5da743c8a8b3d8867eec81f1506ff305998a7eb
 Section: Tweaks
 Description: 破解nice状态栏、nice岛。NiceBarX iOS 15-17，NiceAperture，
 Author: BVN
