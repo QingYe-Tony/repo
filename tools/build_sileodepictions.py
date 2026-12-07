@@ -13,6 +13,7 @@ CI 流程：dpkg-scanpackages 之后运行本脚本
 
 用法：python3 tools/build_sileodepictions.py
 """
+import hashlib
 import html
 import json
 import os
@@ -256,13 +257,26 @@ def main():
 
     made = injected = kept = 0
     keep = load_keep()
+
+    # macOS 文件系统不区分大小写，com.Axs.x 与 com.axs.x 会写到同一个文件，
+    # 因此对撞名的包追加短哈希，保证每个包有独立 JSON。
+    lower_map = {}
+    for pkg in best:
+        lower_map.setdefault(pkg.lower(), []).append(pkg)
+    collide = {p for pkgs in lower_map.values() if len(pkgs) > 1 for p in pkgs}
+
+    def fname(pkg):
+        if pkg in collide:
+            return f"{pkg}-{hashlib.md5(pkg.encode()).hexdigest()[:6]}"
+        return pkg
+
     for pkg, f in best.items():
-        url = BASE_URL + pkg + ".json"
+        url = BASE_URL + fname(pkg) + ".json"
         if pkg in keep:
             kept += 1
             continue
         doc = build_json(f)
-        with open(os.path.join(OUT_DIR, pkg + ".json"), "w", encoding="utf-8") as fp:
+        with open(os.path.join(OUT_DIR, fname(pkg) + ".json"), "w", encoding="utf-8") as fp:
             json.dump(doc, fp, ensure_ascii=False, separators=(",", ":"))
         made += 1
 
@@ -294,8 +308,11 @@ def main():
     for pair in stanzas:
         block, f = pair
         pkg = f.get("Package")
-        url = known.get(pkg) or (BASE_URL + pkg + ".json" if pkg and
-                                 os.path.exists(os.path.join(OUT_DIR, pkg + ".json")) else None)
+        url = known.get(pkg)
+        if not url and pkg:
+            cand = BASE_URL + fname(pkg) + ".json"
+            if os.path.exists(os.path.join(OUT_DIR, fname(pkg) + ".json")):
+                url = cand
         if not url:
             continue
         if re.search(r"^SileoDepiction:\s*\S+", block.decode("utf-8", "replace"), re.M):
@@ -303,9 +320,17 @@ def main():
         pair[0] = block.rstrip(b"\n") + ("\nSileoDepiction: " + url).encode()
         injected += 1
 
+    # 清理不再被引用的旧详情页（包下架、改名、改用上游页面等情况）
+    used = {fname(pkg) + ".json" for pkg in best if pkg not in keep}
+    removed = 0
+    for name in os.listdir(OUT_DIR):
+        if name.endswith(".json") and name != "keep.json" and name not in used:
+            os.remove(os.path.join(OUT_DIR, name))
+            removed += 1
+
     new = b"\n\n".join(p[0] for p in stanzas) + b"\n"
     open(path, "wb").write(new)
-    print(f"depictions generated: {made}  kept upstream: {kept}  stanzas updated: {injected}")
+    print(f"depictions generated: {made}  kept upstream: {kept}  stanzas updated: {injected}  removed: {removed}")
     if made == 0:
         print("nothing to do")
 
