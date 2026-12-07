@@ -402,7 +402,7 @@ Description: ---对于应用软件的图片，（AI编辑图，AI文生图等，
 Author: 来了老弟
 Icon: https://qingye-tony.github.io/repo/icons/cn.llld.snapshottool.png
 Name: STTool
-SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.snapshottool/snapshottool.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.llld.snapshottool.json
 
 Package: cn.llld.snapshottool
 Version: 4.4
@@ -421,7 +421,7 @@ Description: ---对于应用软件的图片，（AI编辑图，AI文生图等，
 Author: 来了老弟
 Icon: https://qingye-tony.github.io/repo/icons/cn.llld.snapshottool.png
 Name: STTool
-SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.snapshottool/snapshottool.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.llld.snapshottool.json
 
 Package: cn.llld.snapshottool
 Version: 4.4
@@ -439,7 +439,7 @@ Description: ---对于应用软件的图片，（AI编辑图，AI文生图等，
 Author: 来了老弟
 Icon: https://qingye-tony.github.io/repo/icons/cn.llld.snapshottool.png
 Name: STTool
-SileoDepiction: https://laileld.github.io/repo/sileodepiction/cn.llld.snapshottool/snapshottool.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.llld.snapshottool.json
 
 Package: cn.llld.urljg
 Version: 1.1.0
@@ -496,7 +496,7 @@ Icon: https://qingye-tony.github.io/repo/icons/cn.octoforce.copyvault.png
 Description: 非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Author: SquidForce, Backup
 Name: CopyVault(激活码版)
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.octoforce.copyvault.json
 
 Package: cn.octoforce.copyvault
 Version: 1.9.0
@@ -515,7 +515,7 @@ Icon: https://qingye-tony.github.io/repo/icons/cn.octoforce.copyvault.png
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Author: SquidForce, Backup
 Name: CopyVault(激活码版)
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.octoforce.copyvault.json
 
 Package: cn.octoforce.copyvault
 Version: 1.9.0
@@ -534,7 +534,7 @@ Icon: https://qingye-tony.github.io/repo/icons/cn.octoforce.copyvault.png
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Author: SquidForce, Backup
 Name: CopyVault(激活码版)
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.octoforce.copyvault.json
 
 Package: cn.octoforce.copyvault
 Version: 1.9.0
@@ -553,7 +553,7 @@ Icon: https://qingye-tony.github.io/repo/icons/cn.octoforce.copyvault.png
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Author: SquidForce, Backup
 Name: CopyVault(激活码版)
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.octoforce.copyvault.json
 
 Package: cn.octoforce.squidextender
 Version: 3.7.4
@@ -670,7 +670,7 @@ Author: Tinyapps
 Dev: tinyapps
 Icon: https://TrollStoreX.Github.io/sileodepiction/Chuizi/icon.png
 Name: 连个锤子 修复联网
-SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Chuizi/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.tinyapps.renets.json
 Sponsor: thebigboss.org
 
 Package: cn.tinyapps.renets
@@ -692,7 +692,7 @@ Author: Tinyapps
 Dev: tinyapps
 Icon: https://TrollStoreX.Github.io/sileodepiction/Chuizi/icon.png
 Name: 连个锤子 修复联网
-SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/Chuizi/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/cn.tinyapps.renets.json
 Sponsor: thebigboss.org
 
 Package: cn.zqbb.fix120hz
@@ -1213,7 +1213,7 @@ Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
 Name: Hello Kayoko
-SileoDepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/codes.aurora.kayoko.json
 
 Package: codes.aurora.kayoko
 Version: 3.3.9-8
@@ -1231,7 +1231,7 @@ Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
 Name: Hello Kayoko
-SileoDepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/codes.aurora.kayoko.json
 
 Package: codes.aurora.kayoko
 Version: 3.6.0-5
@@ -1249,7 +1249,7 @@ Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
 Name: Hello Kayoko
-SileoDepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/codes.aurora.kayoko.json
 
 Package: codes.aurora.kayoko
 Version: 3.6.0-5
@@ -1267,7 +1267,7 @@ Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
 Name: Hello Kayoko
-SileoDepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/codes.aurora.kayoko.json
 
 Package: codes.aurora.kayoko
 Version: 3.6.0-9
@@ -1285,7 +1285,7 @@ Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
 Name: Hello Kayoko
-SileoDepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/codes.aurora.kayoko.json
 
 Package: codes.aurora.kayoko
 Version: 3.6.0-9
@@ -1303,7 +1303,7 @@ Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
 Name: Hello Kayoko
-SileoDepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/codes.aurora.kayoko.json
 
 Package: com.0xkuj.safarix
 Version: 1.9.9.1
@@ -1338,7 +1338,7 @@ Description: 左滑返回上一页面
 Author: Mao
 Icon: https://axs66.github.io/pro/icon/zuohua.png
 Name: 左滑返回
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.25mao.leftpan.rootless.json
 
 Package: com.82flex.amlyrics
 Version: 1.0
@@ -1410,7 +1410,7 @@ Description: Save and restore the layout of your icons.保存并还原图标的�
 Author: Lessica
 Icon: https://axs66.github.io/pro/icon/iconrestore.png
 Name: Icon Restore 图标布局备份
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.82flex.iconrestore.json
 
 Package: com.82flex.noredirect
 Version: 1.9
@@ -1428,7 +1428,7 @@ Description: Stop specified apps from redirecting to App Store, Safari or other 
 Author: Lessica <82flex@gmail.com>
 Icon: https://axs66.github.io/pro/icon/noredirect.png
 Name: No Redirect
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.82flex.noredirect.json
 
 Package: com.82flex.ohmyinsetss
 Version: 1.2
@@ -1466,7 +1466,7 @@ Description: Remove the background of the widgets on the home screen.
 Author: Lessica <82flex@gmail.com>
 Icon: https://axs66.github.io/pro/icon/ycxzjbj.png
 Name: Remove Widget Background
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.82flex.removewidgetbg.json
 
 Package: com.82flex.singlevpn
 Version: 1.6
@@ -1484,7 +1484,7 @@ Description: 将VPN状态和无线状态组合到一个图标中。
 Author: 82Flex <82flex@gmail.com>
 Icon: https://axs66.github.io/pro/icon/singlevpn.png
 Name: Single VPN
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.82flex.singlevpn.json
 
 Package: com.82flex.touchvis
 Version: 4.2
@@ -1826,7 +1826,7 @@ Description: A tweak to add app spoofing capabilities right from your 3D menu an
 Author: 0xkuj
 Icon: https://axs66.github.io/pro/icon/3dappversionspoofer.png
 Name: 3DAppVersionSpoofer
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.3dappversionspoofer.json
 
 Package: com.Axs.Axon
 Version: 2.1.3
@@ -1918,7 +1918,7 @@ Description: 键盘底部显示[撤销] [选择] [粘贴]按钮。Undo, redo, se
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/actionbar.png
 Name: ActionBar Reborn 键盘底部工具
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.actionbar.json
 
 Package: com.Axs.adguard
 Version: 0.0.1
@@ -2006,7 +2006,7 @@ Author: alimaulana
 Depiction: https://pan.ios999.vip/
 Icon: https://axs66.github.io/pro/icon/aimpro.png
 Name: AIM Pro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.aimpro.json
 
 Package: com.Axs.alwaysdark
 Version: 1.2.3
@@ -2043,7 +2043,7 @@ Author: daniel & PoomSmart
 Depiction: Axs
 Icon: https://axs66.github.io/pro/icon/analytics.png
 Name: OSAnalytics
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.analytics.json
 
 Package: com.Axs.animations
 Version: 1.4.7
@@ -2115,7 +2115,7 @@ Author: ZBC & CBZ
 Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/anuisance.png
 Name: Anuisance
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.anuisance.json
 
 Package: com.Axs.aptv
 Version: 0.0.1
@@ -2151,7 +2151,7 @@ Description: 修改控制中心背景图，用第二个Stock就行了
 Author: Luki
 Icon: https://axs66.github.io/pro/icon/Aria.png
 Name: Aria控制中心背景图
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/aria/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.aria.json
 Sponsor: Axs
 
 Package: com.Axs.arizona
@@ -2263,7 +2263,7 @@ Description: 让你的APP角标变的灵动起来，就是会动，非常不错�
 Author: Phuc Do <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/badge.png
 Name: Badge灵动角标
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.badge.json
 
 Package: com.Axs.betterbili
 Version: 2.3.3
@@ -2387,7 +2387,7 @@ Description: 角标颜色自适应，APP是什么颜色，通知角标就是什�
 Author: PoomSmart <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/blurrybadges.png
 Name: BlurryBadges角标颜色自适应
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.blurrybadges.json
 
 Package: com.Axs.boardswipe
 Version: 1.0.0
@@ -2608,7 +2608,7 @@ Description: 像CoolCC一样，删除控制中心模块背景并添加边框，�
 Author: fiore
 Icon: https://axs66.github.io/pro/icon/ccborder.png
 Name: CCBorder控制中心发光
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/ccborder/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.ccborder.json
 Sponsor: Axs
 
 Package: com.Axs.ccglow
@@ -2735,7 +2735,7 @@ Description: 控制中心的天气模块。 显示当前天气、温度和每小
 Author: simon
 Icon: https://axs66.github.io/pro/icon/ccweathermodule.png
 Name: CCWeather Module
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/ccweathermodule/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.ccweathermodule.json
 
 Package: com.Axs.ccweathermodule
 Version: 1.0.4
@@ -2753,7 +2753,7 @@ Description: 控制中心的天气模块。 显示当前天气、温度和每小
 Author: simon
 Icon: https://axs66.github.io/pro/icon/ccweathermodule.png
 Name: 控制中心天气
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.ccweathermodule.json
 
 Package: com.Axs.cellbadge
 Version: 1.0.0
@@ -3048,7 +3048,7 @@ Description: 彩色角标通知，显示在APP下！
 Author: NoisyFlake
 Icon: https://axs66.github.io/pro/icon/cozybadges.png
 Name: CozyBadges彩色通知
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.cozybadges.json
 Sponsor: Axs
 
 Package: com.Axs.cr4shed
@@ -3084,7 +3084,7 @@ Description: 系统照片增强，隐藏多个自定义选项
 Author: CydiaGeek <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/denyphotoalbums.png
 Name: DenyPhotoAlbums相册增强
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/denyphotoalbums/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.denyphotoalbums.json
 
 Package: com.Axs.designer
 Version: 1.5.5
@@ -3103,7 +3103,7 @@ Author: JunesiPhone
 Depiction: https://t.me/wxfx8
 Icon: https://axs66.github.io/pro/icon/designer.png
 Name: Designer 锁屏美化
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/designer/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.designer.json
 
 Package: com.Axs.dismissalert
 Version: 1.0.0
@@ -3141,7 +3141,7 @@ Description: Pasteboard shortcuts on your keyboard dock!
 Author: udevs
 Icon: https://axs66.github.io/pro/icon/dockx.png
 Name: DockX
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/dockx/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.dockx.json
 
 Package: com.Axs.dynamicislandanimation
 Version: 1.1.8
@@ -3343,7 +3343,7 @@ Description: 在锁屏界面上，显示将来几天的节日，效果看截图�
 Author: SGWC
 Icon: https://axs66.github.io/pro/icon/events.png
 Name: Events锁屏日历
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/events/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.events.json
 Sponsor: Axs
 
 Package: com.Axs.ezswipe
@@ -3435,7 +3435,7 @@ Description: Filza unlock full functionality, the main program please install in
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/filza.png
 Name: Filza Crack
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.filzacrack.json
 
 Package: com.Axs.filzacrack
 Version: 1.1-9
@@ -3453,7 +3453,7 @@ Description: Filza解锁全部功能，请在官方源安装Filza。Netskao新�
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/filza.png
 Name: Filza Crack
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/filzacrack/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.filzacrack.json
 
 Package: com.Axs.filzaswipeselect
 Version: 0.0.2
@@ -3545,7 +3545,7 @@ Description: FLEXList is a wrapper tool for FLEX Tool
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/FLEXList.png
 Name: FLEXList 调试工具
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.flexlist.json
 
 Package: com.Axs.floating-view
 Version: 1.6.0-6
@@ -3653,7 +3653,7 @@ Author: Axs
 Depiction: https://glasscape-icon.app.workbuddy.host/?sharecode=EN73JRSGA3
 Icon: https://glasscape-icon.app.workbuddy.host/icon.png?sharecode=EN73JRSGA3
 Name: GlasscapeX
-SileoDepiction: https://glasscape-icon.app.workbuddy.host/depiction.json?sharecode=EN73JRSGA3
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.glasssuitex.json
 
 Package: com.Axs.glasssuitex
 Version: 1.5
@@ -3681,7 +3681,7 @@ Author: Axs
 Depiction: https://glasscape-icon.app.workbuddy.host/?sharecode=EN73JRSGA3
 Icon: https://glasscape-icon.app.workbuddy.host/icon.png?sharecode=EN73JRSGA3
 Name: GlasscapeX
-SileoDepiction: https://glasscape-icon.app.workbuddy.host/depiction.json?sharecode=EN73JRSGA3
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.glasssuitex.json
 
 Package: com.Axs.googletranslatedownload
 Version: 1.0.0
@@ -3823,7 +3823,7 @@ Description: 删除图层时间限制，屏蔽服务器闪退。去你妈的图�
 Author: 1aaa3
 Icon: https://axs66.github.io/pro/icon/dy.png
 Name: 图层破解插件1aaa3
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.hooktcs.json
 
 Package: com.Axs.horizontalsliders
 Version: 0.0.1
@@ -4068,7 +4068,7 @@ Description: 关于系统输入法和微信输入法的一些自定义，让键�
 Author: baiy
 Icon: https://axs66.github.io/pro/icon/keyboardhook.png
 Name: KeyboardHook原生输入法自定义
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/keyboardhook/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.keyboardhook.json
 
 Package: com.Axs.keyboardhook
 Version: 2.1-3+debug
@@ -4086,7 +4086,7 @@ Description: 关于系统输入法和微信输入法的一些自定义，包括�
 Author: baiy
 Icon: https://axs66.github.io/pro/icon/keyboardhook.png
 Name: KeyboardHook原生输入法自定义
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/keyboardhook/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.keyboardhook.json
 
 Package: com.Axs.keyboards
 Version: 3.0
@@ -4105,7 +4105,7 @@ Description: 在很多时候输入，手机总默认自带键盘，且不能更�
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/keyboards.png
 Name: 强制使用第三方键盘
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.keyboards.json
 Sponsor: Axs
 
 Package: com.Axs.ksctzs
@@ -4196,7 +4196,7 @@ Description: 灵动岛GIF背景!无根用户需要在https://axs66.github.io/pro
 Author: liuf
 Icon: https://axs66.github.io/pro/icon/lddgifbg.png
 Name: 灵动岛GIF背景
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/lddgifbg/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lddgifbg.json
 
 Package: com.Axs.lddxz
 Version: 1.3.7
@@ -4212,7 +4212,7 @@ Description: 一键安装挂载音乐岛录屏岛，需配合真皮多巴胺。<
 Author: lddxz
 Icon: https://axs66.github.io/pro/icon/lddxz.png
 Name: 灵动岛旋转
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/lddxz/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lddxz.json
 
 Package: com.Axs.libnotifications
 Version: 0.3-6-1+debug
@@ -4291,7 +4291,7 @@ Author: MrShi
 Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/lingdongdao.png
 Name: 灵动岛自定义
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/lingdongdao/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lingdongdao.json
 
 Package: com.Axs.liquidass
 Version: 7.alpha
@@ -4469,7 +4469,7 @@ Description: 适配任何带锁屏歌词的应用！不用授权也可以使用�
 Author: Mika <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/lyric.png
 Name: 桌面歌词
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lyric.json
 
 Package: com.Axs.milkyway
 Version: 5.2.0-1
@@ -4577,7 +4577,7 @@ Author: JunesiPhone
 Depiction: Axs
 Icon: https://axs66.github.io/pro/icon/movenotification16.png
 Name: MoveNotification16
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.movenotification16.json
 
 Package: com.Axs.mshfplayer
 Version: 0.0.1
@@ -4850,7 +4850,7 @@ Description: Bypass passcode in many ways临时绕过人脸，WiFi自动解锁�
 Author: M哥 <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/passby.png
 Name: Passby智能化面容
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.passby.json
 
 Package: com.Axs.picsewvip
 Version: 1.0.0
@@ -4867,7 +4867,7 @@ Description: App Store搜索Picsew，一款非常好用的长截图软件！本�
 Author: x <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/picsew.png
 Name: Picsew长截图 vip
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.picsewvip.json
 
 Package: com.Axs.pictapro
 Version: 1.0.0
@@ -5161,7 +5161,7 @@ Description: ReachPlayer便捷访问音乐专辑
 Author: ETHN
 Icon: https://axs66.github.io/pro/icon/reachplayer.png
 Name: ReachPlayer音乐专辑
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/reachplayer/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.reachplayer.json
 
 Package: com.Axs.recordanywhere
 Version: 1.1.0
@@ -5197,7 +5197,7 @@ Description: Pause/resume video recording.使用相机拍摄视频的时候，�
 Author: PoomSmart
 Icon: https://axs66.github.io/pro/icon/camera.png
 Name: RecordPause录像暂停
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.recordpause.json
 
 Package: com.Axs.recordpause
 Version: 2.0.5
@@ -5215,7 +5215,7 @@ Description: Pause/resume video recording.模仿iOS18功能，在开启相机录
 Author: PoomSmart <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/camera.png
 Name: RecordPause录像暂停
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.recordpause.json
 
 Package: com.Axs.redbookpure
 Version: 1.1.6-3
@@ -5270,7 +5270,7 @@ Author: Paisseon
 Depiction: 破解应用内购，不是100%能行。
 Icon: https://paisseon.github.io/icons/Satella.png
 Name: Satella
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.satella.json
 
 Package: com.Axs.screencore
 Version: 1.0.6-1
@@ -5323,7 +5323,7 @@ Description: 设置自定义、归类插件，源内有汉化包。
 Author: SOPPPra
 Icon: https://axs66.github.io/pro/icon/SettingsRevamp.png
 Name: SettingsRevamp(rootless)
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/settingsrevamp/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.settingsrevamp.json
 
 Package: com.Axs.settingsrevamp
 Version: 3.0.1
@@ -5343,7 +5343,7 @@ Author: SOPPPra
 Depiction: Axs
 Icon: https://axs66.github.io/pro/icon/SettingsRevamp.png
 Name: SettingsRevamp越狱插件收纳
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/settingsrevamp/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.settingsrevamp.json
 
 Package: com.Axs.settingswidgetss
 Version: 1.2.3
@@ -5362,7 +5362,7 @@ Description: 将好看的小部件带到设置首页！
 Author: shepgoba
 Icon: https://axs66.github.io/pro/icon/settingswidgetss.png
 Name: SettingsWidgets设置小部件
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.settingswidgetss.json
 
 Package: com.Axs.shortlook
 Version: 1.0.24
@@ -5434,7 +5434,7 @@ Description: Small Notification Banners. Support iOS15+
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/SmallBanners.png
 Name: SmallBanners 小通知横
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.smallbanners.json
 
 Package: com.Axs.smallboards
 Version: 1.1
@@ -5470,7 +5470,7 @@ Description: Discretely take a photo or record a video from anywhere, even with 
 Author: Spark <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/camera.png
 Name: 隐私相机SneakyCam
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.sneakycam.json
 
 Package: com.Axs.souvenir
 Version: 1.14
@@ -5488,7 +5488,7 @@ Description: Lockscreen customization tweak!
 Author: Elio Feghali
 Icon: https://axs66.github.io/pro/icon/eliofeghali.png
 Name: Souvenir锁屏自定义
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.souvenir.json
 
 Package: com.Axs.spectrums
 Version: 1.0
@@ -5506,7 +5506,7 @@ Description: 去掉音轨在17系统上面的小黑块，动感专辑圆环均�
 Author: Simon
 Icon: https://axs66.github.io/pro/icon/spectrums.png
 Name: 去除ios17岛内频谱黑块
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.spectrums.json
 
 Package: com.Axs.split-view-pro
 Version: 1.3.7
@@ -5524,7 +5524,7 @@ Description: 分屏，不必太复杂，一切从简即可。
 Author: sunshinesong
 Icon: https://axs66.github.io/pro/icon/svp.png
 Name: SVP分屏独立版
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/split-view-pro/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.split-view-pro.json
 Ts: sp-sss
 
 Package: com.Axs.split-view-pro
@@ -5543,7 +5543,7 @@ Description: 免费的分屏插件，不必太复杂，一切从简即可。
 Author: A
 Icon: https://axs66.github.io/pro/icon/svp.png
 Name: SVP分屏独立版
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/split-view-pro/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.split-view-pro.json
 Ts: sp-sss
 
 Package: com.Axs.split-view-pro-helper
@@ -5562,7 +5562,7 @@ Description: 假如Svp分屏安装出现安全模式，可以安装此依赖试�
 Author: sunshinesong
 Icon: https://axs66.github.io/pro/icon/svp.png
 Name: Svp分屏独立版 依赖
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.split-view-pro-helper.json
 Ts: sp-sss
 
 Package: com.Axs.springanimations
@@ -5835,7 +5835,7 @@ Description: 通过传奇的 SwipeExpander 调整的完全重制，重塑您的�
 Author: MiRO
 Icon: https://axs66.github.io/pro/sileodepiction/SwipeExtenderX/icon.png
 Name: SwipeExtenderX
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/SwipeExtenderX/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.swipeextender.json
 
 Package: com.Axs.swipeextenderx
 Version: 0.0.2
@@ -5853,7 +5853,7 @@ Description: 对插件设置进行汉化，方便你我他。
 Author: A
 Icon: https://axs66.github.io/pro/icon/swipeextender.png
 Name: SwipeExtenderX汉化
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/SwipeExtenderX/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.swipeextenderx.json
 
 Package: com.Axs.tapticboard
 Version: 1.2
@@ -5870,7 +5870,7 @@ Description: Taptic keyboard without any lag!原生键盘添加震动反馈。
 Author: P2KDev <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/tapticboard.png
 Name: TapticBoard键盘震动
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.tapticboard.json
 
 Package: com.Axs.textyle3
 Version: 1.0.1
@@ -5972,7 +5972,7 @@ Description: Displays your touch interactions! 显示触摸屏幕的轨迹；很
 Author: Lessica
 Icon: https://axs66.github.io/pro/icon/TVZ.png
 Name: Touch-Viz触摸轨迹
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/touchvis/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.touchvis.json
 
 Package: com.Axs.trolldecryptjb
 Version: 1.3.1-1
@@ -6009,7 +6009,7 @@ Author: PoomSmart
 Depiction: Axs
 Icon: https://axs66.github.io/pro/icon/trollleds.png
 Name: TrollLEDs手电筒
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.trollleds.json
 
 Package: com.Axs.trollopenextension
 Version: 0.4.0-1+debug
@@ -6066,7 +6066,7 @@ Description: TrollVNC is a VNC server for iOS devices, allowing remote access an
 Author: 82Flex <82flex@gmail.com>
 Icon: https://axs66.github.io/pro/icon/trollvnc.png
 Name: TrollVNC
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/trollvnc/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.trollvnc.json
 
 Package: com.Axs.turdusmerula
 Version: 1.0.2
@@ -6121,7 +6121,7 @@ Tag: role::hacker
 Author: Elias Limneos
 Icon: https://axs66.github.io/pro/icon/TweakIcon.png
 Name: uncar 封包主题解压
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.uncar.json
 
 Package: com.Axs.virtualmemory
 Version: 2.0
@@ -6228,7 +6228,7 @@ Description: 在iOS 支持的 watchOS 更新的系统上配对 Apple Watch
 Author: 34306
 Icon: https://axs66.github.io/pro/icon/watched.png
 Name: watched
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.watched.json
 
 Package: com.Axs.wcplugins.rootless
 Version: 0.1-6
@@ -6514,7 +6514,7 @@ Description: 在注销前是解锁状态的情况下，注销后自动跳过人�
 Author: Brend0n <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/settings.png
 Name: 注销不锁屏
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.zxbsp.json
 
 Package: com.CBZ.82crack
 Version: 0.0.2
@@ -6550,7 +6550,7 @@ Description: 让你的键盘更加花里胡哨！
 Author: Doki
 Icon: https://axs66.github.io/pro/icon/kbstyle.png
 Name: 键盘DIY颜色
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Doki.kbstyle.json
 
 Package: com.HBWechatHelper.ailun
 Version: 2.1.7
@@ -6567,7 +6567,7 @@ Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控
 Author: HuangBai <QQ:1343309363@qq.com>
 Icon: https://qingye-tony.github.io/repo/icons/com.HBWechatHelper.ailun.png
 Name: 黄白助手
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/HBWechat/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.HBWechatHelper.ailun.json
 
 Package: com.HBWechatHelper.ailun
 Version: 2.1.8
@@ -6584,7 +6584,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.HBWechatHelper.ailun.png
 Description: 黄白助手-微信插件，点歌朋友圈一键点赞，禁用控件，设置布局大小，私聊发抢自己的红包，文本转语音，文案语录，群聊管理，朋友圈保存实况 Live 图，消息防撤回，艾特所有人，朋友圈自定义选取位置，消息双击复读，修改气泡，修改按钮图标，修改显示微信号，自动呼出键盘，微信运动一键点赞，头像转发好友，强制下载 dylib 文件，设置全局圆头像，百变消息小尾巴，朋友圈小尾巴，等诸多功能
 Author: HuangBai <QQ:1343309363@qq.com>
 Name: 黄白助手(微信插件)-Rootless
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/HBWechat/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.HBWechatHelper.ailun.json
 
 Package: com.adlayer.roothide
 Version: 0.1.98+roothide
@@ -6884,7 +6884,7 @@ Description: 从主屏幕查看和管理应用数据，持续扩展附加功能�
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/appdata.png
 Name: AppData
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/appdata/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.appdata.json
 
 Package: com.axs.appdata
 Version: 5.2.0-107
@@ -6902,7 +6902,7 @@ Description: 从主屏幕查看和管理应用数据，持续扩展附加功能�
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/appdata.png
 Name: AppData
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/appdata/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.appdata.json
 
 Package: com.axs.appdata
 Version: 5.2.0-81
@@ -6920,7 +6920,7 @@ Description: 从主屏幕查看和管理应用数据，持续扩展附加功能�
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/appdata.png
 Name: AppData
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/appdata/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.appdata.json
 
 Package: com.axs.appguard
 Version: 5.2.0-2
@@ -6980,7 +6980,7 @@ Description: Priority Hub for iOS 16 - 将锁屏通知按应用智能分组。
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/axon.png
 Name: Axon
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/axon/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.axon-f72476.json
 
 Package: com.axs.axsfont
 Version: 5.2.0-22
@@ -7001,7 +7001,7 @@ Description: 全局加载系统字体，直接插件面板导入字体，设置�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/a-font.png
 Name: AxsFont
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/axsfont/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.axsfont.json
 
 Package: com.axs.axsfont
 Version: 5.2.0-26
@@ -7022,7 +7022,7 @@ Description: 全局加载系统字体，直接插件面板导入字体，设置�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/a-font.png
 Name: AxsFont
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/axsfont/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.axsfont.json
 
 Package: com.axs.axsfont
 Version: 5.2.0-9
@@ -7040,7 +7040,7 @@ Description: 全局加载系统字体，直接插件面板导入字体，设置�
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/a-font.png
 Name: AxsFont
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/axsfont/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.axsfont.json
 
 Package: com.axs.axswidget
 Version: 5.2.0-11
@@ -7100,7 +7100,7 @@ Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/bigtime.png
 Name: BigTime
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.bigtime.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-80
@@ -7124,7 +7124,7 @@ Description: 一个简单的锁屏时钟插件，支持在设置面板导入或�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/bigtime.png
 Name: BigTime
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.bigtime.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-81
@@ -7148,7 +7148,7 @@ Description: 一个简单的锁屏时钟插件，支持在设置面板导入或�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/bigtime.png
 Name: BigTime
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/bigtime/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.bigtime.json
 
 Package: com.axs.classicfolders
 Version: 5.2.0-25
@@ -7169,7 +7169,7 @@ Description: 让 iOS 15+ 的桌面文件夹按经典 macOS 风格原位展开。
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/ClassicFolders3.png
 Name: ClassicFolders
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/classicfolders/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.classicfolders-a531b4.json
 
 Package: com.axs.clean
 Version: 5.2.0-10
@@ -7187,7 +7187,7 @@ Description: 这是一款系统快速清理缓存工具。
 Author: Axs & kanuo
 Icon: https://axs66.github.io/pro/icon/clean.png
 Name: AxsClean
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.clean.json
 
 Package: com.axs.clean
 Version: 5.2.0-10
@@ -7205,7 +7205,7 @@ Description: 这是一款系统快速清理缓存工具。
 Author: Axs & kanuo
 Icon: https://axs66.github.io/pro/icon/clean.png
 Name: AxsClean
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.clean.json
 
 Package: com.axs.clean
 Version: 5.2.0-12
@@ -7223,7 +7223,7 @@ Description: 这是一款系统快速清理缓存工具。
 Author: Axs & kanuo
 Icon: https://axs66.github.io/pro/icon/clean.png
 Name: AxsClean
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.clean.json
 
 Package: com.axs.clean
 Version: 5.2.0-12
@@ -7241,7 +7241,7 @@ Description: 这是一款系统快速清理缓存工具。
 Author: Axs & kanuo
 Icon: https://axs66.github.io/pro/icon/clean.png
 Name: AxsClean
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.clean.json
 
 Package: com.axs.clean
 Version: 5.2.0-14
@@ -7259,7 +7259,7 @@ Description: 这是一款系统快速清理缓存工具，如果遇见清理失�
 Author: Axs & kanuo
 Icon: https://axs66.github.io/pro/icon/clean.png
 Name: AxsClean
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.clean.json
 
 Package: com.axs.clean
 Version: 5.2.0-14
@@ -7277,7 +7277,7 @@ Description: 这是一款系统快速清理缓存工具，如果遇见清理失�
 Author: Axs & kanuo
 Icon: https://axs66.github.io/pro/icon/clean.png
 Name: AxsClean
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/clean/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.clean.json
 
 Package: com.axs.clipboard
 Version: 5.2.0-110
@@ -7452,7 +7452,7 @@ Description: 通话来电全屏显示联系人预设头像。
 Author: A
 Icon: https://axs66.github.io/pro/icon/contactsfs.png
 Name: ContactsFS 来电全屏显示头像
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/contactsfs/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.contactsfs.json
 
 Package: com.axs.cpufree
 Version: 5.2.0-68
@@ -7487,7 +7487,7 @@ Description: 一个强大的 iOS 温控管理插件，接管系统温控决策�
 Author: Axs<qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/cpufree.png
 Name: CPU Free
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.cpufree.json
 
 Package: com.axs.cpufree
 Version: 5.2.0-72
@@ -7525,7 +7525,7 @@ Description: 一个强大的 iOS 温控管理插件，接管系统温控决策�
 Author: Axs<qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/cpufree.png
 Name: CPU Free
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/cpufree/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.cpufree.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-101
@@ -7549,7 +7549,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-19
@@ -7570,7 +7570,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-38
@@ -7592,7 +7592,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-62
@@ -7614,7 +7614,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-71
@@ -7636,7 +7636,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-75
@@ -7658,7 +7658,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-82
@@ -7680,7 +7680,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-96
@@ -7704,7 +7704,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-99
@@ -7728,7 +7728,7 @@ Description: 状态栏信号/网络/电量三合一圆环图标。
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/duostatus.png
 Name: DuoStatus
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/duostatus/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.fps
 Version: 5.2.0-8
@@ -7808,7 +7808,7 @@ Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/ips.png
 Name: IPSLog
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.ipslog.json
 
 Package: com.axs.ipslog
 Version: 5.2.0-31
@@ -7829,7 +7829,7 @@ Description: 设置内一键查看与分析设备上的 .ips 崩溃日志，快�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/ips.png
 Name: IPSLog
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.ipslog.json
 
 Package: com.axs.keyboardtools
 Version: 5.2.0-118
@@ -7853,7 +7853,7 @@ Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/keyboardtools.png
 Name: KeyboardTools
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.keyboardtools.json
 
 Package: com.axs.keyboardtools
 Version: 5.2.0-118
@@ -7877,7 +7877,7 @@ Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/keyboardtools.png
 Name: KeyboardTools
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.keyboardtools.json
 
 Package: com.axs.keyboardtools
 Version: 5.2.0-195
@@ -7901,7 +7901,7 @@ Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/keyboardtools.png
 Name: KeyboardTools
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.keyboardtools.json
 
 Package: com.axs.keyboardtools
 Version: 5.2.0-196
@@ -7925,7 +7925,7 @@ Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/keyboardtools.png
 Name: KeyboardTools
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.keyboardtools.json
 
 Package: com.axs.keyboardtools
 Version: 5.2.0-27
@@ -7946,7 +7946,7 @@ Description: 键盘文本编辑工具栏，在键盘上方提供复制/粘贴/�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/keyboardtools.png
 Name: KeyboardTools
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.keyboardtools.json
 
 Package: com.axs.lockplayer
 Version: 3.22
@@ -8106,7 +8106,7 @@ Description: Snapper3 截图标记扩展插件。
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3Tag
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3tag/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-203
@@ -8159,7 +8159,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-206
@@ -8212,7 +8212,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-256
@@ -8265,7 +8265,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-269
@@ -8319,7 +8319,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-280
@@ -8373,7 +8373,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-295
@@ -8429,7 +8429,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-302
@@ -8487,7 +8487,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-307
@@ -8545,7 +8545,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-318
@@ -8603,7 +8603,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-320
@@ -8661,7 +8661,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper3tag
 Version: 5.2.0-326
@@ -8719,7 +8719,7 @@ Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + O
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper3 Expand
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper3tag.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-26
@@ -8755,7 +8755,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-26
@@ -8791,7 +8791,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-32
@@ -8827,7 +8827,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-32
@@ -8863,7 +8863,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-40
@@ -8899,7 +8899,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-40
@@ -8935,7 +8935,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-44
@@ -8971,7 +8971,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-44
@@ -9007,7 +9007,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-45
@@ -9043,7 +9043,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-45
@@ -9079,7 +9079,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-60
@@ -9115,7 +9115,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.snapper4
 Version: 5.2.0-62
@@ -9151,7 +9151,7 @@ Description: 这是一款截图工具。
 Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Name: Snapper 4
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/snapper4/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.snapper4.json
 
 Package: com.axs.switchicon
 Version: 5.2.0-131
@@ -9267,7 +9267,7 @@ Description: 集中收纳统一管理越狱插件与第三方 App 设置，一�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
 Name: TweaksHub
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.tweakshub.json
 
 Package: com.axs.tweakshub
 Version: 5.2.0-83
@@ -9294,7 +9294,7 @@ Description: 集中收纳统一管理越狱插件与第三方 App 设置，支�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
 Name: TweaksHub
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.tweakshub.json
 
 Package: com.axs.tweakshub
 Version: 5.2.0-86
@@ -9321,7 +9321,7 @@ Description: 集中收纳统一管理越狱插件与第三方 App 设置，支�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
 Name: TweaksHub
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.tweakshub.json
 
 Package: com.axs.tweakshub
 Version: 5.2.0-88
@@ -9348,7 +9348,7 @@ Description: 集中收纳统一管理越狱插件与第三方 App 设置，支�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
 Name: TweaksHub
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.tweakshub.json
 
 Package: com.axs.tweakshub
 Version: 5.2.0-92
@@ -9375,7 +9375,7 @@ Description: 集中收纳统一管理越狱插件与第三方 App 设置，支�
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/tweakshub.png
 Name: TweaksHub
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/tweakshub/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.tweakshub.json
 
 Package: com.axs.wcplugins.rootless
 Version: 0.1-7
@@ -9393,7 +9393,7 @@ Description: 微信插件管理
 Author: Mao
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Name: 微信插件管理
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.wcplugins.rootless-85ad2e.json
 
 Package: com.axs.zzfilter
 Version: 5.2.0-8
@@ -9414,7 +9414,7 @@ Description: 转转筛选助手
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/zzfilter.png
 Name: ZZFilter
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/zzfilter/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.zzfilter.json
 
 Package: com.be-huge.floating-view
 Version: 1.5.7-1
@@ -11997,7 +11997,7 @@ Author: CreatureSurvive <support@creaturecoding.com>
 Depiction: https://creaturecoding.com/?page=depiction&id=shuffle
 Icon: https://qingye-tony.github.io/repo/icons/com.creaturecoding.shuffle.png
 Name: Shuffle越狱插件收纳
-SileoDepiction: https://creaturecoding.com/sileo/depiction/?package_id=shuffle
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.creaturecoding.shuffle.json
 
 Package: com.custom.ctclient.donk
 Version: 1.2
@@ -13148,7 +13148,7 @@ Description: 模仿iOS18唤醒Siri边框效果，无设置项。安装即生效-
 Author: tangerine
 Icon: https://axs66.github.io/pro/icon/siri.png
 Name: EdgeSiri
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/edgesiri/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.edge.siri.json
 
 Package: com.ethxnn88.visibleisland
 Version: 2.0
@@ -13168,7 +13168,7 @@ Depiction: https://ethxnn88.github.io/repo/depiction/web/com.ethxnn88.visibleisl
 Icon: https://ethxnn88.github.io/repo/assets/com.ethxnn88.visibleisland/icon.png
 Moderndepiction: https://ethxnn88.github.io/repo/depiction/native/com.ethxnn88.visibleisland.json
 Name: VisibleIsland
-SileoDepiction: https://ethxnn88.github.io/repo/depiction/native/com.ethxnn88.visibleisland.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.ethxnn88.visibleisland.json
 Tags: compatible_min::ios16.0, compatible_max::ios16.6.1
 
 Package: com.example.wifileasekeeper
@@ -13208,7 +13208,7 @@ Description: The first real iOS system cleanup and management utility
 Author: Ivano Bilenchi
 Icon: https://axs66.github.io/pro/icon/iCleanerPro.png
 Name: iCleaner Pro 小扫把
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/icleanerpro/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.exile90.icleanerpro.json
 
 Package: com.flex2areo.apptools15roothide
 Version: 2.9.2
@@ -13520,7 +13520,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.hk.rootless.cc.png
 Description: 集合的控制中心模块：定位、注销、设置、VPN、自动亮度、截屏、锁屏、一键清角标、微信扫码、支付宝扫码、双卡切换、蜂窝切换、迷你音量-亮度、启动QX/推特/油管/Filza/Sileo/Tg等、静音、实时CPU使用率、系统运行时间、Snapper2、微信/支付宝付款码、抬起唤醒等。感谢Skypain、Netskao、SOPPPra、MTAC、P2KDev、jailbreak365 +、AnubisTweaks、真皮等各位大佬！！！
 Author: 妖刀
 Name: CCLess++(rootless)
-SileoDepiction: https://axs6.github.io/repo/sileodepiction/CCLess/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.hk.rootless.cc.json
 
 Package: com.hk.rootless.cc
 Version: 2.0.6
@@ -13538,7 +13538,7 @@ Description: 超级控制中心模块集合！
 Author: 妖刀
 Icon: https://qingye-tony.github.io/repo/icons/com.hk.rootless.cc.png
 Name: CCLess++(rootless)
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/CCLess/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.hk.rootless.cc.json
 
 Package: com.huami.ChoicyConfigPin
 Version: 1.0-2
@@ -15944,7 +15944,7 @@ Description: iOS内购插件，适用于小部分本地验证应用,若无效可
 Author: iosrxwy
 Icon: https://axs66.github.io/pro/icon/LockScreen.png
 Name: heiheipay
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.iosrxwy.heiheipay.json
 
 Package: com.itzzace.ytkace
 Version: 0.8.3
@@ -16174,7 +16174,7 @@ Description: Troll SpringBoard into thinking it's running on iPadOS.
 Author: khanhduytran0
 Depiction: https://khanhduytran0.github.io/repo/depictions/web/?p=com.kdt.trollpad
 Name: TrollPad
-SileoDepiction: https://khanhduytran0.github.io/repo/depictions/native/com.kdt.trollpad/depiction.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.kdt.trollpad.json
 
 Package: com.kdt.trollpad
 Version: 1.3
@@ -16193,7 +16193,7 @@ Description: Troll SpringBoard into thinking it's running on iPadOS.
 Author: khanhduytran0
 Depiction: https://khanhduytran0.github.io/repo/depictions/web/?p=com.kdt.trollpad
 Name: TrollPad
-SileoDepiction: https://khanhduytran0.github.io/repo/depictions/native/com.kdt.trollpad/depiction.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.kdt.trollpad.json
 
 Package: com.kdt.trollpad
 Version: 1.3
@@ -16212,7 +16212,7 @@ Description: Troll SpringBoard into thinking it's running on iPadOS.
 Author: khanhduytran0
 Depiction: https://khanhduytran0.github.io/repo/depictions/web/?p=com.kdt.trollpad
 Name: TrollPad
-SileoDepiction: https://khanhduytran0.github.io/repo/depictions/native/com.kdt.trollpad/depiction.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.kdt.trollpad.json
 
 Package: com.ketty.meowtimemachine
 Version: 0.0.1-106+debug
@@ -17317,7 +17317,7 @@ Description: Floating Noise Cancellation control next to volume slider
 Author: Ethan Whited
 Icon: https://axs66.github.io/pro/icon/AirPods2Pro.png
 Name: AirpodsCompanion
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.nahtedetihw.airpodscompanion.json
 
 Package: com.nan.deb
 Version: 0.3.0
@@ -17334,7 +17334,7 @@ Description: deb 工具，普通解压，普通打包，批量解压，批量打
 Author: zhaonan
 Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
 Name: deb
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.nan.deb.json
 
 Package: com.nan.deb
 Version: 0.3.0
@@ -17351,7 +17351,7 @@ Description: deb 工具，普通解压，普通打包，批量解压，批量打
 Author: zhaonan
 Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
 Name: deb
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.nan.deb.json
 
 Package: com.nan.deb
 Version: 0.3.0
@@ -17368,7 +17368,7 @@ Description: deb 工具，普通解压，普通打包，批量解压，批量打
 Author: zhaonan
 Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
 Name: deb
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.nan.deb.json
 
 Package: com.nan.debd
 Version: 0.4.2
@@ -17436,7 +17436,7 @@ Description: 尝试保存 apt 缓存目录下所有 deb
 Author: zhaonan <invalidunit@icloud.com>
 Icon: https://axs66.github.io/pro/icon/givemedeb.png
 Name: Give me deb
-SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.givemedeb/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.nan.givemedeb.json
 
 Package: com.nan.injectipa
 Version: 1.4-4
@@ -17693,7 +17693,7 @@ Description: Decrypt iOS Apps and Plugins, Supports iOS15+, Only Tested iOS16.1
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/dumpdecrypter.png
 Name: DumpDecrypter
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/dumpdecrypter/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.netskao.dumpdecrypter.json
 
 Package: com.netskao.dumpdecrypter
 Version: 1.5-1
@@ -17711,7 +17711,7 @@ Description: Decrypt iOS Apps and Plugins, Supports iOS15+, Only Tested iOS16.1
 Author: Netskao
 Icon: https://axs66.github.io/pro/icon/dumpdecrypter.png
 Name: DumpDecrypter
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/dumpdecrypter/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.netskao.dumpdecrypter.json
 
 Package: com.netskao.filzacrack
 Version: 1.1-9
@@ -17785,7 +17785,7 @@ Description: A better way to multitask! Fix support for iOS15+
 Author: c1d3r
 Icon: https://axs66.github.io/pro/icon/PullOverPro.png
 Name: PullOver Pro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.netskao.pulloverpro.json
 
 Package: com.nx.accode
 Version: 1.0
@@ -17841,7 +17841,7 @@ Description: Jailbrea!
 Author: Crassna
 Icon: https://axs66.github.io/pro/icon/applecard.png
 Name: App Lecard 分屏插件
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/applecard/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.nx.appcardlite.json
 
 Package: com.nx.stheno
 Version: 1.0-END
@@ -18423,7 +18423,7 @@ Author: 清野
 Depiction: https://xingdong-roothide.app.workbuddy.host/?sharecode=CFCT3PUH7J
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.switchart.png
 Name: 星瞳开关
-SileoDepiction: https://xingdong-roothide.app.workbuddy.host/depiction.json?sharecode=CFCT3PUH7J
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.switchart.json
 
 Package: com.qingye.switchart
 Version: 4.9.1.8
@@ -18465,7 +18465,7 @@ Author: 清野
 Depiction: https://xingdong-rootless-page.app.workbuddy.host/?sharecode=INZZ22O2D5
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.switchart.png
 Name: 星瞳开关
-SileoDepiction: https://xingdong-rootless-page.app.workbuddy.host/depiction.json?sharecode=INZZ22O2D5
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.switchart.json
 
 Package: com.qy.freememory
 Version: 4.9.1.3
@@ -20220,7 +20220,7 @@ Author: kanuo
 Dev: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/depictions/icon/snapbackup.png
 Name: SnapBackup 备份恢复
-SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.snapbackup.json
 
 Package: com.snapbackup
 Version: 3.8.11
@@ -20269,7 +20269,7 @@ Author: kanuo
 Dev: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/depictions/icon/snapbackup.png
 Name: SnapBackup 备份恢复
-SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.snapbackup.json
 
 Package: com.snapbackup
 Version: 3.8.3
@@ -20313,7 +20313,7 @@ Author: kanuo
 Dev: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/depictions/icon/snapbackup.png
 Name: SnapBackup 备份恢复
-SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.snapbackup.json
 
 Package: com.snapbackup
 Version: 3.8.3
@@ -20357,7 +20357,7 @@ Author: kanuo
 Dev: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/depictions/icon/snapbackup.png
 Name: SnapBackup 备份恢复
-SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.snapbackup.json
 
 Package: com.spark.libsparkapplist
 Version: 1.1.0~rootless
@@ -20393,7 +20393,7 @@ Tag: role::developer
 Author: Spark
 Icon: https://axs66.github.io/pro/icon/TweakIcon.png
 Name: libsparkcolourpicker
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.spark.libsparkcolourpicker.json
 Sponsor: spark
 
 Package: com.spark.snowboard
@@ -20415,7 +20415,7 @@ Description: Snowboard theming engine
 Author: Spark & Dennis D. Bednarz
 Icon: https://axs66.github.io/pro/icon/snowboard.png
 Name: SnowBoard
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.spark.snowboard.json
 
 Package: com.spark.snowboard
 Version: 1.5.50
@@ -20436,7 +20436,7 @@ Description: Snowboard本体，所有扩展都将依赖此插件，单独使用�
 Author: Spark & Dennis D. Bednarz
 Icon: https://s1.imagehub.cc/images/2025/02/16/6184f5a172c0da2db10df7ddce6977bc.png
 Name: SnowBoard
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.spark.snowboard.json
 
 Package: com.subdiox.storeswitcher2
 Version: 1.0.1
@@ -20545,7 +20545,7 @@ Description: 分屏，不必太复杂，一切从简即可。
 Author: sunshinesong
 Icon: https://axs66.github.io/pro/icon/split.png
 Name: split-view-pro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/split-view-pro/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sunshinesong.split-view-pro.json
 Ts: sp-sss
 
 Package: com.susu.fuckwechatads
@@ -20711,7 +20711,7 @@ Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This v
 Author: TIGI Software
 Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.tigisoftware.filza64bit
 Version: 4.0.1-4
@@ -20730,7 +20730,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.tigisoftware.filza64bit
 Version: 4.0.1-4~roothide
@@ -20749,7 +20749,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 11+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.tigisoftware.filza64bit
 Version: 5.0.1-2
@@ -20769,7 +20769,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.tigisoftware.filza64bit
 Version: 5.0.1-2
@@ -20789,7 +20789,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.tigisoftware.filza64bit
 Version: 5.0.1-3
@@ -20809,7 +20809,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.tigisoftware.filza64bit
 Version: 5.0.1-3
@@ -20829,7 +20829,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.tigisoftware.filza64bit
 Version: 5.0.1-4
@@ -20849,7 +20849,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.tigisoftware.filza64bit
 Version: 5.0.1-6
@@ -20869,7 +20869,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.tigisoftware.filza64bit.png
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tigisoftware.filza64bit.json
 
 Package: com.trifecta.akara
 Version: 2.0.2
@@ -20904,7 +20904,7 @@ Description: 适用于 iOS 15 及更高版本的独立圆形应用启动器，�
 Author: Tsangbaby
 Icon: https://axs66.github.io/pro/icon/galaxy.png
 Name: Galaxy 启动器
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/galaxy/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tsangbaby.galaxy.json
 
 Package: com.tsangbaby.galaxy
 Version: 5.2.0-6
@@ -20922,7 +20922,7 @@ Description: 适用于 iOS 15 及更高版本的独立圆形应用启动器，�
 Author: Tsangbaby
 Icon: https://axs66.github.io/pro/icon/galaxy.png
 Name: Galaxy 启动器
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/galaxy/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.tsangbaby.galaxy.json
 
 Package: com.tsangbaby.pulloverx
 Version: 1.4.6
@@ -21976,7 +21976,7 @@ Description: 将你的抖音插件收纳起来
 Author: DYStorage Contributors
 Icon: https://TrollStoreX.Github.io/sileodepiction/DYStorage/icon.png
 Name: 抖音插件收纳
-SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/DYStorage/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.xlzs001.dystorages.json
 
 Package: com.xlzs001.dystorages
 Version: 1.2.76
@@ -21995,7 +21995,7 @@ Description: 将你的抖音插件收纳起来
 Author: DYStorage Contributors
 Icon: https://TrollStoreX.Github.io/sileodepiction/DYStorage/icon.png
 Name: 抖音插件收纳
-SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/DYStorage/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.xlzs001.dystorages.json
 
 Package: com.xuuz.douyinhelper
 Version: 2.3-2
@@ -23294,7 +23294,7 @@ Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直�
 Author: Amy While & Axs
 Icon: https://axs66.github.io/pro/icon/sileo.png
 Name: Sileo 无根
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.coolstar.sileo.json
 
 Package: org.mlgm.sileo
 Version: 2.5.1-22
@@ -23314,7 +23314,7 @@ Description: A modern APT package manager frontend
 Author: Amy While <me@anamy.gay>
 Icon: https://getsileo.app/img/icon.png
 Name: Sileo
-SileoDepiction: https://featuredpage.getsileo.app/depiction.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.mlgm.sileo.json
 
 Package: org.mr.voicechangerx-rootless
 Version: 2.4-136
@@ -23332,7 +23332,7 @@ Description: 一款非常好玩的变声器插件，只能用于系统电话。
 Author: limneos <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/voicechanger.png
 Name: VoiceChanger XS通话变声器
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/voicechanger/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.mr.voicechangerx-rootless.json
 
 Package: org.swift.protobuf.swiftprotobuf
 Version: 1.29.0
@@ -23428,7 +23428,7 @@ Author: Lessica
 Depiction: Axs
 Icon: https://axs66.github.io/pro/icon/colorful.png
 Name: ColorfulWallpaperX
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/wiki.qaq.colorfulwallpaperx.json
 
 Package: wiki.qaq.fila
 Version: 0.5.4
@@ -23699,7 +23699,7 @@ Author: lzsxcl
 Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/o2pro.png
 Name: o2Pro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/o2pro/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/xc.lzsxcl.o2pro.json
 
 Package: xc.lzsxcl.o2pro
 Version: 18.9.18-1
@@ -23718,7 +23718,7 @@ Author: lzsxcl
 Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/o2pro.png
 Name: o2Pro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/o2pro/js.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/xc.lzsxcl.o2pro.json
 
 Package: xhs.x
 Version: 2.0.2
