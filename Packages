@@ -1844,7 +1844,7 @@ Description: 本插件非常的好用！推荐！
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/Axon.png
 Name: Axon美化通知
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.Axon.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.Axon-d5c339.json
 Sponsor: Axs
 
 Package: com.Axs.BebopKeys
@@ -2901,7 +2901,7 @@ Author: CoolStar
 Depiction: https://trollstore.yourepo.com/
 Icon: https://axs66.github.io/pro/icon/ClassicFolders3.png
 Name: ClassicFolders 3
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.classicfolders.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.classicfolders-eb2e0c.json
 
 Package: com.Axs.classickeyboardxs
 Version: 1.1-8
@@ -4399,7 +4399,7 @@ Description: 锁屏播放器，想隐藏原生自带的播放器，可以在源�
 Author: lhh
 Icon: https://axs66.github.io/pro/icon/lockplayer.png
 Name: LockPlayer锁屏播放器
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lockplayer.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lockplayer-d01470.json
 
 Package: com.Axs.lockplayer
 Version: 2.9
@@ -4417,7 +4417,7 @@ Description: 锁屏播放器，想隐藏原生自带的播放器，可以在源�
 Author: lhh
 Icon: https://axs66.github.io/pro/icon/lockplayer.png
 Name: LockPlayer锁屏播放器
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lockplayer.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lockplayer-d01470.json
 
 Package: com.Axs.lockscreen
 Version: 1.1
@@ -6246,7 +6246,7 @@ Description: 将主流插件集中管理。
 Author: Mao
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Name: 微信插件管理
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.wcplugins.rootless.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.wcplugins.rootless-bccbdc.json
 
 Package: com.Axs.weifeng
 Version: 1.0
@@ -7970,7 +7970,7 @@ Description:
 Author: Ethan Whited & lhh & Axs
 Icon: https://axs66.github.io/pro/icon/lockplayer.png
 Name: LockPlayer 锁屏迷你播放器
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.lockplayer.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.lockplayer-b2b2dc.json
 
 Package: com.axs.lockplayer
 Version: 3.22
@@ -7994,7 +7994,7 @@ Description:
 Author: Ethan Whited & lhh & Axs
 Icon: https://axs66.github.io/pro/icon/lockplayer.png
 Name: LockPlayer 锁屏迷你播放器
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.lockplayer.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.lockplayer-b2b2dc.json
 
 Package: com.axs.mediafloater
 Version: 5.2.0-7
