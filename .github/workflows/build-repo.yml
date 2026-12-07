@@ -39,6 +39,9 @@ jobs:
       - name: Inject icons from icons/
         run: python3 tools/inject_icons.py
 
+      - name: Build Sileo depictions
+        run: python3 tools/build_sileodepictions.py
+
       - name: Compress Packages
         run: gzip -k -f Packages
 
@@ -72,7 +75,7 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add Packages Packages.gz Release
+          git add Packages Packages.gz Release sileodepiction
           # 无变化就不推送，避免空 push 撞上远程更新
           if git diff --cached --quiet; then
             echo "No index changes, skip push"
