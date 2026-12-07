@@ -210,14 +210,6 @@ def build_json(f):
         {"class": "DepictionSubheaderView", "title": "插件信息",
          "useBoldText": True, "useBottomMargin": False},
         *info,
-        {"class": "DepictionSeparatorView"},
-        {"class": "DepictionSubheaderView", "title": "软件源",
-         "useBoldText": True, "useBottomMargin": False},
-        row("源名称", "清野"),
-        row("源地址", "qingye-tony.github.io/repo"),
-        {"class": "DepictionButtonView", "text": "访问软件源主页", "action": HOME_URL},
-        {"class": "DepictionLabelView", "text": f"清野 · {pkg} ({version})",
-         "textColor": "#8E8E93", "fontSize": 12, "alignment": 1},
     ]
 
     if log_html:
