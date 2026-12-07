@@ -136,13 +136,45 @@ def render_desc(blocks, limit):
     return "\n".join(out)
 
 
+def human_size(f):
+    """优先用 Installed-Size（KiB），没有就用包体 Size（字节）。"""
+    try:
+        kib = int(f.get("Installed-Size") or 0)
+    except ValueError:
+        kib = 0
+    if kib:
+        mb = kib / 1024.0
+        return f"{mb:.1f} MB" if mb >= 1 else f"{kib} KB"
+    try:
+        b = int(f.get("Size") or 0)
+    except ValueError:
+        b = 0
+    if not b:
+        return ""
+    mb = b / 1048576.0
+    return f"{mb:.1f} MB" if mb >= 1 else f"{b / 1024:.0f} KB"
+
+
+def min_ios(f):
+    m = re.search(r"firmware\s*\(\s*>=\s*([0-9.]+)\s*\)", f.get("Depends", "") or "")
+    return f"iOS {m.group(1)} 及以上" if m else ""
+
+
+def row(title, text):
+    return {"class": "DepictionTableTextView", "title": title, "text": text}
+
+
 def build_json(f):
     pkg = f.get("Package", "")
     name = f.get("Name") or pkg
     version = f.get("Version", "")
     arch = f.get("Architecture", "")
-    author = f.get("Author") or f.get("Maintainer") or ""
+    author = f.get("Author") or ""
+    maintainer = f.get("Maintainer") or ""
     section = f.get("Section") or ""
+    depends = f.get("Depends") or ""
+    size = human_size(f)
+    ios = min_ios(f)
 
     ps = paragraphs(f.get("Description", ""))
     if ps and ps[0].strip() == name.strip():
@@ -152,42 +184,57 @@ def build_json(f):
     intro_html = render_desc(intro_blocks, INTRO_MAX) if intro_blocks else "<p>该插件未提供介绍。</p>"
     log_html = render_desc(log_blocks, CHANGELOG_MAX) if log_blocks else ""
 
-    views = [
-        {"class": "DepictionSubheaderView", "title": "关于此插件",
-         "useBoldText": True, "useBottomMargin": False},
+    info = [
+        row("包 ID", pkg),
+        row("版本", version),
+        row("适用架构", arch),
+    ]
+    if author:
+        info.append(row("作者", author))
+    if maintainer and maintainer != author:
+        info.append(row("维护者", maintainer))
+    if ios:
+        info.append(row("最低系统版本", ios))
+    if depends:
+        info.append(row("完整依赖", depends))
+    if section:
+        info.append(row("分类", section))
+    if size:
+        info.append(row("包大小", size))
+
+    desc_views = [
         {"class": "DepictionMarkdownView", "useSpacing": True, "useRawFormat": True,
          "markdown": intro_html},
         {"class": "DepictionSeparatorView"},
-        {"class": "DepictionTableTextView", "title": "版本 / 架构",
-         "text": f"{version} / {arch}"},
-        {"class": "DepictionTableTextView", "title": "包标识", "text": pkg},
+        {"class": "DepictionSubheaderView", "title": "插件信息",
+         "useBoldText": True, "useBottomMargin": False},
+        *info,
+        {"class": "DepictionSeparatorView"},
+        {"class": "DepictionSubheaderView", "title": "软件源",
+         "useBoldText": True, "useBottomMargin": False},
+        row("源名称", "清野"),
+        row("源地址", "qingye-tony.github.io/repo"),
+        {"class": "DepictionButtonView", "text": "访问软件源主页", "action": HOME_URL},
+        {"class": "DepictionLabelView", "text": f"清野 · {pkg} ({version})",
+         "textColor": "#8E8E93", "fontSize": 12, "alignment": 1},
     ]
-    if author:
-        views.append({"class": "DepictionTableTextView", "title": "作者", "text": author})
-    if section:
-        views.append({"class": "DepictionTableTextView", "title": "分类", "text": section})
 
-    views.append({"class": "DepictionSeparatorView"})
-    views.append({"class": "DepictionSubheaderView", "title": "更新日志",
-                  "useBoldText": True, "useBottomMargin": False})
     if log_html:
-        views.append({"class": "DepictionMarkdownView", "useSpacing": True, "useRawFormat": True,
-                      "markdown": log_html})
+        log_views = [{"class": "DepictionMarkdownView", "useSpacing": True,
+                      "useRawFormat": True, "markdown": log_html}]
     else:
-        views.append({"class": "DepictionMarkdownView", "useSpacing": True, "useRawFormat": True,
+        log_views = [{"class": "DepictionMarkdownView", "useSpacing": True, "useRawFormat": True,
                       "markdown": f"<p>当前版本 {md(version)}；原包未提供独立更新日志，"
-                                  f"不根据版本号推断变更。</p>"})
-
-    views.append({"class": "DepictionSeparatorView"})
-    views.append({"class": "DepictionButtonView", "text": "访问软件源主页", "action": HOME_URL})
-    views.append({"class": "DepictionLabelView", "text": f"清野 · {pkg} ({version})",
-                  "textColor": "#8E8E93", "fontSize": 12, "alignment": 1})
+                                  f"不根据版本号推断变更。</p>"}]
 
     return {
-        "minVersion": "0.7.1",
+        "minVersion": "0.4",
+        "class": "DepictionTabView",
         "tintColor": TINT,
-        "class": "DepictionStackView",
-        "views": views,
+        "tabs": [
+            {"class": "DepictionStackView", "tabname": "描述", "views": desc_views},
+            {"class": "DepictionStackView", "tabname": "更新日志", "views": log_views},
+        ],
     }
 
 
