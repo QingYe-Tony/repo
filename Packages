@@ -3627,6 +3627,24 @@ Icon: https://axs66.github.io/pro/icon/svp.png
 Name: FV分屏-工具图标美化
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/fvicon/js.json
 
+Package: com.Axs.glasssuitex
+Filename: debs/com.Axs.glasssuitex_1.5_iphoneos-arm64e.deb
+Size: 2649576
+MD5sum: bc78cf361b906b3fe83bc64704f1e38b
+SHA1: e408512dc4eec645bb90677bef0fbe9c921487c7
+SHA256: 921aa60770ec3dd7c770f304d43fa990c964a7ccbc9502017196942cd2ec6ed4
+Description: 全局液态玻璃套装，覆盖控制中心、锁屏、灵动岛、弹窗、悬浮底栏、文件夹、资源库、桌面动效、通知与组件，折射参数可细调。支持 iOS 15.0～17.x（arm64e 隐根）。
+Name: GlasscapeX
+
+Package: com.Axs.glasssuitex
+Filename: debs/com.Axs.glasssuitex_1.5_iphoneos-arm64.deb
+Size: 2648536
+MD5sum: b40217c0602dc952658f2fecc841b927
+SHA1: a611c592a2be91363c3b9b3d435f7854ab5053b7
+SHA256: 407a5a5c2b1b09c27a530db14b7f123ae1b4c41ff8afc8bee91f37e556432397
+Description: 全局液态玻璃套装，覆盖控制中心、锁屏、灵动岛、弹窗、悬浮底栏、文件夹、资源库、桌面动效、通知与组件，折射参数可细调。支持 iOS 15.0～17.x（arm64 无根）。
+Name: GlasscapeX
+
 Package: com.Axs.googletranslatedownload
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -5371,27 +5389,6 @@ Author: Dynastic <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/shortlook.png
 Name: ShortLook 全屏通知
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/shortlook/js.json
-
-Package: com.Axs.sileotranslate
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: unknown
-Installed-Size: 87
-Depends: firmware (>= 16.0), mobilesubstrate
-Filename: debs/com.Axs.sileotranslate_1.0.0_iphoneos-arm64.deb
-Size: 8864
-MD5sum: b9bf45c754f7c7b56261d29edb6aa9a2
-SHA1: 1916be4f73a306f2f770cba7b0331c17d17b1f19
-SHA256: 6bfd79bd503bafa5d9a7516b23adda4e46996b8fa26ab161566eaf1adf1ba549
-Section: Tweaks
-Description: 长按 Sileo 包的介绍或更新日志，用系统翻译面板显示中文
- 在 Sileo 的包详情页或更新日志里长按任意一段文字，即弹出系统翻译面板显示中文。
- 已经是中文的段落会直接跳过，不弹任何东西。
- 面板由系统翻译服务提供，支持拷贝译文、朗读、收藏。
-Author: unknown
-Icon: https://axs66.github.io/pro/icon/sileo.png
-Name: Sileo 翻译
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileotranslate/js.json
 
 Package: com.Axs.singlevpn
 Version: 2.1-2
