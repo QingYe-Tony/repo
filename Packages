@@ -468,7 +468,7 @@ Size: 3300058
 MD5sum: 8571f443a65cd1f77f3e0fe9b8dc633f
 SHA1: b702139dc7f48dc6ed9b5f9643e77efbd2c73cd0
 SHA256: f1204b9dc44c9a2cca2cd61f1f6280be5ee5e249f33c4ccccc2c191787989e13
-Section: 剪贴板
+Section: 键盘增强
 Icon: https://qingye-tony.github.io/repo/icons/cn.octoforce.copyvault.png
 Description: 非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Author: SquidForce, Backup
@@ -486,7 +486,7 @@ Size: 1668360
 MD5sum: 53069810f64b0c8f9a9856280c8f3c4a
 SHA1: 44e79cd1bf49f0a5740d5dc59e4e01381838005c
 SHA256: aa127301e4b9e9c5bf5d85c66ed49304b85a58509d1acdb8d1afa9d219ebbf70
-Section: 剪贴板
+Section: 键盘增强
 Icon: https://qingye-tony.github.io/repo/icons/cn.octoforce.copyvault.png
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Author: SquidForce, Backup
@@ -505,7 +505,7 @@ Size: 1706700
 MD5sum: 1a5621471aca26b018ed683e98cd5310
 SHA1: 94cfacd0452d09fa12cbd37fd0be95627eb89ecf
 SHA256: 1c9cf44e27ee4d54d907784e3ac3178e8f5982487b217149a17027cc58cc7a9b
-Section: 剪贴板
+Section: 键盘增强
 Icon: https://qingye-tony.github.io/repo/icons/cn.octoforce.copyvault.png
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Author: SquidForce, Backup
@@ -524,7 +524,7 @@ Size: 1683254
 MD5sum: c369178f844cae33ccc9e14cad5dfdcd
 SHA1: 731fa6e8b1d9b59a7e550440abc0142eb9ef21b6
 SHA256: 82b877c324d96c7b684fa926705933ceac45bbc79a58ab6cc19aaaa48b8ccf85
-Section: 剪贴板
+Section: 键盘增强
 Icon: https://qingye-tony.github.io/repo/icons/cn.octoforce.copyvault.png
 Description: 激活码用户或需要激活码的用户安装这个，非激活码用户不要安装！！Do not install if you do not have an activation code!!! Your Copy Vault, Your Pasteboard
 Author: SquidForce, Backup
@@ -1180,7 +1180,7 @@ Size: 150856
 MD5sum: 68043da1331578478438618237e2a9ca
 SHA1: 48914807de0961763b8e145d2cf094cdc381ac4e
 SHA256: f7e032c6ef79da3504aac024e1dcd215335a056de9510a96b9158d60367ece8e
-Section: 剪贴板
+Section: 键盘增强
 Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
@@ -1198,7 +1198,7 @@ Size: 148868
 MD5sum: 2791ae658d5c3b0813ed1bf98eb30f74
 SHA1: f16ce3ca23a26f1d173999cd0ab494aa7d54b75a
 SHA256: f0d0071265c9745e1205ae9edb7a2ee00641c08f5a96c9aab45a109c3543a184
-Section: 剪贴板
+Section: 键盘增强
 Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
@@ -1216,7 +1216,7 @@ Size: 168320
 MD5sum: 89b804fd2145390e059bd2d42868292d
 SHA1: d49cc738af006b6f451dcefd8e440f22eb6b2a2b
 SHA256: 9b12bf9c5bb712a354635b1e99f537680ffb555b3a2ad140ad5e6d836515f640
-Section: 剪贴板
+Section: 键盘增强
 Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
@@ -1234,7 +1234,7 @@ Size: 166508
 MD5sum: a03b54f337a93afcb11f6d2eee9bf173
 SHA1: 38557f31206aae41a7bf9abd0183f7ac723e17ae
 SHA256: 6f3b79195da125afd26fe9d6c582f20efb4720a6d9a0fc613847d4978be9298b
-Section: 剪贴板
+Section: 键盘增强
 Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
@@ -1252,7 +1252,7 @@ Size: 177424
 MD5sum: fccb7538d30656e81c67ef59afe507eb
 SHA1: e8275c593c8049d2a1b5a3ddf399e621a0030ad5
 SHA256: 949e2b224c2d5f22586a6048f00adafe78ca637c68f91f670b380923aae03068
-Section: 剪贴板
+Section: 键盘增强
 Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
@@ -1270,7 +1270,7 @@ Size: 175648
 MD5sum: eb52673e85c17cd01ef5b07c5b5df38d
 SHA1: a7db3127fbe3540505eeb846512aea481ae1617c
 SHA256: e678b56d865f685b4762314496b9f7206e9cbded718647005aa8d4095872b9d6
-Section: 剪贴板
+Section: 键盘增强
 Description: Clipboard manager for iOS.
 Author: Alexandra Aurora Göttlicher
 Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
@@ -2317,7 +2317,7 @@ Size: 58548
 MD5sum: cbbd2b092d6de7e97e517b7d65625e94
 SHA1: 8ba0a61544b44eae1ed76adb29d899c079559d6c
 SHA256: 9d322de512275381de1919c401b27908f36ecbc470c5b5da4386da7672318e0d
-Section: 开关美化
+Section: 界面美化与动效
 Description: 给手机上的功能开关添加一个特效。这开关名称吾称之为淫荡开关。
 Author: TiaoTiao <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/ydkg.png
@@ -7443,7 +7443,7 @@ Size: 109900
 MD5sum: dbff16c9116887cb69b5f3e9c0ac19dc
 SHA1: 85fe07a5d299321b605f9508aa94ece562e95eb5
 SHA256: 3adeb7fd03f18c631e92e18625fb03c6cba34320cb3bed3bf5525d229d3b9d5d
-Section: 剪贴板
+Section: 键盘增强
 Description: 剪贴板管理器，支持自动保存文本和图片记录。
  1. 支持自动粘贴，面板内一键复制/粘贴；
  2. 支持长按分词，独立复制；
@@ -7468,7 +7468,7 @@ Size: 143828
 MD5sum: 6eecc98bd8034b75bfe230a34d5301b1
 SHA1: 7247c8bd38353f124cab0ba77e44c4b0963a6ab9
 SHA256: 893644887edb7ff477cbdaa6f5dfece82e13cb84570d52d76308de5771da7723
-Section: 剪贴板
+Section: 键盘增强
 Description: 剪贴板管理器，支持自动保存文本和图片记录。
  1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
  2. 支持长按文字条目分词选取，独立复制选中词块；
@@ -7495,7 +7495,7 @@ Size: 144852
 MD5sum: a928cd613b3a9d0b42de957f65f69a2e
 SHA1: 2a63d3c6f36adee7349900b9649b4e187ffeea14
 SHA256: 22db46069c945673a3e1890a166ea99069cf06d07097165463f07adafeeac106
-Section: 剪贴板
+Section: 键盘增强
 Description: 剪贴板管理器，支持自动保存文本和图片记录。
  1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
  2. 支持长按文字条目分词选取，独立复制选中词块；
@@ -7522,7 +7522,7 @@ Size: 145232
 MD5sum: 95892d56d0b4de79b9d77bd51edb0afd
 SHA1: 0d49ffb80c30fe633966830fa80a7f0bd6186150
 SHA256: 86f606d3a915ae7cef724cf9fa0e2edaea4271315f79c6947a19074175c845e7
-Section: 剪贴板
+Section: 键盘增强
 Description: 剪贴板管理器，支持自动保存文本和图片记录。
  1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
  2. 支持长按文字条目分词选取，独立复制选中词块；
@@ -7549,7 +7549,7 @@ Size: 146012
 MD5sum: ff4035f7d267216a97a8adba517a7a7e
 SHA1: aed1cb8fc7cc4c1e6423374d62cc34138c4e8dee
 SHA256: d9f7947ed8727d60cde99578b9c984c7124bee21cdb7eba79bb73bd750265371
-Section: 剪贴板
+Section: 键盘增强
 Description: 剪贴板管理器，支持自动保存文本和图片记录。
  1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
  2. 支持长按文字条目分词选取，独立复制选中词块；
@@ -7576,7 +7576,7 @@ Size: 91372
 MD5sum: 8319588e91e09944b8d9650f5619370b
 SHA1: 48463457976fdf709d1b3951bb7edec61298a31e
 SHA256: 1ec59b12337c987757cbf1f9c809abbfb1328d968f47bf3a14797bf712d0f617
-Section: 剪贴板
+Section: 键盘增强
 Description: 剪贴板管理器，支持自动保存文本和图片记录。
  1. 支持自动粘贴，面板内一键复制/粘贴；
  2. 支持多种激活方式：键盘预测栏、听写键、第三方手势插件；
@@ -9317,7 +9317,7 @@ Size: 122796
 MD5sum: 80d6885aa686996f132709226653f9e3
 SHA1: 4cb88d14f00378cc5a693e78ae4f92c34bbe8146
 SHA256: 63d1fef1864d464631e3feeac24201caf01f0128a4d21af18d72930e8075340b
-Section: 开关美化
+Section: 界面美化与动效
 Description: 一个强大的全局 UISwitch 开关控件，让原生开关显示更有个性；付费插件，需要请联系微信：VCR66T
  * 一、纯代码开关组
  * 1. 动态组：昼夜开关、血瞳开关、液态开关，支持流畅的过渡动画与动态视觉效果；
@@ -10764,7 +10764,7 @@ Size: 52344
 MD5sum: bf22fb775cdb2727d142a1e0575f9e30
 SHA1: f6317c29cceb59c9a7fc1ceed7d65b13cfaf2331
 SHA256: 241a20887df2c9fd13af02d5d629e33b50f40010b916b75bfb4a95eb328c2c3e
-Section: 剪贴板
+Section: 键盘增强
 Icon: https://qingye-tony.github.io/repo/icons/com.crctdd.autocopyverify.png
 Description: 自动复制短信、系统邮件、部分主流第三方邮件的验证码到剪切板，第三方邮件只能从临时通知框内获取，获取不到则无法复制；无设置项。（支持iOS 15-17）
 Author: crctdd
@@ -10781,7 +10781,7 @@ Size: 36576
 MD5sum: e8b72157b42b605ec2861dea9657d342
 SHA1: 5d9bd4856a8385d419eb060f3874a3647186a595
 SHA256: 748ce2829405a704cb4478808a3cd232bfea72bce1fab46648b01fdc9f47483e
-Section: 剪贴板
+Section: 键盘增强
 Icon: https://qingye-tony.github.io/repo/icons/com.crctdd.autocopyverify.png
 Description: 自动复制短信、系统邮件、部分主流第三方邮件的验证码到剪切板，第三方邮件只能从临时通知框内获取，获取不到则无法复制；无设置项。（支持iOS 15-17）
 Author: crctdd
@@ -10798,7 +10798,7 @@ Size: 100532
 MD5sum: 25a432a2df8b0cbb8ea78ea39d2c695f
 SHA1: 6838f9e055fa73084a5843dc96fcd91539cb11a2
 SHA256: 0e028e419b7fe0eefc6d9b834adb9bde73e5071fcdc6e94df4c74b89532cab90
-Section: 剪贴板
+Section: 键盘增强
 Icon: https://qingye-tony.github.io/repo/icons/com.crctdd.autocopyverify.png
 Description: 自动复制短信、系统邮件、部分主流第三方邮件的验证码到剪切板，第三方邮件只能从临时通知框内获取，获取不到则无法复制；无设置项。（支持iOS 15-17）
 Author: crctdd
@@ -10815,7 +10815,7 @@ Size: 77884
 MD5sum: 57577047708f37ac35850896edc2b82b
 SHA1: 19c0462ea790dafc10ed15bb38d3db986c1428e0
 SHA256: 1a220ff5406933c519d28f8a0924ca1d6513ad6ce1507cdf5dae9825b620d53e
-Section: 剪贴板
+Section: 键盘增强
 Icon: https://qingye-tony.github.io/repo/icons/com.crctdd.autocopyverify.png
 Description: 自动复制短信、系统邮件、部分主流第三方邮件的验证码到剪切板，第三方邮件只能从临时通知框内获取，获取不到则无法复制；无设置项。（支持iOS 15-17）
 Author: crctdd
@@ -18184,7 +18184,7 @@ Size: 227966
 MD5sum: 049f7de742f8fe3839132476648565c9
 SHA1: 73d920aef5a4da3ebcd9ab0281e5f1eb3881a24e
 SHA256: 7438a8b57b455d77274c92d4a831e7bf10a06e22c0f5b905b3dcc67b16d5d919
-Section: 开关美化
+Section: 界面美化与动效
 Description: 星瞳开关（隐根版）- 全局 UISwitch 动态美化
  全局动态开关插件，滑块与轨道可分别换装、旋转、播放动画，只改外观，不改开关真实状态与点击行为。内置十余套主题，支持从相册导入自定义素材，设置页可实时预览。支持 iOS 15.0+。
  .
@@ -18226,7 +18226,7 @@ Size: 249556
 MD5sum: 7eb83378efd6b161e7fe1421b758b1c6
 SHA1: e1ac9ec024afbbeab172f4574a4dec59d6ada656
 SHA256: 3f72ab68b467724f2a0103929089a64765c2574da215799d41a6663328981e8d
-Section: 开关美化
+Section: 界面美化与动效
 Description: 星瞳开关（无根版）- 全局 UISwitch 动态美化
  全局动态开关插件，滑块与轨道可分别换装、旋转、播放动画，只改外观，不改开关真实状态与点击行为。内置十余套主题，支持从相册导入自定义素材，设置页可实时预览。支持 iOS 15.0+。
  .
@@ -23739,4 +23739,3 @@ Icon: https://qingye-tony.github.io/repo/icons/zp.stopshortcutsautomationnotif.p
 Description: 屏蔽快捷指令自动化通知!
 Author: zqbb
 Name: 屏蔽快捷指令自动化通知
-
