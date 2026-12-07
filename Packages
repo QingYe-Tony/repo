@@ -2000,15 +2000,15 @@ SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: com.Axs.animations
 Version: 1.4.7
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: bazik1337
 Installed-Size: 240
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/iOS 27 Animations_1.4.7_无根.deb
-Size: 32416
-MD5sum: 51468acf54389b1546c17b236f6d0e0c
-SHA1: 8c2196f3686f446f19964cf5a75475b7e5a9489d
-SHA256: f1f71556645a7838bfce7e3089ff2d21ff4e66f89ebf85cc47b5e41642a623bc
+Filename: debs/com.Axs.animations_1.4.7_iphoneos-arm64e.deb
+Size: 33088
+MD5sum: 18c3d74b2e19026cabb6d2fd7f7f6ba9
+SHA1: 56c2893e1abaeecd5f25aea8ce4efa94cd4ec6b6
+SHA256: 8feedfd4ffd4cc93036b7dd103a0cdd812232d289e669c5ba52490bfcfc34556
 Section: Tweaks
 Description: 仿ios27过渡动画，无设置项，安装生效
 Author: bazik1337
@@ -2018,15 +2018,15 @@ SileoDepiction: https://axs66.github.io/pro/sileodepiction/animations/js.json
 
 Package: com.Axs.animations
 Version: 1.4.7
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: bazik1337
 Installed-Size: 240
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/iOS 27 Animations_1.4.7_隐根.deb
-Size: 33088
-MD5sum: 18c3d74b2e19026cabb6d2fd7f7f6ba9
-SHA1: 56c2893e1abaeecd5f25aea8ce4efa94cd4ec6b6
-SHA256: 8feedfd4ffd4cc93036b7dd103a0cdd812232d289e669c5ba52490bfcfc34556
+Filename: debs/com.Axs.animations_1.4.7_iphoneos-arm64.deb
+Size: 32416
+MD5sum: 51468acf54389b1546c17b236f6d0e0c
+SHA1: 8c2196f3686f446f19964cf5a75475b7e5a9489d
+SHA256: f1f71556645a7838bfce7e3089ff2d21ff4e66f89ebf85cc47b5e41642a623bc
 Section: Tweaks
 Description: 仿ios27过渡动画，无设置项，安装生效
 Author: bazik1337
@@ -5110,7 +5110,7 @@ Architecture: iphoneos-arm64
 Maintainer: Ruphane
 Installed-Size: 484
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/Pods Grant耳机弹窗_0.5.5~3_无根.deb
+Filename: debs/com.Axs.pogr_0.5.5~prerelease3_iphoneos-arm64.deb
 Size: 76872
 MD5sum: 583460406e384084cc9b2aadd7ccc951
 SHA1: 38ee9ae72cf89f9775ab9fb04f1d8e1c0f7d38ec
@@ -10385,25 +10385,6 @@ Name: CCPrimeX
 Package: com.brend0n.qqmusicdesktoplyrics
 Version: 0.3.9~b1
 Architecture: iphoneos-arm64
-Maintainer: Brend0n <brendonjkding@126.com>
-Installed-Size: 2748
-Depends: mobilesubstrate, com.rpetrich.rocketbootstrap (>= 1.1.0) | firmware (>= 15.0), preferenceloader
-Filename: debs/com.brend0n.qqmusicdesktoplyrics_0.3.9~b1_iphoneos-arm64 .deb
-Size: 623856
-MD5sum: c84866f2aed1daafc0dc46e9d20a7900
-SHA1: d339aed413e8e76e7acbac4a434707be3a1410e3
-SHA256: 3574007dee9417fd8a6cca1d61d4c8128e8023746b94e9ced073da9cddd9c697
-Section: Tweaks
-Icon: https://qingye-tony.github.io/repo/icons/com.brend0n.qqmusicdesktoplyrics.png
-Description: 桌面歌词，任意位置显示，支持QQ、网易云、酷狗、酷我、咪咕，可能支持Spotify，放心玩吧！
-Author: Brend0n <brendonjkding@126.com>
-Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.qqmusicdesktoplyrics
-Name: DesktopLyrics
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.qqmusicdesktoplyrics/depiction.json
-
-Package: com.brend0n.qqmusicdesktoplyrics
-Version: 0.3.9~b1
-Architecture: iphoneos-arm64
 Maintainer: Axs
 Installed-Size: 2748
 Depends: mobilesubstrate, com.rpetrich.rocketbootstrap (>= 1.1.0) | firmware (>= 15.0), preferenceloader
@@ -12411,7 +12392,7 @@ Maintainer: 刀刀
 Installed-Size: 688
 Depends: mobilesubstrate, firmware (>= 11.0)
 Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: debs/Axon (rootless)_2.3.1.deb
+Filename: debs/com.dao.axon_2.3.1_iphoneos-arm64.deb
 Size: 154144
 MD5sum: 9db3ca50a786c51e97515fa30766f354
 SHA1: a4afca6f8f78ca9e4d42a484e156da3c4adda217
@@ -12430,7 +12411,7 @@ Maintainer: 刀刀
 Installed-Size: 688
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: debs/Axon (RootHide)_2.5.3.deb
+Filename: debs/com.dao.axon_2.5.3_iphoneos-arm64e.deb
 Size: 156072
 MD5sum: 80e4fe688a418ba1574af955d86b838b
 SHA1: 6d9d4a3525f98845f0439ae6ae66eea6f77c1b2a
@@ -16784,23 +16765,6 @@ Architecture: iphoneos-arm64e
 Maintainer: mlgm
 Installed-Size: 204
 Depends: firmware (>= 15.0), mobilesubstrate, com.tigisoftware.filza64bit (>= 5.0.0~), com.tigisoftware.filza64bit (<< 6~)
-Filename: debs/filzacrack_1.0_iphoneos-arm64e.deb
-Size: 8218
-MD5sum: 2b3ff3386e5bac07350d3603f38dbdf8
-SHA1: ac263dd2b716545ba3ccdceaebd980159b61fdab
-SHA256: a7c6701650c28da8dd03d4eacb23c959e3b35ddcb5bb9c50a2a5c1e57c4906c1
-Section: Tweaks
-Description: Filza 5.x 解锁完整版
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/FilzaCrack.png
-Name: Filza Crack
-
-Package: com.mlgm.filzacrack
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: mlgm
-Installed-Size: 204
-Depends: firmware (>= 15.0), mobilesubstrate, com.tigisoftware.filza64bit (>= 5.0.0~), com.tigisoftware.filza64bit (<< 6~)
 Filename: debs/com.mlgm.filzacrack_1.0_iphoneos-arm64e.deb
 Size: 8218
 MD5sum: 2b3ff3386e5bac07350d3603f38dbdf8
@@ -16871,23 +16835,6 @@ Installed-Size: 178
 Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (= 5.0.1-3)
 Conflicts: roothide.patches.filza
 Filename: debs/com.mlgm.filzapatch_1.1.2_iphoneos-arm64e.deb
-Size: 10852
-MD5sum: 508d50a87e344a1e92f86213b56f8a83
-SHA1: 7376fba010a15669f1c5d35b52390b6b47dc5918
-SHA256: a559cb6459df110e999beef726c6c305adb40adee3336e07caf3f716220b0dc5
-Section: Tweaks
-Description: Filza 5.x 的 RootHide 动态补丁，收藏夹增加常用随机化路径目录。(原版 Filza 已适配 RootHide，如遇崩溃等问题需重装 Filza)
-Icon: https://mlgm66.github.io/icon/FilzaPatch.png
-Name: Filza Patch
-
-Package: com.mlgm.filzapatch
-Version: 1.1.2
-Architecture: iphoneos-arm64e
-Maintainer: mlgm
-Installed-Size: 178
-Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (= 5.0.1-3)
-Conflicts: roothide.patches.filza
-Filename: debs/filzapatch_1.1.2_iphoneos-arm64e.deb
 Size: 10852
 MD5sum: 508d50a87e344a1e92f86213b56f8a83
 SHA1: 7376fba010a15669f1c5d35b52390b6b47dc5918
@@ -23060,7 +23007,7 @@ Package: im.mjh.qqmusicadkiller
 Version: 0.1.0
 Architecture: iphoneos-arm64
 Maintainer: Junhong
-Filename: debs/QQ 音乐去开屏广告_0.1.0_arm64.deb
+Filename: debs/im.mjh.qqmusicadkiller_0.1.0_iphoneos-arm64.deb
 Size: 7776
 MD5sum: 4e7482aeba23c70755784088ed74c07b
 SHA1: 485f2c9844da3b9fd6b52088d60cd53e036827dd
@@ -23075,7 +23022,7 @@ Package: im.mjh.qqmusicadkiller.roothide
 Version: 0.1.0
 Architecture: iphoneos-arm64e
 Maintainer: Junhong
-Filename: debs/QQ 音乐去开屏广告_0.1.0_arm64e.deb
+Filename: debs/im.mjh.qqmusicadkiller.roothide_0.1.0_iphoneos-arm64e.deb
 Size: 7756
 MD5sum: 0a9fe1ef692843c667eab22daf443b62
 SHA1: b0b4eac4c760a15a8a756f714a0bc8f3ade68c6e
@@ -23549,7 +23496,7 @@ Depends: com.roothide.patchloader
 Recommends: com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
 Conflicts: com.tigisoftware.filza64bit(>> 4.0.1-4~roothide), com.tigisoftware.filza64bit(<< 4.0.1-4~roothide)
 Provides: patches-com.tigisoftware.filza64bit(= 4.0.1-4~roothide)
-Filename: debs/Patches for Filza 64bit-0.5-4-iphoneos-arm64e.deb
+Filename: debs/roothide.patches.filza_0.5-4_iphoneos-arm64e.deb
 Size: 30948
 MD5sum: d71169d9a7e0aecdeecf87c9de61c266
 SHA1: 8f2184aab6982ed68c8a64aaf6d6e86cf3c70c7f
