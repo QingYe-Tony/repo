@@ -2070,60 +2070,6 @@ Icon: https://axs66.github.io/pro/icon/anuisance.png
 Name: Anuisance
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
-Package: com.Axs.appstoretroller
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 512
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.Axs.appstoretroller_0.0.1_iphoneos-arm64.deb
-Size: 16300
-MD5sum: da62eb8ad3c4bc888aa25542bab09f2f
-SHA1: c1156a33c217197a94963b136d8b022851000fc8
-SHA256: 0e2b2540dad8bcd37811210dde02f890a0fa4d9f421f46504bd9a8ee8d0ffc5d
-Section: 破解与内购
-Description: 非常简单的调整，让您为您的 Apple ID 购买一个应用程序，该应用程序需要比您在设备上运行的 iOS 版本更新的 iOS 版本。之后，您可以将最后一个兼容版本安装到您的设备上（如果存在）!
-Author: Mineek
-Icon: https://axs66.github.io/pro/icon/appstore.png
-Name: appstoretroller
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/appstore/js.json
-
-Package: com.Axs.appstoretroller
-Version: 0.1.2
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.Axs.appstoretroller_0.1.2_iphoneos-arm64.deb
-Size: 28440
-MD5sum: 30f1849cf1b756d410f68946f6e2dec3
-SHA1: 8c172d976a26b04b43d0e795eab4d4d9f5dfc65d
-SHA256: f790b44d981a5c783473b10d3549b14e4842aeec4d97d008da1a84b9d55df95a
-Section: 破解与内购
-Description: 将iOS版本伪装成合理的版本，并获取需求高iOS版本的应用。
-Author: Mineek
-Depiction: https://t.me/wxfx8
-Icon: https://axs66.github.io/pro/icon/appstore.png
-Name: AppStoreTroller
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/appstoretroller/js.json
-
-Package: com.Axs.appstoretroller
-Version: 0.1.3
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 212
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.Axs.appstoretroller_0.1.3_iphoneos-arm64.deb
-Size: 14256
-MD5sum: def525248714b7ab8304b1ed6fe85568
-SHA1: 290ef588446d57dc838e2c5d07d840c2548c04bd
-SHA256: 27004f1e08cd264b08570f398020c0e89f6bf853fd64cb7ba9174627dd48fe7f
-Section: 破解与内购
-Description: 将设置移至桌面AppStore长按快捷菜单
-Author: Mineek
-Icon: https://axs66.github.io/pro/icon/appstore.png
-Name: AppStoreTroller
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/appstore/js.json
-
 Package: com.Axs.aptv
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -2577,24 +2523,6 @@ Author: dvntm
 Icon: https://axs66.github.io/pro/icon/cc18s.png
 Name: 仿ios18控制中心圆角
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/cc18s/js.json
-
-Package: com.Axs.ccaudioplay
-Version: 0.0.1-94+debug
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 29540
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.Axs.ccaudioplay_0.0.1-94+debug_iphoneos-arm64.deb
-Size: 25090624
-MD5sum: 33cb3944c3d1e802637ca83dac5c7984
-SHA1: 8145fa5d1bde54005d775e075ec2a25d93e1ff9f
-SHA256: 4a2ddbf67b985e094cc06883030a886355efa95b4b2868bd499fed574491283a
-Section: 控制中心美化
-Description: 播放器美化 不支IOS15
-Author: thefool
-Icon: https://axs66.github.io/pro/icon/ccaudioplay.png
-Name: CCAudioPlay控制中心播放器
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/ccaudioplay/js.json
 
 Package: com.Axs.ccbadgeclear
 Version: 1.2-6
@@ -3165,24 +3093,6 @@ Author: udevs
 Icon: https://axs66.github.io/pro/icon/dockx.png
 Name: DockX
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/dockx/js.json
-
-Package: com.Axs.dynamicfx
-Version: 1.0.7
-Architecture: iphoneos-arm64
-Maintainer: 冰蓝
-Installed-Size: 772
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/com.Axs.dynamicfx_1.0.7_iphoneos-arm64.deb
-Size: 73208
-MD5sum: 5211a1d5a80c4149161eff718ea2cc7a
-SHA1: ff570ce2197ceede3bcd535972cb64604cabe955
-SHA256: eb0a79af8992568338a2619ef87f80f638e050ef53517228b931237b63237cff
-Section: 灵动岛
-Description: 灵动岛背景
-Author: 冰蓝
-Icon: https://axs66.github.io/pro/icon/dynamicfx.png
-Name: DynamicFX
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/dynamicfx/js.json
 
 Package: com.Axs.dynamicislandanimation
 Version: 1.1.8
@@ -4147,42 +4057,6 @@ Icon: https://axs66.github.io/pro/icon/keyboards.png
 Name: 强制使用第三方键盘
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/js.json
 Sponsor: Axs
-
-Package: com.Axs.kongzhidiy
-Version: 2.3.3-end
-Architecture: iphoneos-arm64
-Maintainer: binglan
-Installed-Size: 3028
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.Axs.kongzhidiy_2.3.3-end_iphoneos-arm64.deb
-Size: 674492
-MD5sum: b45e8be240fcbb02074a08dc0d4971bb
-SHA1: aab8f698c1207223ff4d31d07380c4692cb57d33
-SHA256: 9e36ba4a548d9ed02142560755077e51f32a5cd54a84cfe1e9020300f2488704
-Section: 控制中心美化
-Description: 这是一个简单的控制中心美化插件。
-Author: binglan
-Icon: https://axs66.github.io/pro/icon/kongzhidiy.png
-Name: 控制中心美化
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/kongzhidiy/js.json
-
-Package: com.Axs.kongzhidiy
-Version: 2.3.6-end
-Architecture: iphoneos-arm64
-Maintainer: binglan
-Installed-Size: 8024
-Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.Axs.kongzhidiy_2.3.6-end_iphoneos-arm64.deb
-Size: 3740264
-MD5sum: 968963b7da571f0aa0c6603bb50f0817
-SHA1: 4317c7d5f3121a778db011cb0841c92355ee393e
-SHA256: 112c81ec7986aed64dfea3999152529a4300f737cf8c8b4b926d2c8f9f21f098
-Section: 控制中心美化
-Description: 这是一个简单的控制中心美化插件。
-Author: binglan
-Icon: https://axs66.github.io/pro/icon/kongzhidiy.png
-Name: 控制中心美化
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/kongzhidiy/js.json
 
 Package: com.Axs.ksctzs
 Version: 1.0.0-7
@@ -6982,24 +6856,6 @@ Icon: https://axs66.github.io/pro/icon/appdata.png
 Name: AppData
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/appdata/js.json
 
-Package: com.axs.appdowngrade
-Version: 5.2.0-19
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 252
-Depends: mobilesubstrate
-Filename: debs/com.axs.appdowngrade_5.2.0-19_iphoneos-arm64.deb
-Size: 52216
-MD5sum: 9b8f28ca58f13674da42adcd6ecd546f
-SHA1: a1d8243d8632cc9272d730edd27c005327dbee64
-SHA256: b83f4100362c6e12e32db00c77f7319ac07df3c59c7d4520c16bf8cec62ac0f8
-Section: 包工具与降级
-Description: 这是一款应用程序降级工具，桌面app版。
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/appdowngrade.png
-Name: Appdowngrade
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/appdowngrade/js.json
-
 Package: com.axs.appguard
 Version: 5.2.0-2
 Architecture: iphoneos-arm64
@@ -7034,82 +6890,6 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/appselect.png
 Name: AppSelect
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/appselect/js.json
-
-Package: com.axs.awemepro
-Version: 5.2.0-106
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 1296
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/com.axs.awemepro_5.2.0-106_iphoneos-arm64.deb
-Size: 251940
-MD5sum: 3a8ab984c9f636683d680b45f283f3a1
-SHA1: c5e510f80d6f4ba0d7502ad3323dd29127e9ce39
-SHA256: 64988edac30250230004a4fbaa546e18b8fdb4c6f5482bd8b9720e61b787d160
-Section: 抖音插件
-Priority: optional
-Description: 一个简单的抖音自用插件，仅在37.9.0版本编译，无效请卸载!
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/dy.png
-Name: AwemePro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/awemepro/js.json
-
-Package: com.axs.awemepro
-Version: 5.2.0-109
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 1296
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/com.axs.awemepro_5.2.0-109_iphoneos-arm64.deb
-Size: 252524
-MD5sum: 8f4177fc6a85493c2fe8b7e415a661cf
-SHA1: 0df235f17bcec47af725a40b979a535dd49613ba
-SHA256: d81aacb71be6662ff2a868c45664e6d33cf9e035c6475c1e84a3ef0c43127a05
-Section: 抖音插件
-Priority: optional
-Description: 一个简单的抖音自用插件，仅在37.9.0版本编译，无效请卸载!
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/dy.png
-Name: AwemePro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/awemepro/js.json
-
-Package: com.axs.awemepro
-Version: 5.2.0-127
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 2196
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/com.axs.awemepro_5.2.0-127_iphoneos-arm64.deb
-Size: 337268
-MD5sum: 9306a90bb1044959abd60eb1ac660046
-SHA1: e7c0c1e754715c8956b6be38f3d265248c8ab8f8
-SHA256: 45ee85bf325da02a42bcff05929be310595e954a537efec3705d5596abeb16b8
-Section: 抖音插件
-Priority: optional
-Description: 一个简单的抖音自用插件，仅在37.9.0版本编译，无效请卸载!
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/dy.png
-Name: AwemePro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/awemepro/js.json
-
-Package: com.axs.awemepro
-Version: 5.2.0-131
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 2444
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/com.axs.awemepro_5.2.0-131_iphoneos-arm64.deb
-Size: 393072
-MD5sum: bdc577419711147decc34886edc702e7
-SHA1: 890e5f0836e445f707c320af4f09d247db76a8fb
-SHA256: 8c32f0caf816c6f3384c45ed9e2397daf268052cd0e9eae8f13f0927b26202ea
-Section: 抖音插件
-Priority: optional
-Description: 一个简单的抖音自用插件，仅在37.9.0版本编译，无效请卸载!
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/dy.png
-Name: AwemePro
-SileoDepiction: https://axs66.github.io/pro/sileodepiction/awemepro/js.json
 
 Package: com.axs.axon
 Version: 5.2.0-55
@@ -10621,31 +10401,6 @@ Description: 第三方 CarPlay 应用分屏（需要 Airaw）
 Author: 清野
 Icon: https://bvnrepo999.github.io/icon/tinhchinh.png
 Name: Airaw Split View Standard (隐根)
-
-Package: com.bvn.squidgesturepro.rl
-Version: 2.7.6K
-Architecture: iphoneos-arm64e
-Maintainer: SquidForce, Backup
-Installed-Size: 6620
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0), com.bvn.squidforcecrack.rl
-Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro
-Filename: debs/com.bvn.squidgesturepro.rl-2.7.6K-roothide.deb
-Size: 1742728
-MD5sum: 43e782c229ff0e8d962c2d2a0832fa9d
-SHA1: c50fe64e36912dcc50617055adc3adac8eb84a84
-SHA256: b1c6891e2c8417a88eb78fc277b6f580f289beb07f84ca2bae1c73d881efaade
-Section: 手势
-Description: 一款手势增强插件。专业版支持将多项操作聚合到同一个手势，并以面板形式展示；后续还会支持动作流。
- * A gesture tweak. Pro version supports centralizing multiple actions into a single gesture, displayed as a panel. Action flows will be supported in the future.
- * 触发方式 / Trigger method
- * 底部边缘手势：逻辑和系统应用切换手势一致，根据滑动距离触发不同操作。
- * Bottom edge gesture: same as system app switcher gesture, trigger different actions based on swipe distance.
- * 状态栏手势：单击、双击、长按、左滑、右滑。
- * Status bar gestures: single click, double click, long press, swipe left, swipe right.
-Author: SquidForce, Backup
-Icon: https://huayuarc.github.io/icon/SquidGesture@2x.png
-Name: SquidGesturePro
 
 Package: com.charlieleung.liquidify
 Version: 1.3.5
@@ -18948,41 +18703,6 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
 Name: 相册画中画(rootless)
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/avphotos/js.json
 
-Package: com.sini.awemealwaysshowtime
-Version: 1.1-1
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 56
-Depends: mobilesubstrate, firmware (>= 12.0)
-Filename: debs/com.sini.awemealwaysshowtime_1.1-1_iphoneos-arm64.deb
-Size: 2356
-MD5sum: e0cc7c9460623fac1567d733857922e3
-SHA1: 32d5d0f995a4080877d5e0b2a43a016e2b024c5d
-SHA256: 0561d07cde8bc38e745c14a887c09ca3c2fc5a578c9e2081e85f13fe010a73d1
-Section: 抖音插件
-Description: 抖音视频显示发布时间
-Author: Netskao
-Icon: https://sini921.github.io/repo/sileodepiction/icon/awemealwaysshowtime.png
-Name: AwemeAlwaysShowTime(rootless)
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/awemealwaysshowtime/js.json
-
-Package: com.sini.awemeclearlikes
-Version: 1.1-2
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 88
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.sini.awemeclearlikes_1.1-2_iphoneos-arm64.deb
-Size: 19904
-MD5sum: 9cc767d59f23317c01e7062aa9de74ea
-SHA1: efc520bc85530bd2eec3ee5c5c1cbfe7dbb17fa9
-SHA256: 89a36508c782c6a28c090caa3513de1f1284b160b33c4615b2182fa327ac3742
-Section: 抖音插件
-Description: 抖音清除所有喜欢，在我最喜欢的页面上摇动它即可开始！
-Author: Netskao
-Icon: https://sini921.github.io/repo/sileodepiction/icon/dy.png
-Name: AwemeClearLikes(rootless)
-
 Package: com.sini.awemedisablebar
 Version: 1.1-6
 Architecture: iphoneos-arm64
@@ -19000,94 +18720,6 @@ Author: Netskao
 Icon: https://sini921.github.io/repo/sileodepiction/icon/dy.png
 Name: AwemeDisableBar(rootless)
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/awemedisablebar/js.json
-
-Package: com.sini.awemedownloadmedia
-Version: 1.1-8
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 456
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.sini.awemedownloadmedia_1.1-8_iphoneos-arm64.deb
-Size: 146628
-MD5sum: 1a24ac7461bae1b8da11241db9cdcdc5
-SHA1: 294038b0669afef33be305ad9cc03d4239c7dae4
-SHA256: dfb0a839c42915642718e47c7102e6cb3ee05f5895eef042ce6581105bf7bef8
-Section: 抖音插件
-Description: 抖音无水印下载媒体。仅在31.7.0及以上版本上测试
-Author: Netskao
-Icon: https://sini921.github.io/repo/sileodepiction/icon/dy.png
-Name: AwemeDownloadMedia(rootless)
-
-Package: com.sini.awemefullscreen
-Version: 1.3-7
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 448
-Depends: firmware (>= 12.0), mobilesubstrate
-Filename: debs/com.sini.awemefullscreen_1.3-7_iphoneos-arm64.deb
-Size: 191332
-MD5sum: 04534b1fd90858c7f7635765acb33507
-SHA1: 75055b2d61c552c71047d2e3edfb63e1c86ac77b
-SHA256: 76880ce08e31e76666615250ea6ba0ad3f3b0e88a441985121ac0b917790f566
-Section: 抖音插件
-Description: 抖音主页全屏。仅支持35.0.0及以上版本
-Author: Netskao
-Icon: https://sini921.github.io/repo/sileodepiction/icon/awemefullscreen.png
-Name: AwemeFullScreen(rootless)
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/awemefullscreen/js.json
-
-Package: com.sini.awemenoads
-Version: 1.1-3
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 140
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.sini.awemenoads_1.1-3_iphoneos-arm64.deb
-Size: 32684
-MD5sum: 9a3445d6c853265f20f00196f44b7da9
-SHA1: 87bdeb731cd1b8c643cbb8b7665a42a364f26aa0
-SHA256: 25403ebd517f082211e1ec6c309c9b6accd210620c842fd21f0fdefd7e023cad
-Section: 抖音插件
-Description: 抖音去广告
-Author: Netskao
-Icon: https://sini921.github.io/repo/sileodepiction/icon/awemenoads.png
-Name: AwemeNoAds(rootless)
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/awemenoads/js.json
-
-Package: com.sini.awemesaveemoji
-Version: 1.1-2
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 224
-Depends: firmware (>= 12.0), mobilesubstrate
-Filename: debs/com.sini.awemesaveemoji_1.1-2_iphoneos-arm64.deb
-Size: 74920
-MD5sum: f8e4716430e78d3d77167b1d54e06060
-SHA1: e797ceedee8ea89139b420bf505da3f2eb9c6503
-SHA256: afa5f58eb6638eb205f32196269a0ef8e4c26357987c6f0bfd9ff5d5f7f01c8d
-Section: 抖音插件
-Description: 抖音保存评论表情符号。仅在32.3.0版本上测试
-Author: Netskao
-Icon: https://sini921.github.io/repo/sileodepiction/icon/dy.png
-Name: AwemeSaveEmoji(rootless)
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/awemesaveemoji/js.json
-
-Package: com.sini.awemevideotime
-Version: 1.1-2
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 124
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.sini.awemevideotime_1.1-2_iphoneos-arm64.deb
-Size: 31680
-MD5sum: 9a86d7beb3690a16816044b4096d68b1
-SHA1: 1be3cb32973a6f78d99b01f77d04f9b6d3abf210
-SHA256: 54f0c92f93e6281a016e95660f39df541a54d87a6839f3bc6cd6cff0dcfb383e
-Section: 抖音插件
-Description: 抖音视频显示时间。仅在30.3.0及以上版本上测试
-Author: Netskao
-Icon: https://sini921.github.io/repo/sileodepiction/icon/dy.png
-Name: AwemeVideoTime(rootless)
 
 Package: com.sini.baiduhook
 Version: 1.5.5
@@ -19249,24 +18881,6 @@ Author: Mr.Zhang <mr_zhang_00@163.com>
 Icon: https://sini921.github.io/repo/sileodepiction/icon/ccautobrightness.png
 Name: CCAutoBrightness(rootless)
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/ccautobrightness/js.json
-
-Package: com.sini.ccvpn
-Version: 1.0.6
-Architecture: iphoneos-arm64
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 187
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.opa334.ccsupport
-Filename: debs/com.sini.ccvpn_1.0.6_iphoneos-arm64.deb
-Size: 23364
-MD5sum: e5a9a521ddedce36795d0ebccf591a7a
-SHA1: 43763a44eeee8eef03ad9a6a7a140fc82c602e53
-SHA256: 9d0a06b19f7b0a7c2571058b5195ce355348f7811c7917b9637932f1bd593ebc
-Section: 控制中心模块
-Description: 用于连接/断开VPN的控制中心模块
-Author: KingPuffdaddi <kingpuffdaddi@icloud.com>
-Icon: https://sini921.github.io/repo/sileodepiction/icon/ccvpn.png
-Name: CCVPN(rootless)
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/ccvpn/js.json
 
 Package: com.sini.choicy
 Version: 1.5.3-2
@@ -19460,24 +19074,6 @@ Author: Netskao
 Icon: https://sini921.github.io/repo/sileodepiction/icon/dumpdecrypter.png
 Name: DumpDecrypter(rootless)
 SileoDepiction: https://sini921.github.io/repo/sileodepiction/dumpdecrypter/js.json
-
-Package: com.sini.dyhook
-Version: 1.5.5
-Architecture: iphoneos-arm64
-Maintainer: ylr
-Installed-Size: 240
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.sini.dyhook_1.5.5_iphoneos-arm64.deb
-Size: 27392
-MD5sum: 0afa3a18d828f1fefbe413c4e4e511db
-SHA1: a10cb93055c031a7f45317c710fa6c1c8e00b23d
-SHA256: 721577ed46c2076ce95dd3291044304dcb0688ae7e8bef185ad6f2b08816e4e5
-Section: 抖音插件
-Description: 仅供学习交流，如有传播；使用者请在24小时内自觉删除。ylr制作投稿
-Author: ylr
-Icon: https://sini921.github.io/repo/sileodepiction/icon/dyhook.png
-Name: DYHook(rootless)
-SileoDepiction: https://sini921.github.io/repo/sileodepiction/dyhook/js.json
 
 Package: com.sini.dyyy
 Version: 2.2-9-build1653
@@ -20569,38 +20165,6 @@ Description: 轻量化桌面图标主题插件，修改图标及图标阴影如�
 Author: SuSuDear
 Icon: https://repo.susubaby.cn/icons/ThemeCore.png
 Name: ThemeCore
-
-Package: com.tencent.themebox
-Version: 3.0.7
-Architecture: iphoneos-arm64e
-Maintainer: admin@25mao.com
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/主题盒子3.0.7_roothide（隐根）.deb
-Size: 9707848
-MD5sum: 8deea4031ac82cb9491a0db37f613ed4
-SHA1: 1dca3744c75be5725996ab8454eb829ebb548407
-SHA256: 82d0027a40e9efb912705988ecc4b4d1acb5570542cf1ccd2ed16d9fdc639571
-Section: 微信插件
-Icon: https://qingye-tony.github.io/repo/icons/com.tencent.themebox.png
-Description: 微信主题盒子
-Author: Mao
-Name: 主题盒子
-
-Package: com.tencent.themebox
-Version: 3.0.7
-Architecture: iphoneos-arm64
-Maintainer: admin@25mao.com
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/主题盒子3.0.7_rootless（无根）.deb
-Size: 9702440
-MD5sum: 8c99d2f0cb33efa45b161164bd03c398
-SHA1: 83d6200bd13f8985595ab45550df3faa35f88b9e
-SHA256: e455e5b5f03b8202fff18594c131f27c18efb9695641a41d9fdce56874230e9a
-Section: 微信插件
-Icon: https://qingye-tony.github.io/repo/icons/com.tencent.themebox.png
-Description: 微信主题盒子
-Author: Mao
-Name: 主题盒子
 
 Package: com.thefool.ccaudioplay
 Version: 0.0.1-7+debug
