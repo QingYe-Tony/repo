@@ -325,7 +325,7 @@ Size: 1924164
 MD5sum: 1f28a9f0b8d966757c9f8686fcdd1a8f
 SHA1: c2b21ea809d5e04febefbfef067c592e82a11a0c
 SHA256: 2fb1841072be28eafa6235060c5de14d698bcc7a149be0067b766fe5b21b7ac4
-Section: 分屏
+Section: 悬浮窗与多任务
 Description: ***一款支持批量替换文本的悬浮窗工具***，使用说明：悬浮窗内填写：文本替换前===文本替换后，===是替换符。使用场景：修改通话时间，修改联系人，修改通话记录，翻译替换文本，自定义文字替换，自定义文字大小，自定义文字视图宽度，高度，自定义文字视图横向纵向的坐标，自定义文字颜色，自定义文字字体，自定义文字透明度，隐藏设备实际信息，靓仔装逼等，这只是应用类插件，不会影响到系统全局或桌面。
 Author: 来了老弟
 Icon: https://qingye-tony.github.io/repo/icons/cn.llld.qsyy.png
@@ -342,7 +342,7 @@ Size: 1918584
 MD5sum: c6f9f73f7232b2086ee8a316b56dc6bd
 SHA1: 95ebc64f18832cd2e7aa81fd1e19f9e5ddf3d395
 SHA256: 33bab816e6b0bf6a19511575b671fac43279285c92dc7268e8eabc8e34be86e7
-Section: 分屏
+Section: 悬浮窗与多任务
 Description: ***一款支持批量替换文本的悬浮窗工具***，使用说明：悬浮窗内填写：文本替换前===文本替换后，===是替换符。使用场景：修改通话时间，修改联系人，修改通话记录，翻译替换文本，自定义文字替换，自定义文字大小，自定义文字视图宽度，高度，自定义文字视图横向纵向的坐标，自定义文字颜色，自定义文字字体，自定义文字透明度，隐藏设备实际信息，靓仔装逼等，这只是应用类插件，不会影响到系统全局或桌面。
 Author: 来了老弟
 Icon: https://qingye-tony.github.io/repo/icons/cn.llld.qsyy.png
@@ -359,7 +359,7 @@ Size: 1968380
 MD5sum: 8443172ae18c808e99f79fa79b4902e2
 SHA1: 5ed6c3646a64a4c6acf27c215b8b61d5d1a8486c
 SHA256: 52470bb2c4713cbee5cd4c50e4874cfdb6df6f095fd5c24d23892783fb22d2d4
-Section: 分屏
+Section: 悬浮窗与多任务
 Description: ***一款支持批量替换文本的悬浮窗工具***，使用说明：悬浮窗内填写：文本替换前===文本替换后，===是替换符。使用场景：修改通话时间，修改联系人，修改通话记录，翻译替换文本，自定义文字替换，自定义文字大小，自定义文字视图宽度，高度，自定义文字视图横向纵向的坐标，自定义文字颜色，自定义文字字体，自定义文字透明度，隐藏设备实际信息，靓仔装逼等，这只是应用类插件，不会影响到系统全局或桌面。
 Author: 来了老弟
 Icon: https://qingye-tony.github.io/repo/icons/cn.llld.qsyy.png
@@ -1847,7 +1847,7 @@ Size: 19620
 MD5sum: 0d80e2190afd5734159c63bd8f083f03
 SHA1: a40a749710d1a993d02b878d321395f99a148bf2
 SHA256: dc9d49d640fda903088f1251c40ccfaf04b8901aa99e215b8d12a071580ae268
-Section: 破解与内购
+Section: 分屏
 Description: 为奥利奥分屏生成激活码的插件，安装之后去Filza找到/usr/bin/vm_stat点击运行，并输入stheno+udid，回车即可获得16位激活码。在https://axs66.github.io/pro源里面先安装77.1.4.7版本，根据插件描述呼出页面输入激活码，激活成功后再安装77.1.4.8最终版本。
 Tag: role::hacker
 Author: Crassna
@@ -2755,7 +2755,7 @@ Size: 4668
 MD5sum: 877eab971ca72ba40c07f8293a6a8c6e
 SHA1: 5db31d9c2967a7d72d70341eeb8c868243a3add5
 SHA256: 3b3dfd9afc1776399d0d78a38b1f1c9135b04865e683a6d4c7f95acfe40dcbee
-Section: 手势
+Section: 界面美化与动效
 Description: Centers the label and app icon in the iOS app switcher for a cleaner look.将标签和应用程序图标置于iOS App Switcher中，以使外观更干净。
 Author: Korboy
 Depiction: https://axs66.github.io/pro
@@ -4808,7 +4808,7 @@ Size: 24968
 MD5sum: 5a42ed4d02d82655636eb90834cbd4e8
 SHA1: 03c7b6a558bfcd78962c4a9875fb3ae3f265d644
 SHA256: 5f6c3808d3b88d49dd93910009771e2a9dc63ca8eec38bf6d1ab50076a6f7c7f
-Section: 应用增强
+Section: 截图与标注
 Description: App Store搜索Picsew，一款非常好用的长截图软件！本插件已默认解除Pro权限，如果无效请删除重下软件，测试版本号为3.11.4！无任何广告弹窗！
 Author: x <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/picsew.png
@@ -10083,7 +10083,7 @@ Size: 623540
 MD5sum: df351ca76adca4c917c5bffba8c3e68d
 SHA1: e287330bed4e8e28760db43e4fcb29679f7a4fe8
 SHA256: 630dc4db0797f5de74ca1d6393f219de06eb3762d53cece76f8fe5da65965f7f
-Section: QQ 插件
+Section: 影音与音频
 Description: 桌面歌词，任意位置显示，支持QQ、网易云、酷狗、酷我、咪咕，可能支持Spotify，放心玩吧！
 Author: Brend0n
 Depiction: https://axs66.github.io/pro
@@ -10447,7 +10447,7 @@ Size: 3976
 MD5sum: 3f9de2fd24c8ef89d6d5462dfa1d6a2a
 SHA1: e98abfd129c45eb5eddf4169a9682d5710dfbbd7
 SHA256: b067692b47fb8e01ffa308f324ea654128fe59b04b4e5f4f1faa34820e417b1c
-Section: 分屏
+Section: 手势
 Description: 将启动 fv 浮窗的接口转发给 open 越狱版。以实现某些手势的联动。
 Author: charlie
 Icon: https://axs66.github.io/pro/icon/trollopen.png
@@ -15098,7 +15098,7 @@ Size: 5568
 MD5sum: 68f69781da4a01e16d58146347f0fb75
 SHA1: 08ca557e48962a9b8f45afb2c3279af1729fb192
 SHA256: 11094423378acb169e7a1c6efd5639e1b7de904989aa7ead5a2b0a87bf0cc3eb
-Section: 截图与标注
+Section: 录屏
 Icon: https://qingye-tony.github.io/repo/icons/com.iosdump.screenrecordnostatusbar.png
 Description: iOS 14-17 录屏时全程隐藏状态栏，无设置项。(防止某些人盯着状态栏猜用户)
 Author: iosdump
@@ -15115,7 +15115,7 @@ Size: 5548
 MD5sum: f85cd8dab62d1bc8df28dc984d5dd820
 SHA1: 17375e104eceb5cd91e84bdf150f5879eafe639a
 SHA256: e3376aa00fbf845f8abef53d4935a317ab4de4b25e9f3b135ce6ef3bf5484ad7
-Section: 截图与标注
+Section: 录屏
 Icon: https://qingye-tony.github.io/repo/icons/com.iosdump.screenrecordnostatusbar.png
 Description: iOS 14-17 录屏时全程隐藏状态栏，无设置项。(防止某些人盯着状态栏猜用户)
 Author: iosdump
@@ -15132,7 +15132,7 @@ Size: 5632
 MD5sum: 26c5038e4ebe34400648c3600a1fa7e4
 SHA1: 4a0243bacd27cb3a895c5d7281eb87626c0f6617
 SHA256: 7900e1aee7a85c4428c92770585eb7085ac61a4c7bc48dd38baf5ddd2ee905db
-Section: 截图与标注
+Section: 录屏
 Icon: https://qingye-tony.github.io/repo/icons/com.iosdump.screenrecordnostatusbar.png
 Description: iOS 14-17 录屏时全程隐藏状态栏，无设置项。(防止某些人盯着状态栏猜用户)
 Author: iosdump
@@ -17367,7 +17367,7 @@ Size: 19476
 MD5sum: fac41ca079110f0b64744348e9916df1
 SHA1: 8bcd2488b73a104ef4225cb72473412a42a4c080
 SHA256: d325f645b72940c6a9e1407a0823e81c2ced16126a4853131d46fc92d99b3dbb
-Section: 破解与内购
+Section: 分屏
 Icon: https://qingye-tony.github.io/repo/icons/com.nx.accode.png
 Description: 使用方法：用终端输入stheno+空格+udid，获取激活码。再下载旧版stheno激活，激活成功 卸载旧版，注销后再下载新版即可。
 Tag: role::hacker
@@ -17385,7 +17385,7 @@ Size: 19412
 MD5sum: 6749e58ff0762955ca79a83026b5b91f
 SHA1: 07f9dd9faeb6f6e0929583026b1b4e0ba5221a27
 SHA256: 5e4779a2e7fc6aa72d17dceeea9f2f09c332c1808c8f1b19f00d422d5daa0749
-Section: 破解与内购
+Section: 分屏
 Icon: https://qingye-tony.github.io/repo/icons/com.nx.accode.png
 Description: 使用方法：用终端输入stheno+空格+udid，获取激活码。再下载旧版stheno激活，激活成功 卸载旧版，注销后再下载新版即可。
 Tag: role::hacker
@@ -23303,4 +23303,3 @@ Icon: https://qingye-tony.github.io/repo/icons/zp.stopshortcutsautomationnotif.p
 Description: 屏蔽快捷指令自动化通知!
 Author: zqbb
 Name: 屏蔽快捷指令自动化通知
-
