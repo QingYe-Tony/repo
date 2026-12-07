@@ -5,6 +5,8 @@ on:
     branches: [ master ]
     paths:
       - 'debs/**'
+      - 'icons/**'
+      - 'tools/**'
       - '.github/workflows/build-repo.yml'
   workflow_dispatch:
 
