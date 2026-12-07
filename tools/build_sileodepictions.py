@@ -87,6 +87,55 @@ def md(text):
     return html.escape(text, quote=False).replace("\n", " ")
 
 
+HEAD_RE = re.compile(r"\s*#{1,6}\s*")
+BULLET_RE = re.compile(r"\s+[-*•·]\s+")
+
+
+def _bullets(text):
+    items = [i.strip(" -–—*•·") for i in BULLET_RE.split(" " + text)]
+    return [i for i in items if i]
+
+
+def block_to_html(block):
+    """把一段描述渲染成 HTML 片段，处理 #标题 / - 条目 / 普通段落。"""
+    block = (block or "").strip()
+    if not block:
+        return []
+
+    if HEAD_RE.match(block):
+        # 带标题的块：标题 + 可能跟在后面的条目
+        pieces = [p.strip() for p in HEAD_RE.split(block) if p.strip()]
+        out = []
+        for i, seg in enumerate(pieces):
+            if i == 0 and not block.lstrip().startswith("#"):
+                out.append(f"<p>{md(seg)}</p>")
+                continue
+            parts = _bullets(seg)
+            if not parts:
+                continue
+            out.append(f"<p><strong>{md(parts[0])}</strong></p>")
+            out.extend(f"<p>· {md(x)}</p>" for x in parts[1:])
+        return out
+
+    if BULLET_RE.match(" " + block):
+        return [f"<p>· {md(x)}</p>" for x in _bullets(block)]
+
+    return [f"<p>{md(block)}</p>"]
+
+
+def render_desc(blocks, limit):
+    out, used = [], 0
+    for b in blocks:
+        htmls = block_to_html(b)
+        for h in htmls:
+            if used + len(h) > limit:
+                out.append("<p>…</p>")
+                return "\n".join(out)
+            out.append(h)
+            used += len(h)
+    return "\n".join(out)
+
+
 def build_json(f):
     pkg = f.get("Package", "")
     name = f.get("Name") or pkg
@@ -98,14 +147,16 @@ def build_json(f):
     ps = paragraphs(f.get("Description", ""))
     if ps and ps[0].strip() == name.strip():
         ps = ps[1:]
-    intro = clip(" ".join(ps[:2]), INTRO_MAX) if ps else "该插件未提供介绍。"
-    log = clip(" ".join(ps[2:]), CHANGELOG_MAX) if len(ps) > 2 else ""
+    intro_blocks = ps[:2]
+    log_blocks = ps[2:]
+    intro_html = render_desc(intro_blocks, INTRO_MAX) if intro_blocks else "<p>该插件未提供介绍。</p>"
+    log_html = render_desc(log_blocks, CHANGELOG_MAX) if log_blocks else ""
 
     views = [
         {"class": "DepictionSubheaderView", "title": "关于此插件",
          "useBoldText": True, "useBottomMargin": False},
         {"class": "DepictionMarkdownView", "useSpacing": True, "useRawFormat": True,
-         "markdown": f"<p>{md(intro)}</p>"},
+         "markdown": intro_html},
         {"class": "DepictionSeparatorView"},
         {"class": "DepictionTableTextView", "title": "版本 / 架构",
          "text": f"{version} / {arch}"},
@@ -119,9 +170,9 @@ def build_json(f):
     views.append({"class": "DepictionSeparatorView"})
     views.append({"class": "DepictionSubheaderView", "title": "更新日志",
                   "useBoldText": True, "useBottomMargin": False})
-    if log:
+    if log_html:
         views.append({"class": "DepictionMarkdownView", "useSpacing": True, "useRawFormat": True,
-                      "markdown": f"<p>{md(log)}</p>"})
+                      "markdown": log_html})
     else:
         views.append({"class": "DepictionMarkdownView", "useSpacing": True, "useRawFormat": True,
                       "markdown": f"<p>当前版本 {md(version)}；原包未提供独立更新日志，"
