@@ -3628,22 +3628,60 @@ Name: FV分屏-工具图标美化
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/fvicon/js.json
 
 Package: com.Axs.glasssuitex
+Version: 1.5
+Architecture: iphoneos-arm64e
+Maintainer: Axs
+Installed-Size: 7740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
 Filename: debs/com.Axs.glasssuitex_1.5_iphoneos-arm64e.deb
-Size: 2649576
-MD5sum: bc78cf361b906b3fe83bc64704f1e38b
-SHA1: e408512dc4eec645bb90677bef0fbe9c921487c7
-SHA256: 921aa60770ec3dd7c770f304d43fa990c964a7ccbc9502017196942cd2ec6ed4
+Size: 2649596
+MD5sum: 9a47ffb145a9e93164c886158f99a1d4
+SHA1: 2e5c4d1c343d9c05bf7fe33b898378f09379b522
+SHA256: ec7123116feb8f5943699e909f1946e15a84ed0215105929a752c4c62266a711
+Section: Tweaks
 Description: 全局液态玻璃套装，覆盖控制中心、锁屏、灵动岛、弹窗、悬浮底栏、文件夹、资源库、桌面动效、通知与组件，折射参数可细调。支持 iOS 15.0～17.x（arm64e 隐根）。
+ 核心功能
+ · 控制中心：2×2 模块与媒体模块圆角、音量亮度滑块圆角、AirPlay 与顶部按钮位置微调、彩色滑块图标
+ · 锁屏：快捷按钮、锁屏面板、密码键盘、锁屏时间样式
+ · 灵动岛：背景、边框、渐变参数可调
+ · 系统界面：弹窗、3D Touch 菜单、悬浮底栏、文件夹、资源库、桌面动效
+ · 组件与通知：小组件、通知卡片玻璃化
+ · 液态玻璃参数：折射强度、玻璃模糊程度、折射区域宽度、外沿增强范围、网格分辨率
+ 说明
+ · 安装后会自动重启相关进程，设置入口：设置 → GlasscapeX
+Author: Axs
+Depiction: https://glasscape-icon.app.workbuddy.host/?sharecode=EN73JRSGA3
+Icon: https://glasscape-icon.app.workbuddy.host/icon.png?sharecode=EN73JRSGA3
 Name: GlasscapeX
+Sileodepiction: https://glasscape-icon.app.workbuddy.host/depiction.json?sharecode=EN73JRSGA3
 
 Package: com.Axs.glasssuitex
+Version: 1.5
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 7740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
 Filename: debs/com.Axs.glasssuitex_1.5_iphoneos-arm64.deb
-Size: 2648536
-MD5sum: b40217c0602dc952658f2fecc841b927
-SHA1: a611c592a2be91363c3b9b3d435f7854ab5053b7
-SHA256: 407a5a5c2b1b09c27a530db14b7f123ae1b4c41ff8afc8bee91f37e556432397
+Size: 2648560
+MD5sum: 1b674803e6c31fc20f1aaa9d7571cc38
+SHA1: df071f33ca2473cfb7ee7938f8bb81ab6d7ad385
+SHA256: 5076026855beb143558a40a3deefabee1303d01df18e6a56394adbcf5eab9a01
+Section: Tweaks
 Description: 全局液态玻璃套装，覆盖控制中心、锁屏、灵动岛、弹窗、悬浮底栏、文件夹、资源库、桌面动效、通知与组件，折射参数可细调。支持 iOS 15.0～17.x（arm64 无根）。
+ 核心功能
+ · 控制中心：2×2 模块与媒体模块圆角、音量亮度滑块圆角、AirPlay 与顶部按钮位置微调、彩色滑块图标
+ · 锁屏：快捷按钮、锁屏面板、密码键盘、锁屏时间样式
+ · 灵动岛：背景、边框、渐变参数可调
+ · 系统界面：弹窗、3D Touch 菜单、悬浮底栏、文件夹、资源库、桌面动效
+ · 组件与通知：小组件、通知卡片玻璃化
+ · 液态玻璃参数：折射强度、玻璃模糊程度、折射区域宽度、外沿增强范围、网格分辨率
+ 说明
+ · 安装后会自动重启相关进程，设置入口：设置 → GlasscapeX
+Author: Axs
+Depiction: https://glasscape-icon.app.workbuddy.host/?sharecode=EN73JRSGA3
+Icon: https://glasscape-icon.app.workbuddy.host/icon.png?sharecode=EN73JRSGA3
 Name: GlasscapeX
+Sileodepiction: https://glasscape-icon.app.workbuddy.host/depiction.json?sharecode=EN73JRSGA3
 
 Package: com.Axs.googletranslatedownload
 Version: 1.0.0
