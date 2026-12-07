@@ -32,6 +32,10 @@ jobs:
       - name: Generate Packages keep all versions
         run: dpkg-scanpackages -m debs /dev/null > Packages
 
+      # 按 tools/sections.json 的功能分类改写 Section（未登记的包保留原 Section）
+      - name: Apply section mapping
+        run: python3 tools/apply_sections.py Packages tools/sections.json
+
       - name: Inject icons from icons/
         run: python3 tools/inject_icons.py
 
