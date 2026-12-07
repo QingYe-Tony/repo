@@ -3653,7 +3653,7 @@ Author: Axs
 Depiction: https://glasscape-icon.app.workbuddy.host/?sharecode=EN73JRSGA3
 Icon: https://glasscape-icon.app.workbuddy.host/icon.png?sharecode=EN73JRSGA3
 Name: GlasscapeX
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.glasssuitex.json
+SileoDepiction: https://glasscape-icon.app.workbuddy.host/depiction.json?sharecode=EN73JRSGA3
 
 Package: com.Axs.glasssuitex
 Version: 1.5
@@ -3681,7 +3681,7 @@ Author: Axs
 Depiction: https://glasscape-icon.app.workbuddy.host/?sharecode=EN73JRSGA3
 Icon: https://glasscape-icon.app.workbuddy.host/icon.png?sharecode=EN73JRSGA3
 Name: GlasscapeX
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.glasssuitex.json
+SileoDepiction: https://glasscape-icon.app.workbuddy.host/depiction.json?sharecode=EN73JRSGA3
 
 Package: com.Axs.googletranslatedownload
 Version: 1.0.0
@@ -5524,7 +5524,7 @@ Description: 分屏，不必太复杂，一切从简即可。
 Author: sunshinesong
 Icon: https://axs66.github.io/pro/icon/svp.png
 Name: SVP分屏独立版
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.split-view-pro.json
+SileoDepiction: https://axs66.github.io/pro/sileodepiction/split-view-pro/js.json
 Ts: sp-sss
 
 Package: com.Axs.split-view-pro
@@ -5543,7 +5543,7 @@ Description: 免费的分屏插件，不必太复杂，一切从简即可。
 Author: A
 Icon: https://axs66.github.io/pro/icon/svp.png
 Name: SVP分屏独立版
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.split-view-pro.json
+SileoDepiction: https://axs66.github.io/pro/sileodepiction/split-view-pro/js.json
 Ts: sp-sss
 
 Package: com.Axs.split-view-pro-helper
@@ -18423,7 +18423,7 @@ Author: 清野
 Depiction: https://xingdong-roothide.app.workbuddy.host/?sharecode=CFCT3PUH7J
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.switchart.png
 Name: 星瞳开关
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.switchart.json
+SileoDepiction: https://xingdong-roothide.app.workbuddy.host/depiction.json?sharecode=CFCT3PUH7J
 
 Package: com.qingye.switchart
 Version: 4.9.1.8
@@ -18465,7 +18465,7 @@ Author: 清野
 Depiction: https://xingdong-rootless-page.app.workbuddy.host/?sharecode=INZZ22O2D5
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.switchart.png
 Name: 星瞳开关
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.switchart.json
+SileoDepiction: https://xingdong-rootless-page.app.workbuddy.host/depiction.json?sharecode=INZZ22O2D5
 
 Package: com.qy.freememory
 Version: 4.9.1.3
@@ -20545,7 +20545,7 @@ Description: 分屏，不必太复杂，一切从简即可。
 Author: sunshinesong
 Icon: https://axs66.github.io/pro/icon/split.png
 Name: split-view-pro
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sunshinesong.split-view-pro.json
+SileoDepiction: https://axs66.github.io/pro/sileodepiction/split-view-pro/js.json
 Ts: sp-sss
 
 Package: com.susu.fuckwechatads
