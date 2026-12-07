@@ -68,8 +68,17 @@ def rewrite(packages_path, mapping):
         out.append(lines)
 
     body = '\n\n'.join('\n'.join(block) for block in out) + trailing
-    with open(packages_path, 'w', encoding='utf-8', errors='surrogateescape', newline='') as f:
-        f.write(body)
+
+    # dpkg-scanpackages 会原样带出少数 deb 里被截断的多字节字符（非法 UTF-8）。
+    # 这里按字节丢弃这些残缺序列，保证索引是合法 UTF-8，同时不影响其余内容。
+    raw = body.encode('utf-8', 'surrogateescape')
+    healed = raw.decode('utf-8', 'ignore')
+    dropped = len(raw) - len(healed.encode('utf-8'))
+    if dropped:
+        print(f'[apply_sections] 清理非法 UTF-8 字节 {dropped} 个')
+
+    with open(packages_path, 'w', encoding='utf-8', newline='') as f:
+        f.write(healed)
 
     missing = [p for p in mapping if p not in seen]
     print(f'[apply_sections] 条目 {len(stanzas)}，改写 Section {changed} 条，未分类保留原值 {len(untouched)} 条')
