@@ -10103,43 +10103,6 @@ Name: DynamicFX
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.binglan.dynamicfx.json
 
 Package: com.binglan.kongzhidiy
-Version: 2.3.3-end
-Architecture: iphoneos-arm64
-Maintainer: binglan
-Installed-Size: 3028
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.binglan.kongzhidiy-2.3.3-end-rootless.deb
-Size: 816276
-MD5sum: 9ecfa3ad63167d5203efbedd34cf9e42
-SHA1: 2822d409bccd088b036e1fcbd19df54335c0334b
-SHA256: ca6454dc08a1f9bcdefa0f5d9f68a26d0c4811caeac5e741903647cf7ac279c0
-Section: 控制中心美化
-Description: 控制中心中心美化？
-Author: binglan
-Icon: https://huayuarc.github.io/icon/binglanKongzhi.png
-Name: CCPrimeX
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.binglan.kongzhidiy-arm64.json
-
-Package: com.binglan.kongzhidiy
-Version: 2.3.3-end
-Architecture: iphoneos-arm64e
-Maintainer: binglan
-Installed-Size: 3028
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.binglan.kongzhidiy-2.3.3-end-roothide.deb
-Size: 813104
-MD5sum: bb6aac981e1a2c708ac4c292fdfb2cd9
-SHA1: 6c04645d4a55c7bb7c3b2b74937cb7820ab99c16
-SHA256: fa6fb01d5d2699f573602a2ee1a204c438a6ffe68ab6f09a5fc779745921bd0c
-Section: 控制中心美化
-Description: 控制中心中心美化？
-Author: binglan
-Icon: https://huayuarc.github.io/icon/binglanKongzhi.png
-Name: CCPrimeX
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.binglan.kongzhidiy-arm64e.json
-
-Package: com.binglan.kongzhidiy
 Version: 2.3.6-end
 Architecture: iphoneos-arm64
 Maintainer: binglan
@@ -18462,6 +18425,47 @@ Description: 一款集截图、冻结、长截图、标注、OCR、翻译与 AI 
 Author: 清野 <qingye@localhost>
 Name: Screenshot
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.screenshot-arm64.json
+
+Package: com.qy.binglan.kongzhidiy
+Version: 2.3.6
+Architecture: iphoneos-arm64e
+Maintainer: binglan
+Installed-Size: 8024
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.binglan.kongzhidiy
+Replaces: com.binglan.kongzhidiy
+Filename: debs/com.qy.binglan.kongzhidiy-2.3.6-roothide.deb
+Size: 3733316
+MD5sum: 87009b0190828f4189ab9de4e28a0d04
+SHA1: f4b2a248f9f6477bcf879a269e23b4e8b7aaa1ec
+SHA256: c6664ef6a9f1bdc79a2bb09489d3d1863713f965b9d6bf8c36e814e59f78893c
+Section: Tweaks
+Description: 控制中心中心美化？
+Author: binglan
+Icon: https://huayuarc.github.io/icon/binglanKongzhi.png
+Name: CCPrimeX
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qy.binglan.kongzhidiy-arm64e.json
+
+Package: com.qy.binglan.kongzhidiy
+Version: 2.3.6
+Architecture: iphoneos-arm64
+Maintainer: binglan
+Installed-Size: 8024
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.binglan.kongzhidiy
+Replaces: com.binglan.kongzhidiy
+Filename: debs/com.qy.binglan.kongzhidiy-2.3.6-rootless.deb
+Size: 3739636
+MD5sum: a686fb0392c77e7963c320ddf8f7c058
+SHA1: 79822f281e181d8197ce5fc70430518db3592e10
+SHA256: 2d1133981c741da3ddf61d75ab602ae3b894c9b5421775e885ba9c72c137ef8f
+Section: Tweaks
+Description: 控制中心中心美化？
+Author: binglan
+Icon: https://huayuarc.github.io/icon/binglanKongzhi.png
+Name: CCPrimeX
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qy.binglan.kongzhidiy-arm64.json
 
 Package: com.qy.freememory
 Version: 4.9.1.3
