@@ -17604,6 +17604,42 @@ Author: Nathan Senter
 Name: InternalStorageSettings
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.nathan.internalstoragesettings-arm64e.json
 
+Package: com.netskao.batterycycletime
+Version: 5.01
+Architecture: iphoneos-arm64
+Maintainer: Huayuarc
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/电池周期_5.01_rootless.deb
+Size: 303492
+MD5sum: deee0767dfb4b0423e2d47e957d5dfde
+SHA1: 93e77812057f943e17a332d414fb4f092b267c4e
+SHA256: 547903b3bda2a136d277c2775a4629d80cb2aa3524daba75f3bc9ca10dc77d65
+Section: Tweaks
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.netskao.batterycycletime-arm64.json
+
+Package: com.netskao.batterycycletime
+Version: 5.01+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Huayuarc
+Installed-Size: 1460
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/电池周期_5.01_roothide.deb
+Size: 303380
+MD5sum: 5c52ca2e6598e35eb94c4a1573eaa80b
+SHA1: 70f50a2879ea39b3324e39e2bee51c40f36fd9af
+SHA256: aca84e192366246149721e4a5032079f099fe88eefa634b6eb99112461cbf311
+Section: Tweaks
+Description: 此插件主要的作用是停止充电后记录亮屏与息屏的时间，便于查看续航与app耗电是否有正常；新增充电记录详情，调取MiniWatts的检测方法，取纳实用功能简化内容。
+Author: Ntonia
+Icon: https://cdn.jsdelivr.net/gh/ytj291148207-design/Ntonia-GameCard@e4a9c27fbfbbacf6dfa24833b64a1b9e043741c7/BatteryCycleTime/icon/icon-sileo.png
+Name: 电池周期
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.netskao.batterycycletime-arm64e.json
+
 Package: com.netskao.disableshuttersound
 Version: 1.1-2
 Architecture: iphoneos-arm64
@@ -18198,6 +18234,7 @@ Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页
  # 兼容与安全
  · iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
 Author: 清野
+Name: 多页 Dock
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64.json
 
 Package: com.qingye.dock
@@ -18237,6 +18274,7 @@ Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页
  # 兼容与安全
  · iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
 Author: 清野
+Name: 多页 Dock
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64e.json
 
 Package: com.qingye.plrename
