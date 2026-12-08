@@ -18626,10 +18626,10 @@ Maintainer: Saoqiang
 Installed-Size: 1432
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Filename: debs/com.saoqiang.switchart_4.9.1.13_iphoneos-arm64.deb
-Size: 268380
-MD5sum: eedf23fb9c833060dfd69a60e3f807c8
-SHA1: 5c6cbaaf9389a9513d04f405b1496825b6d74dc1
-SHA256: 3ecb4f8e6f6696e3fb3c673d5d0b571cb699fab49ba4462630c8f919f691c3bf
+Size: 270236
+MD5sum: 6149c6d19d076eb6657993005eb27f6b
+SHA1: ef80bd5a65e43585a91082ffcbc989f15b133eae
+SHA256: c9fdc99d3fcec9052821cce6bc0bcc89b42b732aa4af63fe4b26c211131d27b7
 Section: 无根
 Description: 星瞳开关（无根版）- 全局 UISwitch 动态美化
  全局动态开关插件，滑块与轨道可分别换装、旋转、播放动画，只改外观，不改开关真实状态与点击行为。内置十余套主题，支持从相册导入自定义素材，设置页可实时预览。支持 iOS 15.0+。
@@ -18667,10 +18667,10 @@ Maintainer: Saoqiang
 Installed-Size: 624
 Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
 Filename: debs/com.saoqiang.switchart_4.9.1.13_iphoneos-arm64e.deb
-Size: 246392
-MD5sum: 09bd2f492ae4070e4e5e3ae436a395f7
-SHA1: 9fa214fd9e4526335217afc3c8bfa4064bc2f4cb
-SHA256: 5c708ece4540c4907e2234da52a4fcc27f17cdb25a1d3340230e8acbf7c8b7c9
+Size: 247124
+MD5sum: d062c740d5076c278190f37aff1ec6f5
+SHA1: 61e1e663c66dda906c59670e5871ff35a1cedef8
+SHA256: 339f61a39a91f434d52897b5a71a3cf54479a83f4bfd80ee3399a68584d3acea
 Section: 隐根
 Description: 星瞳开关（隐根版）- 全局 UISwitch 动态美化
  全局动态开关插件，滑块与轨道可分别换装、旋转、播放动画，只改外观，不改开关真实状态与点击行为。内置十余套主题，支持从相册导入自定义素材，设置页可实时预览。支持 iOS 15.0+。
