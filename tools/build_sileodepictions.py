@@ -27,8 +27,8 @@ HOME_URL = "https://qingye-tony.github.io/repo/"
 TINT = "#AF52DE"
 FORCE = os.environ.get("FORCE") == "1"
 
-INTRO_MAX = 420
-CHANGELOG_MAX = 1400
+INTRO_MAX = 2000
+CHANGELOG_MAX = 3000
 
 
 def load_keep():
@@ -65,18 +65,36 @@ def parse_stanzas(data):
 
 
 def paragraphs(desc):
+    """把 Description 按「空行/'.'」分段，但把「· 条目」各自拆成独立段，
+    避免 Sileo 把它们拼成一大段。方括号标题【…】保留为独立段。"""
+    raw = (desc or "").split("\n")
+    # 先把空行和 '.' 都归一成真正的空行
     ps, cur = [], []
-    for line in (desc or "").split("\n"):
+    for line in raw:
         line = line.strip()
         if line in ("", "."):
             if cur:
-                ps.append(" ".join(cur))
+                ps.append("\n".join(cur))
                 cur = []
-        else:
-            cur.append(line)
+            continue
+        # 标题行（【…】或 #）单独成段
+        if line.startswith("【") or HEAD_RE.match(line):
+            if cur:
+                ps.append("\n".join(cur))
+                cur = []
+            ps.append(line)
+            continue
+        # 条目行（· / - / * 开头）单独成段
+        if BULLET_RE.match(" " + line):
+            if cur:
+                ps.append("\n".join(cur))
+                cur = []
+            ps.append(line)
+            continue
+        cur.append(line)
     if cur:
-        ps.append(" ".join(cur))
-    return [p for p in ps if p]
+        ps.append("\n".join(cur))
+    return [p for p in ps if p.strip()]
 
 
 def clip(s, n):
@@ -98,13 +116,17 @@ def _bullets(text):
 
 
 def block_to_html(block):
-    """把一段描述渲染成 HTML 片段，处理 #标题 / - 条目 / 普通段落。"""
+    """把一段描述渲染成 HTML 片段，处理 标题 / 条目 / 普通段落。"""
     block = (block or "").strip()
     if not block:
         return []
 
+    # 方括号标题【…】独立成段
+    if block.startswith("【") and block.endswith("】"):
+        return [f"<p><strong>{md(block)}</strong></p>"]
+
     if HEAD_RE.match(block):
-        # 带标题的块：标题 + 可能跟在后面的条目
+        # 带 # 标题的块：标题 + 可能跟在后面的条目
         pieces = [p.strip() for p in HEAD_RE.split(block) if p.strip()]
         out = []
         for i, seg in enumerate(pieces):
@@ -118,8 +140,11 @@ def block_to_html(block):
             out.extend(f"<p>· {md(x)}</p>" for x in parts[1:])
         return out
 
+    # 条目行：paragraphs() 已把每个「· xxx」拆成独立段，这里只去掉开头标记，
+    # 不再二次拆分（避免把「roothide · arm64e」中间的 · 也当成分隔符）。
     if BULLET_RE.match(" " + block):
-        return [f"<p>· {md(x)}</p>" for x in _bullets(block)]
+        text = BULLET_RE.sub("", " " + block, count=1).strip()
+        return [f"<p>· {md(text)}</p>"]
 
     return [f"<p>{md(block)}</p>"]
 
@@ -180,8 +205,20 @@ def build_json(f):
     ps = paragraphs(f.get("Description", ""))
     if ps and ps[0].strip() == name.strip():
         ps = ps[1:]
-    intro_blocks = ps[:2]
-    log_blocks = ps[2:]
+    # 用【更新日志】作为「描述 / 更新日志」的显式分界：
+    #   - 有该标记：标记前 → 描述 tab，标记后 → 更新日志 tab
+    #   - 无该标记：整段描述 → 描述 tab，更新日志 tab 显示默认文案
+    split = -1
+    for i, p in enumerate(ps):
+        if p.strip().startswith("【更新日志】") or p.strip().startswith("[更新日志]"):
+            split = i
+            break
+    if split >= 0:
+        intro_blocks = ps[:split]
+        log_blocks = ps[split + 1:]
+    else:
+        intro_blocks = ps
+        log_blocks = []
     intro_html = render_desc(intro_blocks, INTRO_MAX) if intro_blocks else "<p>该插件未提供介绍。</p>"
     log_html = render_desc(log_blocks, CHANGELOG_MAX) if log_blocks else ""
 
@@ -245,45 +282,60 @@ def main():
     data = open(path, "rb").read()
     stanzas = parse_stanzas(data)
 
-    # 每个包取一个代表 stanza（新版本优先）
+    # 每个「包 + 架构」取一个代表 stanza（新版本优先）。
+    # 之前只按 Package 去重，导致 arm64 / arm64e 同版本时共用一个详情页，
+    # 出现「装隐根却显示无根」的串页问题。
     best = {}
     for block, f in stanzas:
         pkg = f.get("Package")
         if not pkg:
             continue
-        old = best.get(pkg)
+        arch = f.get("Architecture") or ""
+        key = (pkg, arch)
+        old = best.get(key)
         if old is None or f.get("Version", "") > old.get("Version", ""):
-            best[pkg] = f
+            best[key] = f
 
     made = injected = kept = 0
     keep = load_keep()
 
     # macOS 文件系统不区分大小写，com.Axs.x 与 com.axs.x 会写到同一个文件，
     # 因此对撞名的包追加短哈希，保证每个包有独立 JSON。
-    lower_map = {}
-    for pkg in best:
-        lower_map.setdefault(pkg.lower(), []).append(pkg)
-    collide = {p for pkgs in lower_map.values() if len(pkgs) > 1 for p in pkgs}
+    # 同一包有多个架构时，文件名追加 -arm64 / -arm64e 后缀，各架构独立详情页。
+    archs_by_pkg = {}
+    for (pkg, arch) in best:
+        archs_by_pkg.setdefault(pkg, set()).add(arch)
 
-    def fname(pkg):
+    def fname(pkg, arch):
+        base = pkg
+        # 撞名（大小写不同）加哈希
+        lower_map = {}
+        for p in archs_by_pkg:
+            lower_map.setdefault(p.lower(), []).append(p)
+        collide = {p for ps in lower_map.values() if len(ps) > 1 for p in ps}
         if pkg in collide:
-            return f"{pkg}-{hashlib.md5(pkg.encode()).hexdigest()[:6]}"
-        return pkg
+            base = f"{pkg}-{hashlib.md5(pkg.encode()).hexdigest()[:6]}"
+        # 同包多架构：加架构后缀，各架构独立
+        if len(archs_by_pkg.get(pkg, [])) > 1 and arch:
+            return f"{base}-{arch.replace('iphoneos-', '')}"
+        return base
 
-    for pkg, f in best.items():
-        url = BASE_URL + fname(pkg) + ".json"
+    for (pkg, arch), f in best.items():
+        url = BASE_URL + fname(pkg, arch) + ".json"
         if pkg in keep:
             kept += 1
             continue
         doc = build_json(f)
-        with open(os.path.join(OUT_DIR, fname(pkg) + ".json"), "w", encoding="utf-8") as fp:
+        with open(os.path.join(OUT_DIR, fname(pkg, arch) + ".json"), "w", encoding="utf-8") as fp:
             json.dump(doc, fp, ensure_ascii=False, separators=(",", ":"))
         made += 1
 
-        # 给这个包的所有 stanza 注入/替换 SileoDepiction
+        # 给这个包（同架构）的所有 stanza 注入/替换 SileoDepiction
         for pair in stanzas:
             block, fields = pair
             if fields.get("Package") != pkg:
+                continue
+            if fields.get("Architecture") != arch:
                 continue
             lines = block.split(b"\n")
             new_lines, written = [], False
@@ -304,14 +356,15 @@ def main():
     for block, f in stanzas:
         m = re.search(r"^SileoDepiction:\s*(\S+)", block.decode("utf-8", "replace"), re.M)
         if m:
-            known.setdefault(f.get("Package"), m.group(1))
+            known.setdefault((f.get("Package"), f.get("Architecture")), m.group(1))
     for pair in stanzas:
         block, f = pair
         pkg = f.get("Package")
-        url = known.get(pkg)
+        arch = f.get("Architecture")
+        url = known.get((pkg, arch))
         if not url and pkg:
-            cand = BASE_URL + fname(pkg) + ".json"
-            if os.path.exists(os.path.join(OUT_DIR, fname(pkg) + ".json")):
+            cand = BASE_URL + fname(pkg, arch) + ".json"
+            if os.path.exists(os.path.join(OUT_DIR, fname(pkg, arch) + ".json")):
                 url = cand
         if not url:
             continue
@@ -321,7 +374,7 @@ def main():
         injected += 1
 
     # 清理不再被引用的旧详情页（包下架、改名、改用上游页面等情况）
-    used = {fname(pkg) + ".json" for pkg in best if pkg not in keep}
+    used = {fname(pkg, arch) + ".json" for (pkg, arch) in best if pkg not in keep}
     removed = 0
     for name in os.listdir(OUT_DIR):
         if name.endswith(".json") and name != "keep.json" and name not in used:
