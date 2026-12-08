@@ -1860,7 +1860,7 @@ SHA256: 207b7295f9df8bd2ad4ff3b46e30998176c3c6a3e8dd07cbfe2a5b926abefa40
 Section: 键盘增强
 Description: 通过Laetus插件激活的输入法键盘专用主题。
 Author: rahwan3d
-Icon: https://axs66.github.io/pro/icon/BebopKeys.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.BebopKeys.png
 Name: BebopKeys 系统键盘主题
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.BebopKeys.json
 Sponsor: Axs
@@ -1955,7 +1955,7 @@ SHA256: c86e696f3446585d5fca09cc53052ae700b39019e26ff8c42514cecbf0709f16
 Section: 包管理与安装
 Description: 允许设备通过USB访问完整的文件系统，对iOS11及更高版本的设备特别有用。
 Author: Saurik, Cannathea
-Icon: https://axs66.github.io/pro/icon/afc2d.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.afc2d.png
 Name: AppleFileConduit2电脑访问手机文件
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.afc2d.json
 Sponsor: Axs
@@ -2059,7 +2059,7 @@ SHA256: 8feedfd4ffd4cc93036b7dd103a0cdd812232d289e669c5ba52490bfcfc34556
 Section: 界面美化与动效
 Description: 仿ios27过渡动画，无设置项，安装生效
 Author: bazik1337
-Icon: https://axs66.github.io/pro/icon/animations.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.animations.png
 Name: iOS 27 Animations
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.animations-arm64e.json
 
@@ -2077,7 +2077,7 @@ SHA256: f1f71556645a7838bfce7e3089ff2d21ff4e66f89ebf85cc47b5e41642a623bc
 Section: 界面美化与动效
 Description: 仿ios27过渡动画，无设置项，安装生效
 Author: bazik1337
-Icon: https://axs66.github.io/pro/icon/animations.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.animations.png
 Name: iOS 27 Animations
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.animations-arm64.json
 
@@ -2113,7 +2113,7 @@ Section: 界面美化与动效
 Description: An awesome tool of some sort!!
 Author: ZBC & CBZ
 Depiction: https://axs66.github.io/pro
-Icon: https://axs66.github.io/pro/icon/anuisance.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.anuisance.png
 Name: Anuisance
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.anuisance.json
 
@@ -2186,7 +2186,7 @@ SHA256: dd680e617a511a0553d11ce74a1694e344058766369141b6df19345d709a0d98
 Section: 锁屏
 Description: Screen facing down, automatically locks.
 Author: A
-Icon: https://axs66.github.io/pro/icon/autolockscreen.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.autolockscreen.png
 Name: Auto LockScreen
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.autolockscreen.json
 
@@ -2278,7 +2278,7 @@ SHA256: 0281a8c064a904466e64e0560e658a25394a16e57bfac77443ca04e56e9cf983
 Section: 视频与社交 App
 Description: 更好的哔哩哔哩，支持港澳特别版与原版，功能如下：解锁付费画质，付费缓存，去除广告，精简功能，下载缓存到本地... 包括多款插件注入：哔哩哔哩净化与精简（原版）
 Author: A
-Icon: https://axs66.github.io/pro/icon/betterbili.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.betterbili.png
 Name: 哔哩哔哩增强
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.betterbili.json
 
@@ -2367,7 +2367,7 @@ SHA256: eacacdb4c0cc6dfa04009f33ef5cd95d94867800f977932a8fcab3a55a74d113
 Section: 注入与隐私
 Description: 将私人照片隐藏在您的库中。用面部ID，触摸ID或密码解锁。
 Author: MrDeNsor
-Icon: https://axs66.github.io/pro/icon/blur.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.blur.png
 Name: 照片隐藏
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.blur.json
 
@@ -2715,7 +2715,7 @@ SHA256: 7c48a3f54c7ff2b93a8152b96bf6681e0a396ff5971d57bca052d16f593d347b
 Section: 控制中心模块
 Description: 在手机设置，控制中心里面添加模块设置。
 Author: Rascal
-Icon: https://axs66.github.io/pro/icon/ccvideo.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.ccvideo.png
 Name: 控制中心视频
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.ccvideo.json
 
@@ -2733,7 +2733,7 @@ SHA256: 426ba1d6a0743e1f4a111aa0bb31eca7ee7c80204920d5ba017d887cb742f034
 Section: 控制中心模块
 Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报。
 Author: simon
-Icon: https://axs66.github.io/pro/icon/ccweathermodule.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.ccweathermodule.png
 Name: CCWeather Module
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.ccweathermodule.json
 
@@ -2751,7 +2751,7 @@ SHA256: 2342e3803815a05b6447c3ec41dd1925f388be93fbb001cce3856567ea310c8d
 Section: 控制中心模块
 Description: 控制中心的天气模块。 显示当前天气、温度和每小时预报。
 Author: simon
-Icon: https://axs66.github.io/pro/icon/ccweathermodule.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.ccweathermodule.png
 Name: 控制中心天气
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.ccweathermodule.json
 
@@ -2881,7 +2881,7 @@ SHA256: 0b440dad70de2872b633c8f174d3a80a6052c317431491a9b98184887aec7b8e
 Section: 终端与调试
 Description: 运行时类导出工具，带悬浮球界面。支持 rootless 越狱
 Author: A
-Icon: https://axs66.github.io/pro/icon/classdumptweak.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.classdumptweak.png
 Name: ClassDumpTweak
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.classdumptweak.json
 
@@ -3193,7 +3193,7 @@ SHA256: 02aab9337c44eb6015bc8558aea2d3cd1b35cdafc10c6db2e2335b9253aa2292
 Section: 灵动岛
 Description: 灵动岛音乐进度环增强插件
 Author: 夜辰
-Icon: https://axs66.github.io/pro/icon/dynamicislandring.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.dynamicislandring.png
 Name: 灵动岛进度环
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.dynamicislandring.json
 
@@ -3543,7 +3543,7 @@ SHA256: 4dd732603541ef91b6b672b8fbcef944349a96c8de71603dcb72db95318532e7
 Section: 终端与调试
 Description: FLEXList is a wrapper tool for FLEX Tool
 Author: Netskao
-Icon: https://axs66.github.io/pro/icon/FLEXList.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.flexlist.png
 Name: FLEXList 调试工具
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.flexlist.json
 
@@ -3584,7 +3584,7 @@ SHA256: 26435d79d5339ef69d1829e0e49b20aa35898df6edcdd313e9dcea7b0ff32a0b
 Section: 影音与音频
 Description: 悬浮歌词显示插件 - 在屏幕上实时显示当前播放的歌词，支持苹果音乐，汽水音乐，qq音乐等等。
 Author: xwzios
-Icon: https://axs66.github.io/pro/icon/floatlyrics.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.floatlyrics.png
 Name: FloatLyrics 悬浮歌词
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.floatlyrics.json
 
@@ -3696,7 +3696,7 @@ SHA256: a21b9adbee81af3e70800c227ab229fa9bdbd5d7351ed18827e161eaec7a6c67
 Section: 应用增强
 Description: 长按 Google 翻译中的图片译文，即可直接保存至相册
 Author: waruhachi
-Icon: https://axs66.github.io/pro/icon/googletranslatedownload.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.googletranslatedownload.png
 Name: 谷歌-软件增强
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.googletranslatedownload.json
 
@@ -3785,7 +3785,7 @@ SHA256: c3eafd24f20c1e853dadf2b4483ec5490c1d09bda3656e39e489ae9a449b5ecf
 Section: 包工具与降级
 Description: 隐根插件转换为无根插件
 Author: Banana
-Icon: https://axs66.github.io/pro/icon/hide2less.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.hide2less.png
 Name: Hide2Less 隐根转无根
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.hide2less.json
 
@@ -3915,7 +3915,7 @@ SHA256: c0f68ff288557e939b2e1456a4e75d3cbe2ca876aecdb5ab1a7f14b410c0fd3c
 Section: 破解与内购
 Description: 解锁VIP
 Author: HW
-Icon: https://axs66.github.io/pro/icon/ioskaifa.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.ioskaifa.png
 Name: iOS开发教程 vip
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.ioskaifa.json
 
@@ -3932,7 +3932,7 @@ SHA256: 6952cd029d77de3bcba6a95ea8e3bd05194aa36addaecbb7ffa39d8433f1f241
 Section: 越狱检测对抗
 Description: 绕过 iOSSecuritySuite 越狱检测
 Author: waruhachi
-Icon: https://axs66.github.io/pro/icon/iossecuritysuite.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.iossecuritysuite.png
 Name: iOSSecuritySuite屏蔽越狱检测
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.iossecuritysuite.json
 
@@ -4031,7 +4031,7 @@ SHA256: 200c88f95a9701730924634d39f150f0ca56dfeda1501561f5984a8a0f6a35f1
 Section: 界面美化与动效
 Description: 为应用添加自定义GIF动画装饰效果
 Author: mumu
-Icon: https://axs66.github.io/pro/icon/kawyibeauty.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.kawyibeauty.png
 Name: KawyiBeauty动画效果
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.kawyibeauty.json
 
@@ -4362,7 +4362,7 @@ SHA256: 38840907476503be25e6933ef84220c19da3a79109251d319da2f6dbfea27b03
 Section: 锁屏
 Description: 长按电源键呼出电源菜单，无设置，安装生效。
 Author: Nightwind
-Icon: https://axs66.github.io/pro/icon/lockbuttonx.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.lockbuttonx.png
 Name: LockButtonX
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lockbuttonx.json
 
@@ -4433,7 +4433,7 @@ SHA256: 672b958f60486ce0c644a47dd47205773adf9d8c7a77d3bd9a5c460e55e1c5da
 Section: 锁屏
 Description: 省电模式电池颜色保持原生、锁屏来电拒接按钮、去锁屏音乐控件、屏蔽屏幕截图/录屏检测、隐藏锁屏底部文字提示、禁止锁屏充电亮屏
 Author: Axs
-Icon: https://axs66.github.io/pro/icon/lockscreen.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.lockscreen.png
 Name: 锁屏优化
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.lockscreen.json
 
@@ -4756,7 +4756,7 @@ SHA256: 4c3988dd72c9731e4140c204a46b08f0e1835731cae4362bfd9324d0638da217
 Section: 通知管理
 Description: 为越狱的iOS提供强大的通知过滤功能
 Author: Tune
-Icon: https://axs66.github.io/pro/icon/notificationfilter.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.notificationfilter.png
 Name: Notification Filter消息过滤
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.notificationfilter.json
 
@@ -4883,7 +4883,7 @@ SHA256: f34640b74d1e2ef6774fa8e7f244985197f5025e55cf77ef858c10770ba176fe
 Section: 截图与标注
 Description: Pictapro适配 Snapper3 的插件
 Author: A
-Icon: https://axs66.github.io/pro/icon/pictapro.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.pictapro.png
 Name: Sn3添加开关
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.pictapro.json
 
@@ -5083,7 +5083,7 @@ SHA256: 5e25313d4115f7d9aae28c6f12c946b90a4ff93eb508fa664f199a7a6a2751be
 Section: 破解与内购
 Description: 解锁VIP
 Author: 🅷🆆
-Icon: https://axs66.github.io/pro/icon/proknockout.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.proknockout.png
 Name: ProKnockout
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.proknockout.json
 
@@ -5102,7 +5102,7 @@ Section: 温控与刷新率
 Description: 强制全局 120Hz ProMotion 刷新率，解除系统 80Hz 限制。仅支持 iPhone 13 Pro 及以上。
 Tag: supports::roothide
 Author: doimty
-Icon: https://axs66.github.io/pro/icon/promotion.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.promotion120.png
 Name: ProMotion 120Hz
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.promotion120.json
 
@@ -5176,7 +5176,7 @@ SHA256: d4d7b5d84df4c91481ef28f3eadb25bcf3207d5a28e9b7a04dac65a60e65c264
 Section: 录屏
 Description: 使手机在锁屏状态也可以继续录屏。
 Author: Muirey03 & lclrc <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/recordanywhere.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.recordanywhere.png
 Name: 锁屏录屏
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.recordanywhere.json
 
@@ -5249,7 +5249,7 @@ SHA256: 65bf3304d87ed67fa7030d99bb2680d44c64200918780f1702a10036f63ee8f0
 Section: 后台与内存
 Description: 自由的休眠设备来节省电量。
 Author: Paisseon
-Icon: https://axs66.github.io/pro/icon/reverie.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.reverie.png
 Name: Reverie
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.reverie.json
 
@@ -5377,7 +5377,7 @@ SHA256: 75117213218ece95b6700de19b3bfafb8d1b48beaed68abb09b9d22f283084f3
 Section: 通知管理
 Description: ShortLook将全屏显示您的通知。当您收到通知时，ShortLook会显示在锁定的iPhone上，它采用了漂亮的全屏设计，可以远距离阅读。注意：需要安装Legacy arm64e Support兼容层，仅支持iOS 16无根越狱的一部分App。
 Author: Dynastic <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/shortlook.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.shortlook.png
 Name: ShortLook 全屏通知
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.shortlook.json
 
@@ -5414,7 +5414,7 @@ Section: 锁屏
 Description: iOS 6 Style Lock Screen!
 Author: Axs
 Depiction: 将ios6的经典外观带到您的锁屏界面上，支持iOS 11到 16。目前功能：滑动解锁、通知、充电视图、声音等!
-Icon: https://axs6.github.io/repo/sileodepiction/sixls/sixls.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.sixls.png
 Name: ios6经典锁屏及声音
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.sixls.json
 
@@ -5432,7 +5432,7 @@ SHA256: 1db2db41aaec25dae98993d604d181afe4d232c19853a746373f6d1e51cc7077
 Section: 通知管理
 Description: Small Notification Banners. Support iOS15+
 Author: Netskao
-Icon: https://axs66.github.io/pro/icon/SmallBanners.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.smallbanners.png
 Name: SmallBanners 小通知横
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.smallbanners.json
 
@@ -5504,7 +5504,7 @@ SHA256: c4f28b9d715d9f692b7f9bb0d7e543c420a8b8c5d8e85032738d07c823f0e737
 Section: 灵动岛
 Description: 去掉音轨在17系统上面的小黑块，动感专辑圆环均衡器，17系统不再卑微！
 Author: Simon
-Icon: https://axs66.github.io/pro/icon/spectrums.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.spectrums.png
 Name: 去除ios17岛内频谱黑块
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.spectrums.json
 
@@ -5688,7 +5688,7 @@ SHA256: 2b5bf298ba39de17284777000d633465efe724edce7fbdc00fa01b4ae5448d3c
 Section: 应用增强
 Description: Spoof your steps!使用巨魔注入器TrollFools注入要修改运动步数的APP，当然也可以sileo直接安
 Author: uz.ra
-Icon: https://axs66.github.io/pro/icon/steppy.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.steppy.png
 Name: Steppy 步数修改器
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.steppy.json
 
@@ -5705,7 +5705,7 @@ SHA256: 8a47401c53e05187b945a522e8c779374360ef04bf8bc99a57f40f641969832c
 Section: 分屏
 Description: Medusa!分屏插件。无设置项，安装即生效。这授权版本，仅支持抖音和微信分屏。
 Author: Crassna
-Icon: https://axs66.github.io/pro/icon/stheno.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.stheno.png
 Name: Stheno 分屏
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.stheno.json
 
@@ -5723,7 +5723,7 @@ SHA256: 6326b5900bc0bf643d74011295f21087f1745007387c54853273701b2dcf57b9
 Section: 分屏
 Description: Medusa!分屏插件。无设置项，安装即生效。
 Author: Crassna
-Icon: https://axs66.github.io/pro/icon/stheno.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.stheno.png
 Name: Stheno 分屏
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.stheno.json
 
@@ -5741,7 +5741,7 @@ SHA256: b8336fd5e22f286b740e987fc5f32757607d86af76032a6dbd5ba28c6437b894
 Section: 分屏
 Description: stheno分屏插件。无设置项，安装即生效。插件里面有使用方法。
 Author: Crassna
-Icon: https://axs66.github.io/repo/icon/stheno.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.stheno.png
 Name: Stheno奥利奥分屏
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.stheno.json
 
@@ -5759,7 +5759,7 @@ SHA256: 4decf448213828de7e48d62444b61d167ef365ef9568ae353c6f8ba378008b2e
 Section: 分屏
 Description: Medusa!
 Author: Crassna
-Icon: https://axs66.github.io/repo/icon/stheno.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.stheno.png
 Name: Stheno奥利奥分屏
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.stheno.json
 
@@ -5777,7 +5777,7 @@ SHA256: e44fd33754045d2c4df0a2497534faf05f5a4dce414083c3615581399d49ccae
 Section: 分屏
 Description: Medusa,Jump Whenever。
 Author: Crassna
-Icon: https://axs66.github.io/pro/icon/stheno.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.stheno.png
 Name: Stheno
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.stheno.json
 
@@ -5814,7 +5814,7 @@ SHA256: b298dd04f2f69051e219f05d834c36e1be68d2db0c4c86a5137fac11c6879272
 Section: 后台与内存
 Description: 强制启用并稳定运行iOS 16的Swap机制,提高应用留存率。
 Author: colorBlack
-Icon: https://axs66.github.io/pro/icon/swapforcer.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.swapforcer.png
 Name: SwapForcer后台留存
 Prefix: /var/jb
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.swapforcer.json
@@ -5833,7 +5833,7 @@ SHA256: f304697a61ef53acf92977759ba5bc957821273613915ad1e30e6a442b78e886
 Section: 键盘增强
 Description: 通过传奇的 SwipeExpander 调整的完全重制，重塑您的键盘，专为现代 iOS 设计！
 Author: MiRO
-Icon: https://axs66.github.io/pro/sileodepiction/SwipeExtenderX/icon.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.swipeextender.png
 Name: SwipeExtenderX
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.swipeextender.json
 
@@ -5868,7 +5868,7 @@ SHA256: 406edef9407998a3875c53900747bd4672bfaa50b85a89b8c69224e1f33826d0
 Section: 键盘增强
 Description: Taptic keyboard without any lag!原生键盘添加震动反馈。
 Author: P2KDev <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/tapticboard.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.tapticboard.png
 Name: TapticBoard键盘震动
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.tapticboard.json
 
@@ -5911,7 +5911,7 @@ Description:
   * 点击左上角编辑，然后三指长按打开插件
   * 支持 Telegram、Turrit 等第三方客户端
 Author: choco
-Icon: https://axs66.github.io/pro/icon/Telegram.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.tgextra.png
 Name: Telegram增强
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.tgextra.json
 
@@ -5934,7 +5934,7 @@ Description:
    * 仅在Telegram 11.9.0版本测试。
    * 打开设置，然后长按「我有疑問」或者「Ask a Question」
 Author: choco
-Icon: https://axs66.github.io/pro/icon/Telegram.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.tgextra.png
 Name: Telegram增强
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.tgextra.json
 
@@ -5988,7 +5988,7 @@ SHA256: 47416d918684ca21bf9d697cac543fe260ed2f97291265d947a13f9b4b8f2d7f
 Section: 注入与砸壳
 Description: Decrypt Appstore App that require higher iOS，only ios15-16
 Author: 34306
-Icon: https://axs66.github.io/pro/icon/trolldecryptjb.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.trolldecryptjb.png
 Name: TrollDecryptJB
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.trolldecryptjb.json
 
@@ -6082,7 +6082,7 @@ Section: 包工具与降级
 Description: turdus merula是一个利用bootrom漏洞和SEP漏洞的工具，允许A9(X)和A10(X)设备恢复到旧版本的iOS/iPadOS，包括那些与最新签名SEP固件不兼容的设备。
 Author: Clarity, kok3shidoll, Mineek
 Depiction: https://sep.lol/
-Icon: https://axs66.github.io/pro/icon/turdusmerula.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.turdusmerula.png
 Name: turdus merula 系统降级
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.turdusmerula.json
 
@@ -6136,7 +6136,7 @@ SHA256: 2a07ab149b919facb499ba26d949cf0b2e7a8d7bbd270ed4aaa6c6a8e68c6642
 Section: 后台与内存
 Description: 自动启用虚拟内存，有效解决杀后台！
 Author: A
-Icon: https://axs66.github.io/pro/icon/virtualmemory.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.virtualmemory.png
 Name: 虚拟内存
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.virtualmemory.json
 
@@ -6207,7 +6207,7 @@ SHA256: ecd6a5356d31580ba3591f9d8588497e5eb2ec9a9ea3eeb6cd710a60591f060e
 Section: 状态栏
 Description: Know more than just the current time!没有购买电话助手和nicebar的用户可以使用此款免费插件进行时间日期自定义。
 Author: P2KDev
-Icon: https://axs66.github.io/pro/icon/waqt.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.waqt.png
 Name: 状态栏日期时间自定义
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.waqt.json
 Sponsor: Axs
@@ -6226,7 +6226,7 @@ SHA256: 25073a02a947bca7a7f557e935d859aec881b57edd0c666ec6d858969ab84d2a
 Section: 外设配件
 Description: 在iOS 支持的 watchOS 更新的系统上配对 Apple Watch
 Author: 34306
-Icon: https://axs66.github.io/pro/icon/watched.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.watched.png
 Name: watched
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.watched.json
 
@@ -6281,7 +6281,7 @@ SHA256: f79d10433e451c167def44fd20842ce5bfc5efd71fa014a9285174a19d63b9aa
 Section: 应用增强
 Description: Wifi万能钥匙去开屏、首页、用户页以及列表页等烦人广告！
 Author: ylr
-Icon: https://axs66.github.io/pro/icon/wifimasterkeyadkiller.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.wifimasterkeyadkiller.png
 Name: WiFi万能钥匙去广告
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.wifimasterkeyadkiller.json
 
@@ -6298,7 +6298,7 @@ SHA256: 2c444cafb9cebb42ee5dea6afac551406ff411157cbb9fb189c0fe7dcc22d049
 Section: 其他
 Description: wzry
 Author: wzry
-Icon: https://axs66.github.io/pro/icon/wzry.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.wzry.png
 Name: wzry
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.wzry.json
 
@@ -6334,7 +6334,7 @@ SHA256: f0e1bdbb09bd9d934d12e6ff989a10b91c853d6b33feb8230ccc14a1141eadeb
 Section: 电商与生活
 Description: 闲鱼首页、详情页底栏透明度自定义调节（在我的右上角），闲鱼启动广告通杀！且秒进主页面！
 Author: ylr
-Icon: https://axs66.github.io/pro/icon/xianyuadkiller.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.xianyuadkiller.png
 Name: 闲鱼去广告及美化
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.xianyuadkiller.json
 
@@ -6387,7 +6387,7 @@ SHA256: 9563fd7794281b55b44ddaf323fd58e9ec26a8424ece235a61676c220c1314b8
 Section: 其他
 Description: An awesome MobileSubstrate tweak!!
 Author: XOS
-Icon: https://axs66.github.io/pro/icon/xos.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.xos.png
 Name: XOS
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.xos.json
 
@@ -6405,7 +6405,7 @@ SHA256: f3dfa48f60b5da53a3aa5852246f47acf45b4fabea1f54236323808e6ac3b4d4
 Section: 其他
 Description: An awesome MobileSubstrate tweak!!
 Author: XOS
-Icon: https://axs66.github.io/pro/icon/wechat.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.xos.png
 Name: XOS
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.xos.json
 
@@ -6423,7 +6423,7 @@ SHA256: 59425766b1930ef41d5aba4b933942277099be57f334eb824b5271412d630511
 Section: 其他
 Description: An awesome MobileSubstrate tweak!!
 Author: XOS
-Icon: https://axs66.github.io/pro/icon/wechat.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.xos.png
 Name: XOS
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.xos.json
 
@@ -6441,7 +6441,7 @@ SHA256: 4ac524f7cc8190d86bfd9cbfb88860205e67876cfb26ac64a91a0b2186e1b319
 Section: 其他
 Description: An awesome MobileSubstrate tweak!!
 Author: XOS
-Icon: https://axs66.github.io/pro/icon/wechat.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.xos.png
 Name: XOS
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.xos.json
 
@@ -6459,7 +6459,7 @@ Section: 系统工具
 Description: 在存储页面中显示已安装应用的数量
 Author: Luki
 Depiction: https://axs66.github.io/pro
-Icon: https://axs66.github.io/pro/icon/zaire.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.zaire.png
 Name: Zaire
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.zaire.json
 
@@ -6477,7 +6477,7 @@ SHA256: aece74cee172487d6407308d4ec250a65ccfd47a9eb708c0acc6e021a9a4c3b9
 Section: 控制中心模块
 Description: 将控制中心主副卡显示为自己喜欢的图片 可自定义 有设置项可自定义高低上下!
 Author: liuf
-Icon: https://axs66.github.io/pro/icon/zfk.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.zfk.png
 Name: 主副卡自定义图片
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.zfk.json
 
@@ -6495,7 +6495,7 @@ SHA256: 50097f773637bce7409f2245fcec5a5c0553c8d2cbdca3f0e003cc34bc58fcf6
 Section: 越狱检测对抗
 Description: 关闭任何屏蔽、安装即用、测试支持10.2.1版本！
 Author: 🄷🅆
-Icon: https://axs66.github.io/pro/icon/zgnyyh.png
+Icon: https://qingye-tony.github.io/repo/icons/com.Axs.zgnyyh.png
 Name: 农行屏蔽
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.zgnyyh.json
 
@@ -10080,7 +10080,7 @@ SHA256: 2708ebf201c3d06bae2928f2b07ed56eb23ac7b9f76ac33ddfff24055aa0a401
 Section: 手势
 Description: 手势插件，一切从简即可。
 Author: be-huge
-Icon: https://axs66.github.io/pro/icon/tie-gesture.png
+Icon: https://qingye-tony.github.io/repo/icons/com.be-huge.tie-gesture.png
 Name: TieGesture手势插件
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.be-huge.tie-gesture.json
 
@@ -13351,7 +13351,7 @@ SHA256: e38336b41f3a0d3573890744628327d2fc520fe398e7dcd2b3756d5a2c60fed0
 Section: 视频与社交 App
 Description: YouTube Music Premium
 Author: dayanch96 & ginsu
-Icon: https://raw.githubusercontent.com/Lessica/YTMusicUltimate/refs/heads/main/Resources/icon.png
+Icon: https://qingye-tony.github.io/repo/icons/com.ginsu.ytmusicultimate.png
 Name: YTMusicUltimate (Lessica Fork)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.ginsu.ytmusicultimate-arm64e.json
 
@@ -13369,7 +13369,7 @@ SHA256: bcdf37c2f6ebee5bd24532eb3f355428ca2abb04c86f3c0142fb15c8ed976fc0
 Section: 视频与社交 App
 Description: YouTube Music Premium
 Author: dayanch96 & ginsu
-Icon: https://raw.githubusercontent.com/Lessica/YTMusicUltimate/refs/heads/main/Resources/icon.png
+Icon: https://qingye-tony.github.io/repo/icons/com.ginsu.ytmusicultimate.png
 Name: YTMusicUltimate (Lessica Fork)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.ginsu.ytmusicultimate-arm.json
 
@@ -13387,7 +13387,7 @@ SHA256: aebe7a24f7783d2b4d7dfa744a79e10b825fa90ba6ab2fdce4ba82bd2de1bb4b
 Section: 视频与社交 App
 Description: YouTube Music Premium
 Author: dayanch96 & ginsu
-Icon: https://raw.githubusercontent.com/Lessica/YTMusicUltimate/refs/heads/main/Resources/icon.png
+Icon: https://qingye-tony.github.io/repo/icons/com.ginsu.ytmusicultimate.png
 Name: YTMusicUltimate (Lessica Fork)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.ginsu.ytmusicultimate-arm64.json
 
@@ -13557,7 +13557,7 @@ Priority: optional
 Homepage: https://github.com/huami1314/DYYY
 Description: 仅供学习交流，请在 24 小时内自觉删除。
 Author: huami
-Icon: https://Mieing.Github.io/repo/file/TikTok.png
+Icon: https://qingye-tony.github.io/repo/icons/com.huami.dyyy.png
 Name: DYYY
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.huami.dyyy-arm64e.json
 
@@ -13577,7 +13577,7 @@ Priority: optional
 Homepage: https://github.com/huami1314/DYYY
 Description: 仅供学习交流，请在 24 小时内自觉删除。
 Author: huami
-Icon: https://Mieing.Github.io/repo/file/TikTok.png
+Icon: https://qingye-tony.github.io/repo/icons/com.huami.dyyy.png
 Name: DYYY
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.huami.dyyy-arm.json
 
@@ -13597,7 +13597,7 @@ Priority: optional
 Homepage: https://github.com/huami1314/DYYY
 Description: 仅供学习交流，请在 24 小时内自觉删除。
 Author: huami
-Icon: https://Mieing.Github.io/repo/file/TikTok.png
+Icon: https://qingye-tony.github.io/repo/icons/com.huami.dyyy.png
 Name: DYYY
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.huami.dyyy-arm64.json
 
@@ -18040,7 +18040,7 @@ SHA256: da75b4fcfb4e15f9d5c647b48a30e48a1ce6f4c1ef2cbb4f72079c0766b9ff25
 Section: 依赖库
 Description: An awesome library to get current weather which provides by iOS Weater.app easily.
 Author: Soongyu Kwon
-Icon: https://axs66.github.io/pro/icon/libpddokdo.png
+Icon: https://qingye-tony.github.io/repo/icons/com.peterdev.libpddokdo.png
 Name: libPDDokdo
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.peterdev.libpddokdo.json
 
@@ -18956,7 +18956,7 @@ SHA256: c1986cc0f6a18e29fb897e044b547202ce9188d0c3d2780627973d35c0598631
 Section: 破解与内购
 Description: 暂无汉化
 Author: 0xkuj
-Icon: https://sini921.github.io/repo/sileodepiction/icon/3dappversionspoofer.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.3dappversionspoofer.png
 Name: 3DAppVersionSpoofer(rootless)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.3dappversionspoofer.json
 
@@ -18991,7 +18991,7 @@ SHA256: 73ac9666878e552594eaa5a08d79c091b3ecb75f4d40d4c6e6e6242878798acf
 Section: 系统工具
 Description: 用于查看和管理应用程序
 Author: Serena <hanzikashi@gmail.com>
-Icon: https://sini921.github.io/repo/sileodepiction/icon/appindex.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.AppIndex.png
 Name: AppIndex(rootless)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.AppIndex.json
 
@@ -19134,7 +19134,7 @@ SHA256: 2e8644960ec79b07eec7172604c12dc57257ccbbb2869321953872b77ab08566
 Section: 界面美化与动效
 Description: 弹窗美化
 Author: MTAC
-Icon: https://sini921.github.io/repo/sileodepiction/icon/alpine.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.alpine.png
 Name: Alpine(rootless)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.alpine.json
 
@@ -19456,7 +19456,7 @@ SHA256: 98eddb58f91cb50f66dba9171fc943929cc5d686650b9721d6430e0fa1c87fb2
 Section: 注入与隐私
 Description: 自定义插件注入
 Author: opa334 <opa334@protonmail.com>
-Icon: https://sini921.github.io/repo/sileodepiction/icon/choicy.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.choicy.png
 Name: Choicy(rootless)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.choicy.json
 
@@ -19509,7 +19509,7 @@ SHA256: 919b744e8275bc286b8d979793920a0ce7cf0e1e9daa13ef0c04e908c2cd7b51
 Section: 手势
 Description: 把你的手势横条变成玉米，或者自定义图片
 Author: Wes <wes.hamster@gmail.com>
-Icon: https://sini921.github.io/repo/sileodepiction/icon/cornbar.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.cornbar.png
 Name: CornBar(rootless)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.cornbar.json
 
@@ -19580,7 +19580,7 @@ SHA256: ff2716ad4fb2c377cff1037640b1f4ba739755df7e4b6a7ff06b49acaff88b64
 Section: 影音与音频
 Description: 桌面歌词，支持QQ音乐。
 Author: Brend0n
-Icon: https://sini921.github.io/repo/sileodepiction/icon/desktoplyrics.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.desktoplyrics.png
 Name: DesktopLyrics(rootless)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.desktoplyrics.json
 
@@ -19816,7 +19816,7 @@ SHA256: 75118a8a991f9c367901785f9a51e5f3d6f7222f54ff9d06005fdc4bfc748ad8
 Section: 控制中心模块
 Description: 将控制中心的亮度和音量滑块横过来。
 Author: Nightwind
-Icon: https://sini921.github.io/repo/sileodepiction/icon/horizontalsliders.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.horizontalsliders.png
 Name: HorizontalSliders(rootless)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.horizontalsliders.json
 
@@ -19869,7 +19869,7 @@ SHA256: 38f29cd6c18284b6322f8e51f896ca26cc620e1562319adc1df9801938251c13
 Section: 其他
 Description: 大杂烩
 Author: MTAC
-Icon: https://sini921.github.io/repo/sileodepiction/icon/lynxtwo.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.lynxtwo.png
 Name: Lynx 2(rootless)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.lynxtwo-arm64.json
 
@@ -19888,7 +19888,7 @@ SHA256: b74ee8cbd917bea336036fcef604e466cb2bcb3b00e67d14d84204cbe1b3bc0a
 Section: 其他
 Description: 大杂烩
 Author: MTAC
-Icon: https://sini921.github.io/repo/sileodepiction/icon/lynxtwo.png
+Icon: https://qingye-tony.github.io/repo/icons/com.sini.lynxtwo.png
 Name: Lynx 2
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.sini.lynxtwo-arm64e.json
 
@@ -20641,7 +20641,7 @@ SHA256: 111a8a654d4132281a382c56d27069816512e06862ef804474a1cc76d4f7f8f9
 Section: 微信插件
 Description: No WeChatAds
 Author: susu
-Icon: https://www.susubaby.top/images/wechat.png
+Icon: https://qingye-tony.github.io/repo/icons/com.susu.fuckwechatads.png
 Name: FuckWeChatAds
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.susu.fuckwechatads-arm64e.json
 
@@ -20659,7 +20659,7 @@ SHA256: 880d9f479a477ce462ccec5dcc96292ec6c5bc52b3bff0ca6d4cc2b2c0e3a0ca
 Section: 微信插件
 Description: No WeChatAds
 Author: susu
-Icon: https://www.susubaby.top/images/wechat.png
+Icon: https://qingye-tony.github.io/repo/icons/com.susu.fuckwechatads.png
 Name: FuckWeChatAds
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.susu.fuckwechatads-arm64.json
 
@@ -23313,7 +23313,7 @@ Description: Multitasking on iOS15 - iOS16.
 Tag: compatible_min::ios15.0
 Author: Dcsyhi <dcsyhi1998@gmail.com>
 Depiction: https://chariz.com/get/zetsu
-Icon: https://axs66.github.io/pro/icon/zetsu.png
+Icon: https://qingye-tony.github.io/repo/icons/jp.dcsyhi.zetsu.png
 Name: Zetsu
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/jp.dcsyhi.zetsu.json
 
@@ -23353,7 +23353,7 @@ SHA256: 3acec8f930cd51d593091711cf9a56f4b74b4e8721fb7df3ea8db1f3209c8c1b
 Section: 主题与字体
 Description: Getting peeped by a rose doesn't feel that good, it's time to change that
 Author: Litten
-Icon: https://axs66.github.io/pro/icon/rose.png
+Icon: https://qingye-tony.github.io/repo/icons/love.litten.rose.png
 Name: Rose 🌹
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/love.litten.rose.json
 
@@ -23426,7 +23426,7 @@ Section: 依赖库
 Description: Plugin and runtime library for using protobuf with Swift
 Tag: role::developer
 Author: eevee
-Icon: https://axs66.github.io/pro/icon/swiftprotobuf.png
+Icon: https://qingye-tony.github.io/repo/icons/org.swift.protobuf.swiftprotobuf.png
 Name: SwiftProtobuf
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.swift.protobuf.swiftprotobuf.json
 
@@ -23887,7 +23887,7 @@ Section: 后台与内存
 Description: Allows iOS processes to run independently from jetsam, effectively disabling the 40% memory limit. Works up to iOS 15.
 Author: iarchiveml
 Depiction: https://repo.cypwn.xyz/depiction/2173
-Icon: https://repo.cypwn.xyz/assets/repo/Featured/jetsamunlimited.png
+Icon: https://qingye-tony.github.io/repo/icons/xyz.cypwn.jetsamunlimited.png
 Name: JetsamUnlimited
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/xyz.cypwn.jetsamunlimited-arm64e.json
 
@@ -23905,7 +23905,7 @@ Section: 后台与内存
 Description: Allows iOS processes to run independently from jetsam, effectively disabling the 40% memory limit. Works up to iOS 15.
 Author: iarchiveml
 Depiction: https://repo.cypwn.xyz/depiction/2173
-Icon: https://repo.cypwn.xyz/assets/repo/Featured/jetsamunlimited.png
+Icon: https://qingye-tony.github.io/repo/icons/xyz.cypwn.jetsamunlimited.png
 Name: JetsamUnlimited
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/xyz.cypwn.jetsamunlimited-arm64.json
 
@@ -24018,3 +24018,4 @@ Description: 屏蔽快捷指令自动化通知!
 Author: zqbb
 Name: 屏蔽快捷指令自动化通知
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/zp.stopshortcutsautomationnotif-arm64e.json
+
