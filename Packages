@@ -13409,42 +13409,6 @@ Author: 🐶
 Name: SystemX
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.gou.systembox.json
 
-Package: com.gusing.dockpager
-Version: 1.0.11
-Architecture: iphoneos-arm64e
-Maintainer: G-Using
-Installed-Size: 740
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.gusing.dockpager_1.0.11_iphoneos-arm64e.deb
-Size: 119984
-MD5sum: ad5862f6543d0716f265d2e90ae59d48
-SHA1: 352a5bc4ea3bb8d14682a49a5c8657e64eef4586
-SHA256: 8f3802e74d1e8a6d213300a3b98dd81b6de12cc3d0abfe521acce55bc896e6c5
-Section: 桌面美化
-Description: 让 Dock 容纳超过 4 个应用，左右滑动翻页
-Author: G-Using
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
-Name: Dock多页
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.gusing.dockpager-arm64e.json
-
-Package: com.gusing.dockpager
-Version: 1.0.11
-Architecture: iphoneos-arm64
-Maintainer: G-Using
-Installed-Size: 740
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.gusing.dockpager_1.0.11_iphoneos-arm64.deb
-Size: 117260
-MD5sum: d5ee56fef440eda87d63d0515625aa9c
-SHA1: ede561489a122817d4c5cf04ce6c9e2b2c986208
-SHA256: e30169b9104b1509a42993a2621ac28aaf08bdaff6e6016df28f8836d5c3f832
-Section: 桌面美化
-Description: 让 Dock 容纳超过 4 个应用，左右滑动翻页
-Author: G-Using
-Icon: https://g-using.github.io/repo/icons/com.gusing.dockpager.png
-Name: Dock多页
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.gusing.dockpager-arm64.json
-
 Package: com.hang.squidgesturepro-ios17fix
 Version: 2.3
 Architecture: iphoneos-arm64e
