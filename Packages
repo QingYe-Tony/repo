@@ -18619,6 +18619,88 @@ Icon: https://img.chariz.cloud/icon/cask-3/icon@3x.png
 Name: Cask 3
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.ryannair05.cask3.json
 
+Package: com.saoqiang.switchart
+Version: 4.9.1.13
+Architecture: iphoneos-arm64
+Maintainer: Saoqiang
+Installed-Size: 1432
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.saoqiang.switchart_4.9.1.13_iphoneos-arm64.deb
+Size: 268380
+MD5sum: eedf23fb9c833060dfd69a60e3f807c8
+SHA1: 5c6cbaaf9389a9513d04f405b1496825b6d74dc1
+SHA256: 3ecb4f8e6f6696e3fb3c673d5d0b571cb699fab49ba4462630c8f919f691c3bf
+Section: 无根
+Description: 星瞳开关（无根版）- 全局 UISwitch 动态美化
+ 全局动态开关插件，滑块与轨道可分别换装、旋转、播放动画，只改外观，不改开关真实状态与点击行为。内置十余套主题，支持从相册导入自定义素材，设置页可实时预览。支持 iOS 15.0+。
+ .
+ 【核心功能】
+ .
+ · 全局美化：默认关闭，启用后仅替换系统 UISwitch 外观，不影响开关状态与点击逻辑
+ .
+ · 四项素材：滑块开启/关闭、轨道开启/关闭四个素材槽独立导入与重置，互不影响
+ .
+ · 内置主题：星瞳、写轮眼多色、幻术黑鸦、月光白鸽、须佐与夜凯等十余套，切换主题不会清除自定义素材
+ .
+ · 持续动态：开启与关闭两态均可播放 GIF/内置动画，拇指独立旋转，周期 0.6-6 秒可调；系统「减弱动态」开启时暂停持续动画
+ .
+ · 自定义素材：相册导入 PNG/JPEG/HEIC/GIF，GIF 上限 30 MiB / 120 帧且不限总时长，PNG/JPEG 上限 8 MiB
+ .
+ · 实用设置：设置页实时预览（不改系统状态）、按 Bundle ID 排除应用、简中/越南语面板切换
+ .
+ 【说明】
+ .
+ · 安装后在「设置 → 星瞳开关」中启用并调整；默认关闭，不影响系统开关行为
+ .
+ · 无根版（rootless · arm64）依赖：mobilesubstrate、preferenceloader、firmware (>= 15.0)
+ .
+ · 插件自娱自乐，禁止倒卖、商用
+Author: Saoqiang
+Icon: https://qingye-tony.github.io/repo/icons/com.saoqiang.switchart.png
+Name: 星瞳开关
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.saoqiang.switchart.json
+
+Package: com.saoqiang.switchart
+Version: 4.9.1.13
+Architecture: iphoneos-arm64e
+Maintainer: Saoqiang
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
+Filename: debs/com.saoqiang.switchart_4.9.1.13_iphoneos-arm64e.deb
+Size: 246392
+MD5sum: 09bd2f492ae4070e4e5e3ae436a395f7
+SHA1: 9fa214fd9e4526335217afc3c8bfa4064bc2f4cb
+SHA256: 5c708ece4540c4907e2234da52a4fcc27f17cdb25a1d3340230e8acbf7c8b7c9
+Section: 隐根
+Description: 星瞳开关（隐根版）- 全局 UISwitch 动态美化
+ 全局动态开关插件，滑块与轨道可分别换装、旋转、播放动画，只改外观，不改开关真实状态与点击行为。内置十余套主题，支持从相册导入自定义素材，设置页可实时预览。支持 iOS 15.0+。
+ .
+ 【核心功能】
+ .
+ · 全局美化：默认关闭，启用后仅替换系统 UISwitch 外观，不影响开关状态与点击逻辑
+ .
+ · 四项素材：滑块开启/关闭、轨道开启/关闭四个素材槽独立导入与重置，互不影响
+ .
+ · 内置主题：星瞳、写轮眼多色、幻术黑鸦、月光白鸽、须佐与夜凯等十余套，切换主题不会清除自定义素材
+ .
+ · 持续动态：开启与关闭两态均可播放 GIF/内置动画，拇指独立旋转，周期 0.6-6 秒可调；系统「减弱动态」开启时暂停持续动画
+ .
+ · 自定义素材：相册导入 PNG/JPEG/HEIC/GIF，GIF 上限 30 MiB / 120 帧且不限总时长，PNG/JPEG 上限 8 MiB
+ .
+ · 实用设置：设置页实时预览（不改系统状态）、按 Bundle ID 排除应用、简中/越南语面板切换
+ .
+ 【说明】
+ .
+ · 安装后在「设置 → 星瞳开关」中启用并调整；默认关闭，不影响系统开关行为
+ .
+ · 隐根版（roothide · arm64e）依赖：mobilesubstrate、preferenceloader、roothide、firmware (>= 15.0)
+ .
+ · 插件自娱自乐，禁止倒卖、商用
+Author: Saoqiang
+Icon: https://qingye-tony.github.io/repo/icons/com.saoqiang.switchart.png
+Name: 星瞳开关
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.saoqiang.switchart.json
+
 Package: com.sbcpu.floating
 Version: 6.6.6
 Architecture: iphoneos-arm64
