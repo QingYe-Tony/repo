@@ -1,12 +1,12 @@
 {
   "class": "FeaturedBannersView",
-  "itemSize": "{263, 148}",
+  "itemSize": "{340, 191}",
   "itemCornerRadius": 10,
   "banners": [
     {
       "url": "https://qingye-tony.github.io/repo/assets/banner.jpg",
-      "title": "清野 · 越狱源",
-      "hideShadow": false
+      "title": "",
+      "hideShadow": true
     }
   ]
 }
