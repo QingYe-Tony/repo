@@ -5509,6 +5509,27 @@ Icon: https://qingye-tony.github.io/repo/icons/com.Axs.shortlook.png
 Name: ShortLook 全屏通知
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.shortlook.json
 
+Package: com.Axs.sileotranslate
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: unknown
+Installed-Size: 87
+Depends: firmware (>= 16.0), mobilesubstrate
+Filename: debs/com.Axs.sileotranslate_1.0.0_iphoneos-arm64.deb
+Size: 8864
+MD5sum: b9bf45c754f7c7b56261d29edb6aa9a2
+SHA1: 1916be4f73a306f2f770cba7b0331c17d17b1f19
+SHA256: 6bfd79bd503bafa5d9a7516b23adda4e46996b8fa26ab161566eaf1adf1ba549
+Section: 包管理与安装
+Description: 长按 Sileo 包的介绍或更新日志，用系统翻译面板显示中文
+ 在 Sileo 的包详情页或更新日志里长按任意一段文字，即弹出系统翻译面板显示中文。
+ 已经是中文的段落会直接跳过，不弹任何东西。
+ 面板由系统翻译服务提供，支持拷贝译文、朗读、收藏。
+Author: unknown
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo 翻译
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.sileotranslate.json
+
 Package: com.Axs.singlevpn
 Version: 2.1-2
 Architecture: iphoneos-arm64
@@ -23823,7 +23844,7 @@ Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直�
 Author: Amy While & Axs
 Icon: https://axs66.github.io/pro/icon/sileo.png
 Name: Sileo 无根
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.coolstar.sileo.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.coolstar.sileo-arm64.json
 
 Package: org.coolstar.sileo
 Version: 5.2.0-21
@@ -23840,7 +23861,41 @@ Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直�
 Author: Amy While & Axs <me@anamy.gay>
 Icon: https://axs66.github.io/pro/icon/sileo.png
 Name: Sileo
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.coolstar.sileo.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.coolstar.sileo-arm64.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-24
+Architecture: iphoneos-arm64
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_5.2.0-24_iphoneos-arm64.deb
+Size: 2786456
+MD5sum: 6fc45f68253fb4e974148791583118a2
+SHA1: c937902d50851bd1003a9abb7fde0852a6a737be
+SHA256: ef9278214c30cd226c765effe95dca7841f9fd4f2505a1096ebee61c253ae091
+Section: 包管理与安装
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.coolstar.sileo-arm64.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-24
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_5.2.0-24_iphoneos-arm64e.deb
+Size: 2785232
+MD5sum: 903879764747fff56ee064be119a97b1
+SHA1: fffbe84ca9e5dcca198a67406bef787b3c90c049
+SHA256: 6bfe9cdd29cb932eebf3b73a7f4927f59d65f271e4c48d9c9d6ea5325fe9089f
+Section: 包管理与安装
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/org.coolstar.sileo-arm64e.json
 
 Package: org.mlgm.sileo
 Version: 2.5.1-22
