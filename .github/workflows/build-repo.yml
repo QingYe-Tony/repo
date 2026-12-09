@@ -38,6 +38,11 @@ jobs:
       - name: Generate Packages keep all versions
         run: dpkg-scanpackages -m debs /dev/null > Packages
 
+      # dpkg 对同包同版本的多架构条目没有稳定顺序，全新 checkout 下 readdir 会变，
+      # 每次跑出几百行顺序抖动。这里补一层确定排序，同样的输入必然同样的字节。
+      - name: Stable sort
+        run: python3 tools/sort_packages.py Packages
+
       # 自动分类：快照 > sections.json 钉住 > 词典/相似度判定，新包全自动归类
       - name: Auto classify sections
         run: python3 tools/auto_section.py Packages tools/sections.json tools/sections.live.json
