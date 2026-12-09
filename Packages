@@ -10230,43 +10230,6 @@ Author: 冰蓝
 Name: DynamicFX
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.binglan.dynamicfx.json
 
-Package: com.binglan.kongzhidiy
-Version: 2.3.6-end
-Architecture: iphoneos-arm64
-Maintainer: binglan
-Installed-Size: 8024
-Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.binglan.kongzhidiy-2.3.6-end-rootless.deb
-Size: 3739616
-MD5sum: 08a71c77d5c704436e811c0e2b48f356
-SHA1: e817b8601f00fb7986c80af574eead5aa124d4a4
-SHA256: 6610555adbb206f8cf6cbab512932eebbdd52c34ceb93a3f4365cd95e6907523
-Section: 控制中心美化
-Description: 控制中心中心美化？
-Author: binglan
-Icon: https://huayuarc.github.io/icon/binglanKongzhi.png
-Name: CCPrimeX
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.binglan.kongzhidiy-arm64.json
-
-Package: com.binglan.kongzhidiy
-Version: 2.3.6-end
-Architecture: iphoneos-arm64e
-Maintainer: binglan
-Installed-Size: 8024
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
-Filename: debs/com.binglan.kongzhidiy-2.3.6-end-roothide.deb
-Size: 3733296
-MD5sum: 7c881c8b252f9f1a33f909ebbbbe44fb
-SHA1: b28aefac1863a50400846c2fb40805d16be8ae7f
-SHA256: 7fa738c9656cb092ce6d995210025d3110b7ea77466591bca0864936569675e3
-Section: 控制中心美化
-Description: 控制中心中心美化？
-Author: binglan
-Icon: https://huayuarc.github.io/icon/binglanKongzhi.png
-Name: CCPrimeX
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.binglan.kongzhidiy-arm64e.json
-
 Package: com.brend0n.qqmusicdesktoplyrics
 Version: 0.3.9~b1
 Architecture: iphoneos-arm64
@@ -18407,18 +18370,18 @@ Name: AirDrop-pro
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.airdropboost-arm64e.json
 
 Package: com.qingye.dock
-Version: 4.9.1.9
+Version: 4.9.1.8
 Architecture: iphoneos-arm64e
 Maintainer: 清野
 Installed-Size: 804
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.alienjax.riffle, com.alienjax.dockpages
 Replaces: com.alienjax.riffle, com.alienjax.dockpages
-Filename: debs/com.qingye.dock_4.9.1.9_iphoneos-arm64e.deb
-Size: 121300
-MD5sum: 89251692a48ae6ca31f54178e24beb68
-SHA1: dcc9d8e5426a340583458f7d4361470ce28beb15
-SHA256: 641c954bf1026999f64192a4e98f872f3e93466df3bea0c04c830c184069a533
+Filename: debs/com.qingye.dock_4.9.1.8_iphoneos-arm64e.deb
+Size: 120304
+MD5sum: f3b8ce631a16bb1b430784fcef9211fb
+SHA1: 32de2317982d8effd97be2fd3bf87a72f3ae2311
+SHA256: 7e8bb65ab8aa9c69ffb5706d74198c5f0f8833f9c26855b6013d91a8b04eb2fd
 Section: 桌面美化
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.dock.png
 Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
@@ -18447,18 +18410,18 @@ Name: 多页 Dock
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64e.json
 
 Package: com.qingye.dock
-Version: 4.9.1.9
+Version: 4.9.1.8
 Architecture: iphoneos-arm64
 Maintainer: 清野
 Installed-Size: 804
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.alienjax.riffle, com.alienjax.dockpages
 Replaces: com.alienjax.riffle, com.alienjax.dockpages
-Filename: debs/com.qingye.dock_4.9.1.9_iphoneos-arm64.deb
-Size: 121534
-MD5sum: b10c144bc70b2025fe05abd63343d80e
-SHA1: 56dadbf78866aa9e8321ca4003813659561290e8
-SHA256: 6c6a0b337af2d5f224c460deccc38fa4cec8a33798cdbe69381c162f8be8df38
+Filename: debs/com.qingye.dock_4.9.1.8_iphoneos-arm64.deb
+Size: 120504
+MD5sum: 39bcdab1de03d708ed3f9e576726acee
+SHA1: 4eb16b66c882d466adf2838090b08480d0cd8e9a
+SHA256: e11d1b474f0209ec64c0f0962d16f587f3c4aa46944405170b79b4fac1a6fef7
 Section: 桌面美化
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.dock.png
 Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
