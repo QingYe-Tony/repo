@@ -66,7 +66,9 @@ def main():
     after = [field(b, 'Filename') for b in blocks]
 
     moved = sum(1 for x, y in zip(before, after) if x != y)
-    with open(path, 'w', encoding='utf-8', newline='') as f:
+    # surrogateescape 双向透明：少数 deb 的 control 里带残缺的多字节字符（非法 UTF-8），
+    # 排序只搬动整块、不改内容，必须按原字节写回，否则严格模式会抛 UnicodeEncodeError。
+    with open(path, 'w', encoding='utf-8', newline='', errors='surrogateescape') as f:
         f.write('\n\n'.join(blocks) + trailing)
 
     print('[sort] %d 条，位置调整 %d 处' % (len(blocks), moved))
