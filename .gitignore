@@ -9,3 +9,4 @@ Packages.bz2
 Packages.zst
 __pycache__/
 *.pyc
+tools/sections.live.json

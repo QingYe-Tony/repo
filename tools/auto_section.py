@@ -284,13 +284,19 @@ def main():
     root = os.path.dirname(here)
     args = [a for a in sys.argv[1:] if not a.startswith('-')]
     packages = args[0] if args else os.path.join(root, 'Packages')
-    sections = args[1] if len(args) > 1 else os.path.join(here, 'sections.json')
+    # 可以传多个分类表，后面的覆盖前面的：
+    #   tools/sections.json        人工钉住的长期映射
+    #   tools/sections.live.json   上一次索引里的分组快照（外部工具拖拽的结果）
+    map_files = args[1:] or [os.path.join(here, 'sections.json')]
     dry = '--report' in sys.argv
 
     mapping = {}
-    if os.path.exists(sections):
-        with open(sections, encoding='utf-8') as f:
-            mapping = json.load(f)
+    for path in map_files:
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding='utf-8') as f:
+            loaded = json.load(f)
+        mapping.update({k: v for k, v in loaded.items() if v in GROUPS})
 
     changed, moved = rewrite(packages, mapping, dry_run=dry)
     if moved and dry:

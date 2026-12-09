@@ -29,12 +29,18 @@ jobs:
       - name: Install dpkg-dev
         run: sudo apt-get update && sudo apt-get install -y dpkg-dev
 
+      # 重建之前先记住现有索引里的分组。
+      # 外部工具（如「源管理器」）是直接改 Packages 的 Section 来做拖拽分组的，
+      # 不先快照的话，下面 dpkg 全量重建会把它们的改动冲掉。
+      - name: Snapshot existing sections
+        run: python3 tools/snapshot_sections.py Packages tools/sections.live.json
+
       - name: Generate Packages keep all versions
         run: dpkg-scanpackages -m debs /dev/null > Packages
 
-      # 自动分类：sections.json 里钉住的包按钉住值，其余按包名/标题/描述自动归类
+      # 自动分类：快照 > sections.json 钉住 > 词典/相似度判定，新包全自动归类
       - name: Auto classify sections
-        run: python3 tools/auto_section.py Packages tools/sections.json
+        run: python3 tools/auto_section.py Packages tools/sections.json tools/sections.live.json
 
       - name: Inject icons from icons/
         run: python3 tools/inject_icons.py
