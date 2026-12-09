@@ -22271,18 +22271,17 @@ SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.udevs.vede
 Package: com.wkk.copylogx
 Version: 1.2-7
 Architecture: iphoneos-arm64
-Maintainer: 🐶陈庆
+Maintainer: wkk
 Installed-Size: 2740
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
 Filename: debs/com.wkk.copylogx_1.2-7_iphoneos-arm64.deb
-Size: 877008
-MD5sum: 3da9da6f59a2e5e6851aac366364bea5
-SHA1: 39b830ba72e84c2a1ea4c5be396d396d6f085fd4
-SHA256: a7e99500d6045364320d543a6dfa0b19dafd39a9edeac647bec51262c2a58152
+Size: 875436
+MD5sum: 5ca49ea0e44d82c470742c68a1e5ca4f
+SHA1: 597504ae2a8734d9de74c80b64a4eee70d160d46
+SHA256: 3f51e5de1ba5a39e6edde216856256e327748a22f3ebbbd6fc053e503ddd7572
 Section: 键盘增强
 Description: cool
-Author: 🐶陈庆
-Icon: https://axs66.github.io/pro/icon/copylog.png
+Author: wkk
 Name: CopylogX
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.wkk.copylogx.json
 
@@ -22394,6 +22393,23 @@ Author: 🐶陈庆
 Icon: https://axs66.github.io/pro/icon/recordeyex.png
 Name: RecordEyeX
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.wkk.recordeyex.json
+
+Package: com.wkk.systembox
+Version: 2.0-2
+Architecture: iphoneos-arm64
+Maintainer: wkk
+Installed-Size: 2428
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.systembox_2.0-2_iphoneos-arm64.deb
+Size: 445248
+MD5sum: bd897f8768bddc1b3c591af240b83bb1
+SHA1: c716bbcc550836e2db03f00f8837a83af46dc8c7
+SHA256: aa08ebb3c397de7996618d2e10465c272ba56032145cb4252791b741154ea45d
+Section: 系统工具
+Description: 军刀。
+Author: wkk
+Name: SystemX
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.wkk.systembox.json
 
 Package: com.wkk.wechatglassbridge
 Version: 1.0-4
