@@ -22418,24 +22418,6 @@ Icon: https://axs66.github.io/pro/icon/recordeyex.png
 Name: RecordEyeX
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.wkk.recordeyex.json
 
-Package: com.wkk.systembox
-Version: 2.0-2
-Architecture: iphoneos-arm64
-Maintainer: 🐶陈庆
-Installed-Size: 2428
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.wkk.systembox_2.0-2_iphoneos-arm64.deb
-Size: 444160
-MD5sum: e18cf14111b765a0310be86b78edbf75
-SHA1: 93ef173b5d5f3c0e86eead8e8d89b15a6ccc172c
-SHA256: a6c5fd3cb241d1a7ba1d34984a66dfa173e2de4a6b4495d1dd60a3922add8b10
-Section: 系统工具
-Description: 军刀。
-Author: 🐶陈庆
-Icon: https://axs66.github.io/pro/icon/systembox.png
-Name: SystemX
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.wkk.systembox.json
-
 Package: com.wkk.wechatglassbridge
 Version: 1.0-4
 Architecture: iphoneos-arm64
