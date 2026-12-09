@@ -18407,18 +18407,18 @@ Name: AirDrop-pro
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.airdropboost-arm64e.json
 
 Package: com.qingye.dock
-Version: 4.9.1.5
+Version: 4.9.1.6
 Architecture: iphoneos-arm64e
 Maintainer: 清野
-Installed-Size: 788
+Installed-Size: 804
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.alienjax.riffle, com.alienjax.dockpages
 Replaces: com.alienjax.riffle, com.alienjax.dockpages
-Filename: debs/com.qingye.dock_4.9.1.5_iphoneos-arm64e.deb
-Size: 119770
-MD5sum: ee8f42f6a663d69dbc95c28835bfb1f4
-SHA1: 1a7059f889d498cbc4e60457afa03221a0961b4c
-SHA256: 0737650b58eed24016874e8cb649c7b01cc2eb6ecf8bf907adb7b567602d7597
+Filename: debs/com.qingye.dock_4.9.1.6_iphoneos-arm64e.deb
+Size: 119574
+MD5sum: a5a5a2ca53c8c718ad797e55b183856f
+SHA1: 0394ef405693a3b8cf6b7902db17de31245da631
+SHA256: 3644bfa758fccc8f7bd35d0c4417065d2463823841d97cc3cc73c7ad6465abc8
 Section: 桌面与 Dock
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.dock.png
 Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
@@ -18443,22 +18443,21 @@ Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页
  # 兼容与安全
  · iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
 Author: 清野
-Name: 多页 Dock
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64e.json
 
 Package: com.qingye.dock
-Version: 4.9.1.5
+Version: 4.9.1.6
 Architecture: iphoneos-arm64
 Maintainer: 清野
-Installed-Size: 788
+Installed-Size: 804
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.alienjax.riffle, com.alienjax.dockpages
 Replaces: com.alienjax.riffle, com.alienjax.dockpages
-Filename: debs/com.qingye.dock_4.9.1.5_iphoneos-arm64.deb
-Size: 120840
-MD5sum: a59d4066c794999d1298ab040d5751bd
-SHA1: 6bcde237bd32362eb68aee67c8f1610734cee2f8
-SHA256: d3ea55675083da02e8fb508614265286c317984400164c0a1113dfa44d19c4e0
+Filename: debs/com.qingye.dock_4.9.1.6_iphoneos-arm64.deb
+Size: 119518
+MD5sum: fe648e714d3f8d05cdfeca7d4a6c330e
+SHA1: a4f0d2b7afa3c93db3419299c103b9c7656e3aea
+SHA256: d2416661d3e12351612b6ea07a2f7ed426257f6be529f430709377b1b5690e0d
 Section: 桌面与 Dock
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.dock.png
 Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
@@ -18483,7 +18482,6 @@ Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页
  # 兼容与安全
  · iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
 Author: 清野
-Name: 多页 Dock
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64.json
 
 Package: com.qingye.plrename
