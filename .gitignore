@@ -7,3 +7,5 @@ fixed_debs/
 Packages.gz
 Packages.bz2
 Packages.zst
+__pycache__/
+*.pyc
