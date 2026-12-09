@@ -18407,18 +18407,18 @@ Name: AirDrop-pro
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.airdropboost-arm64e.json
 
 Package: com.qingye.dock
-Version: 4.9.1.6
+Version: 4.9.1.7
 Architecture: iphoneos-arm64e
 Maintainer: 清野
 Installed-Size: 804
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.alienjax.riffle, com.alienjax.dockpages
 Replaces: com.alienjax.riffle, com.alienjax.dockpages
-Filename: debs/com.qingye.dock_4.9.1.6_iphoneos-arm64e.deb
-Size: 119574
-MD5sum: a5a5a2ca53c8c718ad797e55b183856f
-SHA1: 0394ef405693a3b8cf6b7902db17de31245da631
-SHA256: 3644bfa758fccc8f7bd35d0c4417065d2463823841d97cc3cc73c7ad6465abc8
+Filename: debs/com.qingye.dock_4.9.1.7_iphoneos-arm64e.deb
+Size: 121288
+MD5sum: 2a7428089c5c238538fe47289932b30d
+SHA1: 23efc610078c6cedb2992dc472f9331e72fa230d
+SHA256: f1f69be4b074b072787fc83765b9c32b45287e2a53fc886ca05c8ced5b605f3a
 Section: 桌面与 Dock
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.dock.png
 Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
@@ -18446,18 +18446,18 @@ Author: 清野
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64e.json
 
 Package: com.qingye.dock
-Version: 4.9.1.6
+Version: 4.9.1.7
 Architecture: iphoneos-arm64
 Maintainer: 清野
 Installed-Size: 804
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
 Conflicts: com.alienjax.riffle, com.alienjax.dockpages
 Replaces: com.alienjax.riffle, com.alienjax.dockpages
-Filename: debs/com.qingye.dock_4.9.1.6_iphoneos-arm64.deb
-Size: 119518
-MD5sum: fe648e714d3f8d05cdfeca7d4a6c330e
-SHA1: a4f0d2b7afa3c93db3419299c103b9c7656e3aea
-SHA256: d2416661d3e12351612b6ea07a2f7ed426257f6be529f430709377b1b5690e0d
+Filename: debs/com.qingye.dock_4.9.1.7_iphoneos-arm64.deb
+Size: 121382
+MD5sum: f7a6dd3a8b4c9c3ddd2cefb69d72b483
+SHA1: ddc039fa5886c937286547994ab99ff7fd14051a
+SHA256: 740b40edfa913f63c88366abec057ae55618345c992c78c08b38df955ef98446
 Section: 桌面与 Dock
 Icon: https://qingye-tony.github.io/repo/icons/com.qingye.dock.png
 Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
