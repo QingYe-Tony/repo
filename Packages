@@ -10983,6 +10983,26 @@ Author: crctdd
 Name: Choicy-Whitelist
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.crctdd.choicy-whitelist.json
 
+Package: com.crctdd.choicy-whitelist
+Version: 1.5.4-13
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1388
+Depends: mobilesubstrate, com.opa334.altlist (>= 1.0.4), preferenceloader
+Conflicts: com.opa334.choicy, com.crctdd.choicy-patch
+Replaces: com.opa334.choicy, com.crctdd.choicy-patch
+Filename: debs/com.crctdd.choicy-whitelist_1.5.4-13_iphoneos-arm64e.deb
+Size: 220998
+MD5sum: e84b4ab880719f54878952fb9c5e4b0d
+SHA1: c464d8795b10c6751f1e8f54c11e396c41c16701
+SHA256: 2a35b0386fe1f7f806c68d4a27e1ac59000c00dd16e7ee137780f4fe0746ee2a
+Section: 注入与隐私
+Icon: https://qingye-tony.github.io/repo/icons/com.crctdd.choicy-whitelist.png
+Description: Choicy白名单 (支持iOS 15-17 roothide)
+Author: crctdd
+Name: Choicy-Whitelist
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.crctdd.choicy-whitelist.json
+
 Package: com.crctdd.disablecallpop
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -23634,6 +23654,40 @@ Author: junhong
 Name: 闲鱼助手
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/im.mjh.xianyuadblock-arm64.json
 
+Package: im.mjh.xianyuadblock
+Version: 3.3.0
+Architecture: iphoneos-arm
+Maintainer: junhong
+Installed-Size: 2732
+Filename: debs/闲鱼助手Rootful_3.3.0_arm64.deb
+Size: 918450
+MD5sum: 3e4b5f0797e0f5610fa4148d70303b72
+SHA1: e93b22faaa0fd3222aef9cd2f1d4a72a135f8093
+SHA256: 5b83e91a2f9fdf16daddd7ffff720daca68681d89e34e9290d844b73f1e2cd1f
+Section: 电商与生活
+Icon: https://qingye-tony.github.io/repo/icons/im.mjh.xianyuadblock.png
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手 Rootful
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/im.mjh.xianyuadblock-arm.json
+
+Package: im.mjh.xianyuadblock
+Version: 3.3.0
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 2732
+Filename: debs/闲鱼助手_3.3.0_arm64.deb
+Size: 913766
+MD5sum: 9b66ce727a2de40b7d560183f6501766
+SHA1: 7374ea6aa878260711c79a0e98720f922b8b688a
+SHA256: bffb0521db5bafc8a1c3b20fa292c191e980812b84bb3f7e0e1dbda85d6f6914
+Section: 电商与生活
+Icon: https://qingye-tony.github.io/repo/icons/im.mjh.xianyuadblock.png
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/im.mjh.xianyuadblock-arm64.json
+
 Package: im.mjh.xianyuadblock.roothide
 Version: 3.2.3
 Architecture: iphoneos-arm64e
@@ -23716,6 +23770,23 @@ Size: 904778
 MD5sum: b632b69e96149424d97f2482f0d07a34
 SHA1: cfd96968bd3e3b86966d71d08018631bf28b0f97
 SHA256: f0d75e96400151a1e47c7a742371ce5090642dff21db06773884d270ec613fdc
+Section: 电商与生活
+Icon: https://qingye-tony.github.io/repo/icons/im.mjh.xianyuadblock.roothide.png
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Name: 闲鱼助手 (Roothide)
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/im.mjh.xianyuadblock.roothide.json
+
+Package: im.mjh.xianyuadblock.roothide
+Version: 3.3.0
+Architecture: iphoneos-arm64e
+Maintainer: junhong
+Installed-Size: 2732
+Filename: debs/闲鱼助手_3.3.0_arm64e.deb
+Size: 915832
+MD5sum: 9ccb91b98815cb2d984bb7e3828d137e
+SHA1: c29da4a74f3b6495493d71341ad59a08c458474c
+SHA256: 683c1f9b7cad526bf98501296c12aafc70d120b1b314772f05801ebd7c98335f
 Section: 电商与生活
 Icon: https://qingye-tony.github.io/repo/icons/im.mjh.xianyuadblock.roothide.png
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
