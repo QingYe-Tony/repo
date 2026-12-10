@@ -29,11 +29,12 @@ jobs:
       - name: Install dpkg-dev
         run: sudo apt-get update && sudo apt-get install -y dpkg-dev
 
-      # 重建之前先记住现有索引里的分组。
+      # 重建之前先记住现有索引里「被人工改动过」的分组。
       # 外部工具（如「源管理器」）是直接改 Packages 的 Section 来做拖拽分组的，
       # 不先快照的话，下面 dpkg 全量重建会把它们的改动冲掉。
+      # 只记偏差：和应得分组一致的包不记，继续由自动分类自由判定。
       - name: Snapshot existing sections
-        run: python3 tools/snapshot_sections.py Packages tools/sections.live.json
+        run: python3 tools/snapshot_sections.py Packages tools/sections.live.json tools/sections.json
 
       - name: Generate Packages keep all versions
         run: dpkg-scanpackages -m debs /dev/null > Packages
