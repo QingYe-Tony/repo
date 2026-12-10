@@ -1487,16 +1487,16 @@ Name: Single VPN
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.82flex.singlevpn.json
 
 Package: com.82flex.touchvis
-Version: 4.2
+Version: 4.3
 Architecture: iphoneos-arm
 Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 3644
+Installed-Size: 3532
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.82flex.touchvis_4.2_iphoneos-arm.deb
-Size: 728442
-MD5sum: 65b8c41584b9cc77cc6e019f106a15e7
-SHA1: 812c2eafaa25c4b9dda2d131487f0624fd40dec3
-SHA256: 647ae9295e9ae3e44db516b4f22484435b72ddc54dd6fc7fd6be13e367deca5b
+Filename: debs/com.82flex.touchvis_4.3_iphoneos-arm.deb
+Size: 739396
+MD5sum: a4f76c2f913089af59a0ef1c3bc5ed69
+SHA1: a6eec3682e668eee43d7906caebfabd5d338d62a
+SHA256: ad8268dafd45b1159e41fd79eb42995c96e4febf36705ebddb88e816622a9035
 Section: 录屏
 Icon: https://qingye-tony.github.io/repo/icons/com.82flex.touchvis.png
 Description: Display your touch interactions!
@@ -1505,16 +1505,16 @@ Name: Touch-Viz
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.82flex.touchvis-arm.json
 
 Package: com.82flex.touchvis
-Version: 4.2
+Version: 4.3
 Architecture: iphoneos-arm64
 Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 3644
+Installed-Size: 3532
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.82flex.touchvis_4.2_iphoneos-arm64.deb
-Size: 729358
-MD5sum: 4ae937680595c18a17e205aa36b2dfd3
-SHA1: f80be4036565dda5f39c8d19713c12a6190e4a3c
-SHA256: d8446ae9362f912a02f653f12907049b7fa2670afe0a5c44c2e3c9194d5e7513
+Filename: debs/com.82flex.touchvis_4.3_iphoneos-arm64.deb
+Size: 738658
+MD5sum: 9fd776d84930faf9afdf68bafd75f095
+SHA1: 460c461bae38c44b432bbf9931f19979141e5295
+SHA256: e2e9fea77f95f68f4598b355cc861666f96ca789f0193d68cceebf196ed61c87
 Section: 录屏
 Icon: https://qingye-tony.github.io/repo/icons/com.82flex.touchvis.png
 Description: Display your touch interactions!
@@ -1523,16 +1523,16 @@ Name: Touch-Viz
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.82flex.touchvis-arm64.json
 
 Package: com.82flex.touchvis
-Version: 4.2
+Version: 4.3
 Architecture: iphoneos-arm64e
 Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 3644
+Installed-Size: 3532
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.82flex.touchvis_4.2_iphoneos-arm64e.deb
-Size: 729794
-MD5sum: 61a99aed4ac50889348a90f5344973cf
-SHA1: 94eaf2fac2c57846354202bc9152eebd2f1bc78d
-SHA256: 1eafc4f1393d624ea7cd685fc749c7b7fd95dc81292433ac523f695e0ea78b44
+Filename: debs/com.82flex.touchvis_4.3_iphoneos-arm64e.deb
+Size: 739668
+MD5sum: b266976187ef2b170b171aa9fad3995e
+SHA1: 63ae6d0a9c68b0f63b44ca6e63b8ac3801b1db9a
+SHA256: 5b059d28a2d97cdae43b2d93aff55969a10d167f9a1601829f997b7affbcfa89
 Section: 录屏
 Icon: https://qingye-tony.github.io/repo/icons/com.82flex.touchvis.png
 Description: Display your touch interactions!
