@@ -18375,6 +18375,54 @@ Author: 清野
 Name: free memory
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qy.freememory-arm64e.json
 
+Package: com.qy.insulation
+Version: 4.9.1.2
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1042
+Depends: firmware (>= 15.0)
+Filename: debs/com.qy.insulation-4.9.1.2_iphoneos-arm64.deb
+Size: 80416
+MD5sum: 4f5e0098faaeaca40d98e1e34c4cdeea
+SHA1: 7862ee130b4d6edfa3916f1054169745b0bccd0b
+SHA256: f9280769ff90ef0e1e6ac8cd97fd79fdc2108f3197d9ea2218d607aa767de519
+Section: 温控与刷新率
+Description: 解除温控，一切从简即可。
+ .
+ 功能说明：
+ - CPU 模式：苹果原生温控 / 模拟低电频率 / 防止温控降频，切换后立即生效
+ - 屏幕：高温时不再强行压低屏幕亮度
+ - 高级功能：屏蔽温度计弹窗、口袋高温误触，强光暴晒场景锁定性能
+ .
+ 二改美化
+Author: be-huge & doimty
+Name: insulation
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qy.insulation-arm64.json
+
+Package: com.qy.insulation
+Version: 4.9.1.2
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1010
+Depends: firmware (>= 15.0)
+Filename: debs/com.qy.insulation-4.9.1.2_iphoneos-arm64e.deb
+Size: 78636
+MD5sum: 7a030c1a6e72d66a3e8d82857a1ddea2
+SHA1: 9f5082e384bec654b31cb8c550ca85581215e591
+SHA256: bcc8d36bf0b7a5fb050476c526a4104d42d944c828c9ae4dbfaf253540fc6a34
+Section: 温控与刷新率
+Description: 解除温控，一切从简即可。
+ .
+ 功能说明：
+ - CPU 模式：苹果原生温控 / 模拟低电频率 / 防止温控降频，切换后立即生效
+ - 屏幕：高温时不再强行压低屏幕亮度
+ - 高级功能：屏蔽温度计弹窗、口袋高温误触，强光暴晒场景锁定性能
+ .
+ 二改美化
+Author: be-huge & doimty
+Name: insulation
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qy.insulation-arm64e.json
+
 Package: com.rain.wallpapergenerator
 Version: 1.0.0-15+debug
 Architecture: iphoneos-arm64
