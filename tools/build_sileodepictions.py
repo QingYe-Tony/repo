@@ -257,7 +257,6 @@ def build_json(f):
          "useBoldText": True, "useBottomMargin": False},
         row("源名称", "清野"),
         row("源地址", "qingye-tony.github.io/repo"),
-        {"class": "DepictionButtonView", "text": "访问软件源主页", "action": HOME_URL},
     ]
     # 下载统计入口：按该 Deb 的 SHA256 链到 Worker 的统计详情页。
     # sha256 来自 Packages 的 SHA256 字段，与 Worker 计数用的主键一致。
