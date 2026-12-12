@@ -52,6 +52,10 @@ jobs:
         run: python3 tools/inject_icons.py
 
       - name: Build Sileo depictions
+        # STATS_BASE = 下载统计 Worker 地址（在仓库 Secrets 里配置）。
+        # 未配置时脚本不显示统计按钮，详情页保持原样，不影响原有流程。
+        env:
+          STATS_BASE: ${{ secrets.STATS_BASE }}
         run: python3 tools/build_sileodepictions.py
 
       - name: Compress Packages

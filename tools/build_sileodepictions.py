@@ -27,6 +27,11 @@ HOME_URL = "https://qingye-tony.github.io/repo/"
 TINT = "#AF52DE"
 FORCE = os.environ.get("FORCE") == "1"
 
+# 下载统计 Worker 的根地址（部署后填完整的 workers.dev 域名，末尾不要斜杠）。
+# 未设置时不显示统计入口，详情页保持原样。
+# 例：export STATS_BASE=https://qingye-repo-stats.example.workers.dev
+STATS_BASE = os.environ.get("STATS_BASE", "").rstrip("/")
+
 INTRO_MAX = 2000
 CHANGELOG_MAX = 3000
 
@@ -253,9 +258,16 @@ def build_json(f):
         row("源名称", "清野"),
         row("源地址", "qingye-tony.github.io/repo"),
         {"class": "DepictionButtonView", "text": "访问软件源主页", "action": HOME_URL},
-        {"class": "DepictionLabelView", "text": f"清野 · {pkg} ({version})",
-         "textColor": "#8E8E93", "fontSize": 12, "alignment": 1},
     ]
+    # 下载统计入口：按该 Deb 的 SHA256 链到 Worker 的统计详情页。
+    # sha256 来自 Packages 的 SHA256 字段，与 Worker 计数用的主键一致。
+    sha256 = (f.get("SHA256") or "").strip().lower()
+    if STATS_BASE and re.fullmatch(r"[a-f0-9]{64}", sha256):
+        desc_views.append({"class": "DepictionButtonView",
+                           "text": "查看下载统计",
+                           "action": f"{STATS_BASE}/d?sha={sha256}"})
+    desc_views.append({"class": "DepictionLabelView", "text": f"清野 · {pkg} ({version})",
+                       "textColor": "#8E8E93", "fontSize": 12, "alignment": 1})
 
     if log_html:
         log_views = [{"class": "DepictionMarkdownView", "useSpacing": True,
