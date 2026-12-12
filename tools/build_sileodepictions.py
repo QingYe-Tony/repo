@@ -263,7 +263,7 @@ def build_json(f):
     sha256 = (f.get("SHA256") or "").strip().lower()
     if STATS_BASE and re.fullmatch(r"[a-f0-9]{64}", sha256):
         desc_views.append({"class": "DepictionButtonView",
-                           "text": "查看下载统计",
+                           "text": "数据统计",
                            "action": f"{STATS_BASE}/d?sha={sha256}"})
     desc_views.append({"class": "DepictionLabelView", "text": f"清野 · {pkg} ({version})",
                        "textColor": "#8E8E93", "fontSize": 12, "alignment": 1})
