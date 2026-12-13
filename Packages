@@ -15182,6 +15182,90 @@ Author: 清野
 Name: 多页 Dock
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64e.json
 
+Package: com.qingye.dock
+Version: 4.9.1.7
+Architecture: iphoneos-arm64
+Maintainer: 清野
+Installed-Size: 1068
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.riffle, com.alienjax.dockpages
+Replaces: com.alienjax.riffle, com.alienjax.dockpages
+Filename: debs/com.qingye.dock_4.9.1.7_iphoneos-arm64.deb
+Size: 183014
+MD5sum: 06f2bbaa7136fc700510bedb0f75086e
+SHA1: 742cb16ba5d75386194b96bbc87e62caf3bdc26e
+SHA256: 8963d975bf1b8942d35e26600594a0877760b70fc4c93f59929e569e7897f9d9
+Section: 桌面美化
+Icon: https://qingye-tony.github.io/repo/icons/com.qingye.dock.png
+Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
+ .
+ 多页 Dock 把 iPhone 底部 Dock 扩展为可分页的托盘，所有项目仍由 SpringBoard 原生管理：拖入的文件夹会从主屏幕真正移出并保存，点击即可在 Dock 内打开。
+ .
+ # 页面与布局
+ · 每页图标数可调（自动 4 个，最多 6 个），最多 10 页、按需自动新增；左右滑动切页，页码小圆点可隐藏；每页图标按页宽均匀铺开，页内与跨页间距一致，主屏幕列数不足时自动改为均匀铺开。
+ .
+ # 文件夹与拖放
+ · 抖动编辑模式下把主屏幕文件夹拖到 Dock 的任意一页，拖入后从桌面移除、真正进入 Dock 并由系统保存；支持拖动到边缘时翻页，最后一页满后自动出现空白页。
+ .
+ # 文件夹显示首个图标
+ · 开启后 Dock 里的文件夹直接显示其中第一个 App 的图标，替代九宫格预览；文件夹拖回桌面立即恢复九宫格，无需重启桌面。
+ · 打开文件夹时图标显示九宫格，收起时始终显示首标，整个过程不翻转、不闪回。
+ .
+ # 动画与交互
+ · 七种切页动画（滚动、滑动、立方体、翻转、卡片、淡入淡出、缩放）；可开启拖动时边缘翻页；可设置按 Home 键或启动 App 后回到第一页。
+ · 「滑动」全程跟手，松手后停在最近的整图标位置，图标在 Dock 里左右留白相同，任何时候都不会切到半个图标；其余六种动画保持系统分页。
+ .
+ # 设置与维护
+ · 设置 → 多页 Dock 提供总开关、每页图标数、切页动画、隐藏页码点、浮动 Dock 每页数量与恢复 Dock；内置诊断报告与重启桌面按钮，重启后自动恢复多出来的 Dock 图标。
+ .
+ # 兼容与安全
+ · iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
+Author: 清野
+Name: 多页 Dock
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64.json
+
+Package: com.qingye.dock
+Version: 4.9.1.7
+Architecture: iphoneos-arm64e
+Maintainer: 清野
+Installed-Size: 1068
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.riffle, com.alienjax.dockpages
+Replaces: com.alienjax.riffle, com.alienjax.dockpages
+Filename: debs/com.qingye.dock_4.9.1.7_iphoneos-arm64e.deb
+Size: 183062
+MD5sum: be5906f86315d5e89a06201e31bea1f7
+SHA1: 16680b8c12fecf44633b4eca9a2e52f6c7c0e910
+SHA256: e75cdc3d24a0430daf0946fa224f7ff538985f917138fd7fa8d2652ae94ae0e1
+Section: 桌面美化
+Icon: https://qingye-tony.github.io/repo/icons/com.qingye.dock.png
+Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
+ .
+ 多页 Dock 把 iPhone 底部 Dock 扩展为可分页的托盘，所有项目仍由 SpringBoard 原生管理：拖入的文件夹会从主屏幕真正移出并保存，点击即可在 Dock 内打开。
+ .
+ # 页面与布局
+ · 每页图标数可调（自动 4 个，最多 6 个），最多 10 页、按需自动新增；左右滑动切页，页码小圆点可隐藏；每页图标按页宽均匀铺开，页内与跨页间距一致，主屏幕列数不足时自动改为均匀铺开。
+ .
+ # 文件夹与拖放
+ · 抖动编辑模式下把主屏幕文件夹拖到 Dock 的任意一页，拖入后从桌面移除、真正进入 Dock 并由系统保存；支持拖动到边缘时翻页，最后一页满后自动出现空白页。
+ .
+ # 文件夹显示首个图标
+ · 开启后 Dock 里的文件夹直接显示其中第一个 App 的图标，替代九宫格预览；文件夹拖回桌面立即恢复九宫格，无需重启桌面。
+ · 打开文件夹时图标显示九宫格，收起时始终显示首标，整个过程不翻转、不闪回。
+ .
+ # 动画与交互
+ · 七种切页动画（滚动、滑动、立方体、翻转、卡片、淡入淡出、缩放）；可开启拖动时边缘翻页；可设置按 Home 键或启动 App 后回到第一页。
+ · 「滑动」全程跟手，松手后停在最近的整图标位置，图标在 Dock 里左右留白相同，任何时候都不会切到半个图标；其余六种动画保持系统分页。
+ .
+ # 设置与维护
+ · 设置 → 多页 Dock 提供总开关、每页图标数、切页动画、隐藏页码点、浮动 Dock 每页数量与恢复 Dock；内置诊断报告与重启桌面按钮，重启后自动恢复多出来的 Dock 图标。
+ .
+ # 兼容与安全
+ · iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
+Author: 清野
+Name: 多页 Dock
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.qingye.dock-arm64e.json
+
 Package: com.qingye.plrename
 Version: 4.9.1.12
 Architecture: iphoneos-arm64
@@ -20107,38 +20191,21 @@ Name: 闲鱼助手
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/im.mjh.xianyuadblock-arm64e.json
 
 Package: im.mjh.xianyuadblock
-Version: 3.3.0
+Version: 3.3.2
 Architecture: iphoneos-arm
 Maintainer: junhong
-Installed-Size: 2732
-Filename: debs/闲鱼助手Rootful_3.3.0_arm64.deb
-Size: 918450
-MD5sum: 3e4b5f0797e0f5610fa4148d70303b72
-SHA1: e93b22faaa0fd3222aef9cd2f1d4a72a135f8093
-SHA256: 5b83e91a2f9fdf16daddd7ffff720daca68681d89e34e9290d844b73f1e2cd1f
+Installed-Size: 2748
+Filename: debs/闲鱼助手_3.3.2_rootful.deb
+Size: 920060
+MD5sum: b6d9804ed71bf2e5c73469b5b968cb72
+SHA1: 20839dfcc0a5e1c01f1f9c736520b5ddb882e1c4
+SHA256: d65337dc9953bc619160c6e7f0239ba60a7df81f3d2fbdcbe28574b04947a964
 Section: 电商与生活
 Icon: https://qingye-tony.github.io/repo/icons/im.mjh.xianyuadblock.png
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
 Name: 闲鱼助手 Rootful
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/im.mjh.xianyuadblock-arm.json
-
-Package: im.mjh.xianyuadblock
-Version: 3.3.0
-Architecture: iphoneos-arm64
-Maintainer: junhong
-Installed-Size: 2732
-Filename: debs/闲鱼助手_3.3.0_arm64.deb
-Size: 913766
-MD5sum: 9b66ce727a2de40b7d560183f6501766
-SHA1: 7374ea6aa878260711c79a0e98720f922b8b688a
-SHA256: bffb0521db5bafc8a1c3b20fa292c191e980812b84bb3f7e0e1dbda85d6f6914
-Section: 电商与生活
-Icon: https://qingye-tony.github.io/repo/icons/im.mjh.xianyuadblock.png
-Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
-Author: junhong
-Name: 闲鱼助手
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/im.mjh.xianyuadblock-arm64.json
 
 Package: im.mjh.xianyuadblock.roothide
 Version: 3.2.3
@@ -20179,15 +20246,15 @@ Name: 闲鱼助手 (Roothide)
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/im.mjh.xianyuadblock.roothide.json
 
 Package: im.mjh.xianyuadblock.roothide
-Version: 3.3.0
+Version: 3.3.2
 Architecture: iphoneos-arm64e
 Maintainer: junhong
-Installed-Size: 2732
-Filename: debs/闲鱼助手_3.3.0_arm64e.deb
-Size: 915832
-MD5sum: 9ccb91b98815cb2d984bb7e3828d137e
-SHA1: c29da4a74f3b6495493d71341ad59a08c458474c
-SHA256: 683c1f9b7cad526bf98501296c12aafc70d120b1b314772f05801ebd7c98335f
+Installed-Size: 2748
+Filename: debs/闲鱼助手_3.3.2_roothide.deb
+Size: 919688
+MD5sum: 2625ea63900d88153b02f16282365fe4
+SHA1: 7c9b7093a012b21025bfa888cd0b8c6840bf88ee
+SHA256: f23c644ac37fd6b45ab53b0e905a3a1e77137650f439beaf01c46c18f2ad4bd2
 Section: 电商与生活
 Icon: https://qingye-tony.github.io/repo/icons/im.mjh.xianyuadblock.roothide.png
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
