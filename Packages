@@ -1790,25 +1790,6 @@ Icon: https://axs66.github.io/pro/icon/3dappversionspoofer.png
 Name: 3DAppVersionSpoofer
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.3dappversionspoofer.json
 
-Package: com.Axs.Axon
-Version: 2.1.3
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 712
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: debs/com.Axs.Axon_2.1.3_iphoneos-arm64.deb
-Size: 144320
-MD5sum: 6a383f4472531e7adf7cf1108027aadc
-SHA1: aca05b05fd9a7e971feb9bcb8597ea840650a15b
-SHA256: 2a7b3f3b6ab0154c15c4dbf246ffe0eab0d7320d77dad905f5bb34446046a5e7
-Section: 通知管理
-Description: 本插件非常的好用！推荐！
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/Axon.png
-Name: Axon美化通知
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.Axs.Axon-d5c339.json
-Sponsor: Axs
-
 Package: com.Axs.BebopKeys
 Version: 1.1
 Architecture: iphoneos-arm64
@@ -6909,7 +6890,7 @@ Description: Priority Hub for iOS 16 - 将锁屏通知按应用智能分组。
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/axon.png
 Name: Axon
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.axon-f72476.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.axs.axon.json
 
 Package: com.axs.axsfont
 Version: 5.2.0-9
@@ -10423,120 +10404,6 @@ Name: AppTools（免授权）
 SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.apptools15-arm64e.json
 
 Package: com.dao.axon
-Version: 2.3.1
-Architecture: iphoneos-arm
-Maintainer: 刀刀
-Installed-Size: 688
-Depends: mobilesubstrate, firmware (>= 11.0)
-Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: debs/Axon_ZH_2.3.1.deb
-Size: 154048
-MD5sum: 7593a125a08a2253ad266f85f35228bf
-SHA1: 6e1d849983aa5a112c9fa85fd8d31c9c9c7be5fc
-SHA256: 38f60e21c4ad6bacf154d8836408bfc922c18122bcd15bbe0801f227c25f2f43
-Section: 通知管理
-Icon: https://qingye-tony.github.io/repo/icons/com.dao.axon.png
-Description: 锁屏通知聚合插件，刀刀中文优化版。
-Author: Nepeta & daodao
-Name: Axon 中文版
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.axon-arm.json
-
-Package: com.dao.axon
-Version: 2.3.1
-Architecture: iphoneos-arm64
-Maintainer: 刀刀
-Installed-Size: 688
-Depends: mobilesubstrate, firmware (>= 11.0)
-Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: debs/com.dao.axon_2.3.1_iphoneos-arm64.deb
-Size: 154144
-MD5sum: 9db3ca50a786c51e97515fa30766f354
-SHA1: a4afca6f8f78ca9e4d42a484e156da3c4adda217
-SHA256: 20d8b290495ebeaed412af57ad37679c3329ef2a32e34e14753c4ecd0036bc37
-Section: 通知管理
-Icon: https://qingye-tony.github.io/repo/icons/com.dao.axon.png
-Description: 锁屏通知聚合插件，刀刀中文优化版。
-Author: Nepeta & daodao
-Name: Axon 中文版(rootless)
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.axon-arm64.json
-
-Package: com.dao.axon
-Version: 2.3.1
-Architecture: iphoneos-arm64e
-Maintainer: 刀刀
-Installed-Size: 688
-Depends: mobilesubstrate, firmware (>= 11.0)
-Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: debs/Axon(RootHide)_2.3.1.deb
-Size: 153796
-MD5sum: fe05ace4cb21325feb7a63c9f74b5ce1
-SHA1: 28c3b0c3f273bb41058e22142a422b27e4a243d6
-SHA256: 2d2d54361bbd3264bc8d5f8acba129795b0f604d1316cba8ddf91c7a757a8764
-Section: 通知管理
-Icon: https://qingye-tony.github.io/repo/icons/com.dao.axon.png
-Description: 锁屏通知聚合插件，刀刀中文优化版。
-Author: Nepeta & daodao
-Name: Axon 中文版(RootHide)
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.axon-arm64e.json
-
-Package: com.dao.axon
-Version: 2.5.3
-Architecture: iphoneos-arm
-Maintainer: 刀刀
-Installed-Size: 688
-Depends: mobilesubstrate, firmware (>= 14.0)
-Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: debs/Axon_2.5.3.deb
-Size: 155944
-MD5sum: a4f790037cfa50d44baf19f2b4a6f742
-SHA1: ffa7157d6467a7d9dd521b99a40cf5f16d9085f2
-SHA256: f8e0682e4966ca8a87e3697dffed8e809ac5211b369f75d2c0d23afcaeca7bf9
-Section: 通知管理
-Icon: https://qingye-tony.github.io/repo/icons/com.dao.axon.png
-Description: 锁屏通知聚合插件，刀刀中文优化版，提升执行效率与稳定性。
-Author: Nepeta & daodao
-Name: Axon 中文版
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.axon-arm.json
-
-Package: com.dao.axon
-Version: 2.5.3
-Architecture: iphoneos-arm64
-Maintainer: 刀刀
-Installed-Size: 688
-Depends: mobilesubstrate, firmware (>= 14.0)
-Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: debs/Axon(rootless)_2.5.3.deb
-Size: 156228
-MD5sum: 59eb18cdbd721c7f771141bb32d83e2f
-SHA1: b443f6728d1baee3b7ebbb1ab0425cdb58030566
-SHA256: 163cf7855e942b960faa66819a8f7d2470a5b5264dd9965423e75888fc43f65d
-Section: 通知管理
-Icon: https://qingye-tony.github.io/repo/icons/com.dao.axon.png
-Description: 锁屏通知聚合插件，刀刀中文优化版，提升执行效率与稳定性。
-Author: Nepeta & daodao
-Name: Axon 中文版(rootless)
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.axon-arm64.json
-
-Package: com.dao.axon
-Version: 2.5.3
-Architecture: iphoneos-arm64e
-Maintainer: 刀刀
-Installed-Size: 688
-Depends: mobilesubstrate, firmware (>= 14.0)
-Conflicts: io.ominousness.stackxi, com.thomasfinch.priorityhub, com.ioscreatix.intelixbeta, com.ioscreatix.intelix, com.spiritoflogic.ncunify, com.spiritoflogic.unifyx, com.hidan.nclink10, org.coolstar.ventana-modern, org.coolstar.ventana, org.s1ris.spinxi, com.hk.axon.cn.rl, com.hk.axon.cn, me.nepeta.axon, com.hk.axon, com.alias20.hk.axon, com.qms.axon
-Filename: debs/com.dao.axon_2.5.3_iphoneos-arm64e.deb
-Size: 156072
-MD5sum: 80e4fe688a418ba1574af955d86b838b
-SHA1: 6d9d4a3525f98845f0439ae6ae66eea6f77c1b2a
-SHA256: e7e2e930198f3e2d65becef254e7693c3408cd9c9a0b93ba660479359ab2ee92
-Section: 通知管理
-Icon: https://qingye-tony.github.io/repo/icons/com.dao.axon.png
-Description: 锁屏通知聚合插件，刀刀中文优化版，提升执行效率与稳定性。
-Author: Nepeta & daodao
-Name: Axon 中文版(RootHide)
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.axon-arm64e.json
-
-Package: com.dao.axon
 Version: 2.6
 Architecture: iphoneos-arm64e
 Maintainer: 刀刀
@@ -10553,7 +10420,7 @@ Icon: https://qingye-tony.github.io/repo/icons/com.dao.axon.png
 Description: 锁屏通知聚合插件，刀刀中文优化版，提升执行效率与稳定性。
 Author: Nepeta & daodao
 Name: Axon(RootHide)
-SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.axon-arm64e.json
+SileoDepiction: https://qingye-tony.github.io/repo/sileodepiction/com.dao.axon.json
 
 Package: com.dao.bottomcontrolx
 Version: 1.0
