@@ -15081,6 +15081,42 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
 Name: AppStoreTroller(roothide)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini921.appstoretroller-arm64e.json
 
+Package: com.sini921.appstoretroller
+Version: 0.1.2-13
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 1784
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: debs/com.sini921.appstoretroller_0.1.2-13_iphoneos-arm64.deb
+Size: 288348
+MD5sum: 2802e7bed07cf3edb3670760dd46d4cc
+SHA1: 430861eaf721932c5fbb45933b4023810fc9619b
+SHA256: 09cea922bc05e398b2e0e7f22fadc3a756b3d8370093129328384df38e28158d
+Section: 破解与内购
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Name: AppStoreTroller(rootless)
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini921.appstoretroller-arm64.json
+
+Package: com.sini921.appstoretroller
+Version: 0.1.2-13
+Architecture: iphoneos-arm64e
+Maintainer: SINI
+Installed-Size: 1764
+Depends: mobilesubstrate (>= 0.9.5000), com.opa334.libsandy, com.opa334.ccsupport
+Filename: debs/com.sini921.appstoretroller_0.1.2-13_iphoneos-arm64e.deb
+Size: 283712
+MD5sum: 99b1ee30402482f43d6268bb3c151eb4
+SHA1: 6706d91121933457878ff6bfc8415ec4023ed013
+SHA256: ac8b9766cbe90aaed60a7b7798e6fcfd8932c4cbc0355bca006826070c07e091
+Section: 破解与内购
+Description: 在AppStore中安装应用程序时伪装系统版本以安装需要更高系统版本的应用程序
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/appstoretroller.png
+Name: AppStoreTroller(roothide)
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini921.appstoretroller-arm64e.json
+
 Package: com.sini921.disabledwarning
 Version: 0.0.1-2
 Architecture: iphoneos-arm64e
