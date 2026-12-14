@@ -6288,6 +6288,33 @@ Icon: https://axs66.github.io/pro/icon/clipboard.png
 Name: Clipboard
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.clipboard.json
 
+Package: com.axs.clipboard
+Version: 5.2.0-182
+Architecture: iphoneos-arm64
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1156
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Filename: debs/com.axs.clipboard_5.2.0-182_iphoneos-arm64.deb
+Size: 153822
+MD5sum: 49d60508c5db52a08a42157ef95defdf
+SHA1: c4b9fa18632a17da86fd3e86db442eac3af146eb
+SHA256: 52e3b0b1a98ac74fa1841057f0dab2ab4e638c8dff06ac2bb5cc2df2f1b2e9c8
+Section: 键盘增强
+Description: 剪贴板管理器，支持自动保存文本和图片记录。
+ 1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
+ 2. 支持长按文字条目分词选取，独立复制选中词块；
+ 3. 支持复制/粘贴音效反馈与触感反馈（可分别控制开关）；
+ 4. 支持历史条数与内容预览行数设置；
+ 5. 支持 4 种激活方式：听写键、编辑菜单、长按地球键、系统键盘上滑；
+ 6. 支持内容过滤（全部/文本/链接/图片）、收藏夹拖拽排序、面板内容快捷搜索；
+ 7. 支持显示保存时间和来源 App 图标，图片条目展示缩略图；
+ 8. 支持深色/浅色模式自适应、全屏/抽屉切换、横屏全屏适配；
+ 9. 支持屏蔽 iOS 16+ 粘贴横幅提示。
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/clipboard.png
+Name: Clipboard
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.clipboard.json
+
 Package: com.axs.contactsfs
 Version: 1.0.1
 Architecture: iphoneos-arm64
@@ -6390,6 +6417,24 @@ Size: 103986
 MD5sum: cd7bc2151212f58fa33568d554ea7680
 SHA1: 59b4d0fbc1be9a00f92323c08bff15f3831c512a
 SHA256: 7a8222d8a5d36556791c4cfa7d918a31eb88610d627fc13ab6abb2bd9abe9f4e
+Section: 包管理与安装
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Name: DebPush
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.debpush.json
+
+Package: com.axs.debpush
+Version: 5.2.0-26
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 740
+Depends: firmware (>= 15.0), dpkg
+Filename: debs/com.axs.debpush_5.2.0-26_iphoneos-arm64.deb
+Size: 138980
+MD5sum: 2255ce043d4f169da8882b350128c441
+SHA1: 587079e4eb2062d4d28ba9856e2bada42dd4564f
+SHA256: 3e7a53219b430522e39ebea475157b5a123190b0bad1e46ec3bf8bdc3bb0ab91
 Section: 包管理与安装
 Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
 Author: Axs
@@ -12258,6 +12303,24 @@ SHA1: 7376fba010a15669f1c5d35b52390b6b47dc5918
 SHA256: a559cb6459df110e999beef726c6c305adb40adee3336e07caf3f716220b0dc5
 Section: 文件管理
 Description: Filza 5.x 的 RootHide 动态补丁，收藏夹增加常用随机化路径目录。(原版 Filza 已适配 RootHide，如遇崩溃等问题需重装 Filza)
+Icon: https://mlgm66.github.io/icon/FilzaPatch.png
+Name: Filza Patch
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.filzapatch.json
+
+Package: com.mlgm.filzapatch
+Version: 1.1.5
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 143
+Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (>> 5.0.1-5)
+Conflicts: roothide.patches.filza
+Filename: debs/com.mlgm.filzapatch_1.1.5_iphoneos-arm64e.deb
+Size: 10886
+MD5sum: 00b0280175955d4cd6b4c47f8e925675
+SHA1: 40e99e09da29464872f31e32932a5a6bf98beb7b
+SHA256: 14b7a854bb38d812e71ef80c0471ce4ef54be2519f70313dfed0697d1c01f7b6
+Section: 文件管理
+Description: 为 RootHide 版 Filza 增加常用随机路径收藏，将原生 Applications 和 Documents 指向越狱根，并注册 filza:// 跳转。
 Icon: https://mlgm66.github.io/icon/FilzaPatch.png
 Name: Filza Patch
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.filzapatch.json
