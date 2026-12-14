@@ -85,7 +85,7 @@ jobs:
           printf ' %128s %8d Packages\n' $(sha512sum Packages | awk '{print $1}') $(stat -c%s Packages) >> Release
           printf ' %128s %8d Packages.gz\n' $(sha512sum Packages.gz | awk '{print $1}') $(stat -c%s Packages.gz) >> Release
 
-          echo 'Depiction: https://qingye-tony.github.io/repo/index.html' >> Release
+          echo 'Depiction: https://repo.qingye-repo.workers.dev/' >> Release
 
       - name: Commit & Push changes
         run: |

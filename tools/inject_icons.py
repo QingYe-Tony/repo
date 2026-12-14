@@ -12,7 +12,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ICON_DIR = os.path.join(ROOT, "icons")
-BASE_URL = "https://qingye-tony.github.io/repo/icons/"
+BASE_URL = "https://repo.qingye-repo.workers.dev/icons/"
 
 # dpkg-scanpackages 会把未知字段名「首字母大写 + 其余小写」，
 # 于是 SileoDepiction 变成 Sileodepiction，Sileo 就不认了。这里纠正回正确大小写。

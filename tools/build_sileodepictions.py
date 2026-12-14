@@ -22,15 +22,15 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "sileodepiction")
 KEEP_PATH = os.path.join(OUT_DIR, "keep.json")
-BASE_URL = "https://qingye-tony.github.io/repo/sileodepiction/"
-HOME_URL = "https://qingye-tony.github.io/repo/"
+BASE_URL = "https://repo.qingye-repo.workers.dev/sileodepiction/"
+HOME_URL = "https://repo.qingye-repo.workers.dev/"
 TINT = "#AF52DE"
 FORCE = os.environ.get("FORCE") == "1"
 
 # 下载统计 Worker 的根地址（部署后填完整的 workers.dev 域名，末尾不要斜杠）。
 # 未设置时不显示统计入口，详情页保持原样。
 # 例：export STATS_BASE=https://qingye-repo-stats.example.workers.dev
-STATS_BASE = os.environ.get("STATS_BASE", "").rstrip("/")
+STATS_BASE = os.environ.get("STATS_BASE", "https://repo.qingye-repo.workers.dev").rstrip("/")
 
 INTRO_MAX = 2000
 CHANGELOG_MAX = 3000
@@ -256,7 +256,7 @@ def build_json(f):
         {"class": "DepictionSubheaderView", "title": "软件源",
          "useBoldText": True, "useBottomMargin": False},
         row("源名称", "清野"),
-        row("源地址", "qingye-tony.github.io/repo"),
+        row("源地址", "repo.qingye-repo.workers.dev"),
     ]
     # 下载统计入口：按该 Deb 的 SHA256 链到 Worker 的统计详情页。
     # sha256 来自 Packages 的 SHA256 字段，与 Worker 计数用的主键一致。
