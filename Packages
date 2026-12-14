@@ -62,78 +62,6 @@ Sponsor: 搬运工
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/byg.iosios.net.onesettings-arm64e.json
 
 Package: cn.fkj233.watchfix
-Version: 2.0.1
-Architecture: iphoneos-arm64
-Maintainer: 577FKJ
-Installed-Size: 4608
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/cn.fkj233.watchfix_2.0.1_iphoneos-arm64.deb
-Size: 604052
-MD5sum: 9a0e596ab609acfe9f3fbbd8e1b25a64
-SHA1: 558ac7fe632b1aa95275282ed1b11cc152a57373
-SHA256: d29f08eb6fb75e4bca32faaa3988bfde7b72313aba2bbb8e6bc753629aac1419
-Section: 外设配件
-Icon: https://repo.qingye-repo.workers.dev/icons/cn.fkj233.watchfix.png
-Description: Fix Apple watch connection issues
-Author: 577FKJ
-Name: WatchFix
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.fkj233.watchfix-arm64.json
-
-Package: cn.fkj233.watchfix
-Version: 2.0.1
-Architecture: iphoneos-arm64e
-Maintainer: 577FKJ
-Installed-Size: 4632
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/cn.fkj233.watchfix_2.0.1_iphoneos-arm64e.deb
-Size: 607556
-MD5sum: 076101f74143e2aaa37f3adc68ddbcd1
-SHA1: a63a2fd974ac699b816757971b3904e23747bdb6
-SHA256: 04283be410478a56deb21c3ac28f459898e927ebeb2f6fc14dc4dbddff51aed9
-Section: 外设配件
-Icon: https://repo.qingye-repo.workers.dev/icons/cn.fkj233.watchfix.png
-Description: Fix Apple watch connection issues
-Author: 577FKJ
-Name: WatchFix
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.fkj233.watchfix-arm64e.json
-
-Package: cn.fkj233.watchfix
-Version: 2.0.2
-Architecture: iphoneos-arm64
-Maintainer: 577FKJ
-Installed-Size: 4608
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/cn.fkj233.watchfix_2.0.2_iphoneos-arm64.deb
-Size: 608836
-MD5sum: a9e79d35cb1a2e0f74f46059c85b1341
-SHA1: a85e8842536bac06ca363c098c673b95697c5d63
-SHA256: 9d1462577d9e4532fad1e216c8e33441927a3e2576b6f17d11b1a6c70d3992a7
-Section: 外设配件
-Icon: https://repo.qingye-repo.workers.dev/icons/cn.fkj233.watchfix.png
-Description: Fix Apple watch connection issues
-Author: 577FKJ
-Name: WatchFix
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.fkj233.watchfix-arm64.json
-
-Package: cn.fkj233.watchfix
-Version: 2.0.2
-Architecture: iphoneos-arm64e
-Maintainer: 577FKJ
-Installed-Size: 4632
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/cn.fkj233.watchfix_2.0.2_iphoneos-arm64e.deb
-Size: 611884
-MD5sum: e1aab8924fae3e48cb939abbb0d3454d
-SHA1: 591264792f074a5775927f15cb1dc8238d95f6e2
-SHA256: 3cf86cef6678743d1648e3159ca65c44e4c95461615aa0f4c2655c15e2b58284
-Section: 外设配件
-Icon: https://repo.qingye-repo.workers.dev/icons/cn.fkj233.watchfix.png
-Description: Fix Apple watch connection issues
-Author: 577FKJ
-Name: WatchFix
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.fkj233.watchfix-arm64e.json
-
-Package: cn.fkj233.watchfix
 Version: 2.0.4
 Architecture: iphoneos-arm64
 Maintainer: 577FKJ
@@ -168,60 +96,6 @@ Description: Fix Apple watch connection issues
 Author: 577FKJ
 Name: WatchFix
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.fkj233.watchfix-arm64e.json
-
-Package: cn.llld.cocoatop
-Version: 0.0.2
-Architecture: iphoneos-arm
-Maintainer: 来了老弟
-Installed-Size: 200
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/cn.llld.cocoatop_0.0.2_iphoneos-arm.deb
-Size: 17604
-MD5sum: e4d23f91b0ee6fff85a94e4297af4e85
-SHA1: f7d3546fc664330e8ce381325da32d31c5ce87a0
-SHA256: 41884c109b63894ff5268cf04dbab0b449d746fd4c8c34b0fbd3fdf5c321cae3
-Section: 终端与调试
-Icon: https://repo.qingye-repo.workers.dev/icons/cn.llld.cocoatop.png
-Description: CocoaTop汉化插件，适配官版和真皮4个修改版
-Author: 来了老弟
-Name: CocoaTop (汉化插件)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.llld.cocoatop-arm.json
-
-Package: cn.llld.cocoatop
-Version: 0.0.2
-Architecture: iphoneos-arm64
-Maintainer: 来了老弟
-Installed-Size: 240
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/cn.llld.cocoatop_0.0.2_iphoneos-arm64.deb
-Size: 19640
-MD5sum: 03eab073a5cfacaf35ad977882123c15
-SHA1: fdbab4c8b13d55d3222447463bb67374722d4b87
-SHA256: 65b6f035dd7e05a84f3937130a46f64e07777a2f1a7faf5a5e1a4edcdb848ab0
-Section: 终端与调试
-Icon: https://repo.qingye-repo.workers.dev/icons/cn.llld.cocoatop.png
-Description: CocoaTop汉化插件，适配官版和真皮4个修改版
-Author: 来了老弟
-Name: CocoaTop (汉化插件)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.llld.cocoatop-arm64.json
-
-Package: cn.llld.cocoatop
-Version: 0.0.2
-Architecture: iphoneos-arm64e
-Maintainer: 来了老弟
-Installed-Size: 240
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/cn.llld.cocoatop_0.0.2_iphoneos-arm64e.deb
-Size: 19632
-MD5sum: c51604ec94d942f007f6b139b78d0fe5
-SHA1: 93eb3fd6c6bfab773258839db47b50322e64f9d3
-SHA256: ac8278c932f60af967ab4ca86731a2dbc7430f89a3a5513e55e639152ac7f733
-Section: 终端与调试
-Icon: https://repo.qingye-repo.workers.dev/icons/cn.llld.cocoatop.png
-Description: CocoaTop汉化插件，适配官版和真皮4个修改版
-Author: 来了老弟
-Name: CocoaTop (汉化插件)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.llld.cocoatop-arm64e.json
 
 Package: cn.llld.cocoatop
 Version: 0.0.3
@@ -804,168 +678,6 @@ Name: Hello 键盘侠 (roothide)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.keyboard.ai.json
 
 Package: cn.zqbb.hello.memorystatus
-Version: 3.6.0-6
-Architecture: iphoneos-arm64
-Maintainer: zqbb
-Installed-Size: 10976
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.6.0-6_iphoneos-arm64.deb
-Size: 3036562
-MD5sum: 794dba14da31397ffe24104c0ac98964
-SHA1: ca590cc1064590ed4624772fa853d84fb4503e4f
-SHA256: 79a4675aa6dc484adb0026bb41591aa6b5bd295153beeb862e5c87bf8bb0272f
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64.json
-
-Package: cn.zqbb.hello.memorystatus
-Version: 3.6.0-6
-Architecture: iphoneos-arm64e
-Maintainer: zqbb
-Installed-Size: 10816
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.6.0-6_iphoneos-arm64e.deb
-Size: 2991404
-MD5sum: f4da251e50d23ebbe2ce186f816bd4cf
-SHA1: c8d759c41917c4e7fa53b6cbf52fff468a0ee0b5
-SHA256: bd2350d5c95770a64e4166bef28da35eaeabeca3228dd2f3cea055bf085eef95
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
-
-Package: cn.zqbb.hello.memorystatus
-Version: 3.6.9-5
-Architecture: iphoneos-arm
-Maintainer: zqbb
-Installed-Size: 11556
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.6.9-5_iphoneos-arm.deb
-Size: 3121438
-MD5sum: 5c75ef7d70959bc24c24fc84faf9792e
-SHA1: df727688f4e43dcfd1265bae1ae1ea5248d20c13
-SHA256: 7b6b6ffc29cfc8ae78caa18e42d83039fde2455387ba910503b8a2115447e849
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm.json
-
-Package: cn.zqbb.hello.memorystatus
-Version: 3.6.9-5
-Architecture: iphoneos-arm64
-Maintainer: zqbb
-Installed-Size: 11524
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.6.9-5_iphoneos-arm64.deb
-Size: 3111330
-MD5sum: a7a47130f5c1465f6230ba1165c2a7f5
-SHA1: bbfc15ad1899a96f6088d36d57aeb9356e155168
-SHA256: ccf3c48a6045df857bd80148e7c0ab91c510008dd798de08741a69bbc69724bb
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64.json
-
-Package: cn.zqbb.hello.memorystatus
-Version: 3.6.9-5
-Architecture: iphoneos-arm64e
-Maintainer: zqbb
-Installed-Size: 11540
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.6.9-5_iphoneos-arm64e.deb
-Size: 3160806
-MD5sum: 7387a9a7dea3e8e3d5f2a6142fd437f3
-SHA1: 6f575c0b528157c9b60fa5d00fd1e2fe23e4e808
-SHA256: 93ec559d6107ceefef3b6f42800336e46ee46802244f10d44a2d12b91dd03dd5
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
-
-Package: cn.zqbb.hello.memorystatus
-Version: 3.9.0-5
-Architecture: iphoneos-arm
-Maintainer: zqbb
-Installed-Size: 12456
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-5_iphoneos-arm.deb
-Size: 3266126
-MD5sum: cc43056cfe11f652a713bb1da4fa470f
-SHA1: f143b4288705d56cbcf584a5eb2cd946cff12925
-SHA256: c76f499f40ee94f999e27eb2866a94ad39463307d6aad6e043db4e3447e0ed57
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm.json
-
-Package: cn.zqbb.hello.memorystatus
-Version: 3.9.0-5
-Architecture: iphoneos-arm64
-Maintainer: zqbb
-Installed-Size: 12488
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-5_iphoneos-arm64.deb
-Size: 3251486
-MD5sum: aeb1273bcaf543f0d8299144545348f9
-SHA1: 5e81cc1eadd052eb6b8b26762d0c81a0a45cf11b
-SHA256: 372915b38c0cda3faee65ea019cbb74d1ab0d677fc4d5b3b7abd0c965b68df0b
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64.json
-
-Package: cn.zqbb.hello.memorystatus
-Version: 3.9.0-5
-Architecture: iphoneos-arm64e
-Maintainer: zqbb
-Installed-Size: 12328
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-5_iphoneos-arm64e.deb
-Size: 3250376
-MD5sum: 3144abe69e5f24b8a724652c5c122378
-SHA1: 51b1f64043dbeef7162941bea51baaaf2e3c9c6c
-SHA256: 40c3924f9139183c03130075f11d07f3152871319aa7549f14021f34d22300f0
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
-
-Package: cn.zqbb.hello.memorystatus
-Version: 3.9.0-6
-Architecture: iphoneos-arm64e
-Maintainer: zqbb
-Installed-Size: 11476
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
-Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-6_iphoneos-arm64e.deb
-Size: 3067422
-MD5sum: 2e7492c9d464414ae9b606a96ac53321
-SHA1: 155a8815d4ed6815522393c6a9136dc118ff40f4
-SHA256: 97b86c1b2a5128670765e5f0b658171f6fec522d90c5b242570351ce46378c2b
-Section: 后台与内存
-Description: Set memorystatus to avoid being killed by the system
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
-Name: Hello Memory Status
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
-
-Package: cn.zqbb.hello.memorystatus
 Version: 3.9.0-9
 Architecture: iphoneos-arm
 Maintainer: zqbb
@@ -982,6 +694,42 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
 Name: Hello Memory Status
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm.json
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-9
+Architecture: iphoneos-arm64
+Maintainer: zqbb
+Installed-Size: 14080
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-9_iphoneos-arm64.deb
+Size: 4126394
+MD5sum: 356df829366a201b088a7a558bbd2ca6
+SHA1: 515ca922c2b5a113c0bdd3cbace69f04b5de76f0
+SHA256: 3436c057e7f659de35d2a52c325344cd870ba99a31caecf2e92a967b016909e5
+Section: 后台与内存
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64.json
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-9
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 13952
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-9_iphoneos-arm64e.deb
+Size: 4003512
+MD5sum: 335a97c396e708f59f28f45f0b8976e2
+SHA1: d65e5bf6a883e087744f47f54759999bd965b3bd
+SHA256: 656b457f0d5931f093e72286cc3bb754178d0f2135af4b8ebbc41af69c3dfe0b
+Section: 后台与内存
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
 
 Package: cn.zqbb.hello.qactions
 Version: 1.3.0-1
@@ -1158,78 +906,6 @@ Author: Dynastic
 Name: libflora插件依赖-Rootless
 Sponsor: Axs
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/co.dynastic.ios.lib.flora.json
-
-Package: codes.aurora.kayoko
-Version: 3.3.9-8
-Architecture: iphoneos-arm64
-Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 1076
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: debs/codes.aurora.kayoko_3.3.9-8_iphoneos-arm64.deb
-Size: 150856
-MD5sum: 68043da1331578478438618237e2a9ca
-SHA1: 48914807de0961763b8e145d2cf094cdc381ac4e
-SHA256: f7e032c6ef79da3504aac024e1dcd215335a056de9510a96b9158d60367ece8e
-Section: 键盘增强
-Description: Clipboard manager for iOS.
-Author: Alexandra Aurora Göttlicher
-Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
-Name: Hello Kayoko
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/codes.aurora.kayoko-arm64.json
-
-Package: codes.aurora.kayoko
-Version: 3.3.9-8
-Architecture: iphoneos-arm64e
-Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 1076
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: debs/codes.aurora.kayoko_3.3.9-8_iphoneos-arm64e.deb
-Size: 148868
-MD5sum: 2791ae658d5c3b0813ed1bf98eb30f74
-SHA1: f16ce3ca23a26f1d173999cd0ab494aa7d54b75a
-SHA256: f0d0071265c9745e1205ae9edb7a2ee00641c08f5a96c9aab45a109c3543a184
-Section: 键盘增强
-Description: Clipboard manager for iOS.
-Author: Alexandra Aurora Göttlicher
-Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
-Name: Hello Kayoko
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/codes.aurora.kayoko-arm64e.json
-
-Package: codes.aurora.kayoko
-Version: 3.6.0-5
-Architecture: iphoneos-arm64
-Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 1228
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: debs/codes.aurora.kayoko_3.6.0-5_iphoneos-arm64.deb
-Size: 168320
-MD5sum: 89b804fd2145390e059bd2d42868292d
-SHA1: d49cc738af006b6f451dcefd8e440f22eb6b2a2b
-SHA256: 9b12bf9c5bb712a354635b1e99f537680ffb555b3a2ad140ad5e6d836515f640
-Section: 键盘增强
-Description: Clipboard manager for iOS.
-Author: Alexandra Aurora Göttlicher
-Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
-Name: Hello Kayoko
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/codes.aurora.kayoko-arm64.json
-
-Package: codes.aurora.kayoko
-Version: 3.6.0-5
-Architecture: iphoneos-arm64e
-Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 1212
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: debs/codes.aurora.kayoko_3.6.0-5_iphoneos-arm64e.deb
-Size: 166508
-MD5sum: a03b54f337a93afcb11f6d2eee9bf173
-SHA1: 38557f31206aae41a7bf9abd0183f7ac723e17ae
-SHA256: 6f3b79195da125afd26fe9d6c582f20efb4720a6d9a0fc613847d4978be9298b
-Section: 键盘增强
-Description: Clipboard manager for iOS.
-Author: Alexandra Aurora Göttlicher
-Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
-Name: Hello Kayoko
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/codes.aurora.kayoko-arm64e.json
 
 Package: codes.aurora.kayoko
 Version: 3.6.0-9
@@ -1503,222 +1179,6 @@ Name: Touch-Viz
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.touchvis-arm64e.json
 
 Package: com.82flex.unseen
-Version: 0.0.1
-Architecture: iphoneos-arm
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.1_iphoneos-arm.deb
-Size: 42728
-MD5sum: 3e30970c699fa8f76d787b77f80d35db
-SHA1: 1e4177251966f3a9c23284bd624979d848694582
-SHA256: de0830e97fe565e6bfbf6a267c8f1d2b1f29363fc36186111ac782f07222218b
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm.json
-
-Package: com.82flex.unseen
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.1_iphoneos-arm64.deb
-Size: 42752
-MD5sum: 9c8690db258df2668e9879ea5a4aa86f
-SHA1: c89a32d55cce715cd81c9a59b4ad778e4ed2bd46
-SHA256: 6e1f92d4b74b9121e573044ee1707e93a09e56155fce6e6a96e5735da6d7fef2
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm64.json
-
-Package: com.82flex.unseen
-Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.1_iphoneos-arm64e.deb
-Size: 42708
-MD5sum: d5c0c6140ef950109a6964179b652b44
-SHA1: 621e7087bcbd5058f0406b2473634a4e32eaadfe
-SHA256: 11a2afe6dfaf65589881c43ee37c554982eab7ebfe979ff89d4562d651152c2c
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm64e.json
-
-Package: com.82flex.unseen
-Version: 0.0.2
-Architecture: iphoneos-arm
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.2_iphoneos-arm.deb
-Size: 43352
-MD5sum: 8cc376317c6a23a285305cead7bcaa49
-SHA1: c770fa9d5d02c4788774646836da507c0201925a
-SHA256: d56ab49b22627ca6eff5164c0f8c3a6f11c2e48593c3a7f68d55348bec685297
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm.json
-
-Package: com.82flex.unseen
-Version: 0.0.2
-Architecture: iphoneos-arm64
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.2_iphoneos-arm64.deb
-Size: 43424
-MD5sum: 25ac5853afee63365b34ddf4b131360c
-SHA1: 4a25b503a336f3eb9334dea8ffb07605a1f388d5
-SHA256: a0fcecf367556dd9f09c9f75af81685112e049d2b0c6908a47b2daa70b39f77f
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm64.json
-
-Package: com.82flex.unseen
-Version: 0.0.2
-Architecture: iphoneos-arm64e
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 15.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.2_iphoneos-arm64e.deb
-Size: 43348
-MD5sum: 7ccaca0ca008e4f76198560c6d907bb6
-SHA1: 656e903c6e0a03c6c039ed951af15e90d64e8c3d
-SHA256: 758f88849ed25a9534e37fcb2deca34c0c666de0105c8ef416f359c253ab72b3
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm64e.json
-
-Package: com.82flex.unseen
-Version: 0.0.3
-Architecture: iphoneos-arm
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 14.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.3_iphoneos-arm.deb
-Size: 44240
-MD5sum: 6ea04244b1cf3b5769fbcb7156e4b624
-SHA1: 26953cbb07542f9ffd680adf6952f16d0c576910
-SHA256: 878a87246b8f8bd1530b0f14a599faf87841129b3b1bd2891fc2658b69ffcdf2
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm.json
-
-Package: com.82flex.unseen
-Version: 0.0.3
-Architecture: iphoneos-arm64
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 14.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.3_iphoneos-arm64.deb
-Size: 44336
-MD5sum: f2e0887abe18af10f63e44b6c34f7b79
-SHA1: 4c6c2eed315e265547570a47efb6ed76d3bb1157
-SHA256: ec2aea20e276c68df6960e02428840c8d39bcd4462649653dc26fa83500dbd63
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm64.json
-
-Package: com.82flex.unseen
-Version: 0.0.3
-Architecture: iphoneos-arm64e
-Maintainer: 82flex
-Installed-Size: 484
-Depends: firmware (>= 14.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.3_iphoneos-arm64e.deb
-Size: 44272
-MD5sum: a40df1525da3234b05238cbe40a5afc2
-SHA1: 1524b542e3f5c19aa86fd58f2d4e524baa543e9f
-SHA256: 0408ac293cdbce6034bd9a076a87a5c6a7768a80051898c2a597441a1399d0a3
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm64e.json
-
-Package: com.82flex.unseen
-Version: 0.0.4
-Architecture: iphoneos-arm
-Maintainer: 82flex
-Installed-Size: 512
-Depends: firmware (>= 14.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.4_iphoneos-arm.deb
-Size: 52332
-MD5sum: a9d2a32165b4362d1deb47dce38be6b6
-SHA1: 3372478f391b4e6a8e4d3dafb98b8ad89f186581
-SHA256: ab7c10278e2da5e89ccae493fd29599e475d04b96ea29fefaf2511236ba26592
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm.json
-
-Package: com.82flex.unseen
-Version: 0.0.4
-Architecture: iphoneos-arm64
-Maintainer: 82flex
-Installed-Size: 528
-Depends: firmware (>= 14.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.4_iphoneos-arm64.deb
-Size: 52204
-MD5sum: e16d76177a016f3613775abea6133500
-SHA1: 8d6c573f415741bd0fc3427c74bef6946a063f55
-SHA256: fc2b3fb763a1c35471f5820e29be57c86f2c8c8ecce8647d26970af8f63bbe18
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm64.json
-
-Package: com.82flex.unseen
-Version: 0.0.4
-Architecture: iphoneos-arm64e
-Maintainer: 82flex
-Installed-Size: 512
-Depends: firmware (>= 14.0), preferenceloader
-Filename: debs/com.82flex.unseen_0.0.4_iphoneos-arm64e.deb
-Size: 52444
-MD5sum: 13e1874fdf7b42d54e72b85642dc23eb
-SHA1: 5208766cd415eb54c51664f1d878b1e9bf6cbdf1
-SHA256: e5127fb5be443b9819fcb60ff58c9c0f87eed3ff3b502310897e28b7094f0827
-Section: 修复与兼容
-Icon: https://repo.qingye-repo.workers.dev/icons/com.82flex.unseen.png
-Description: Neutralizes CALayer disableUpdateMask in the render server
-Author: 82flex
-Name: Unseen
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.82flex.unseen-arm64e.json
-
-Package: com.82flex.unseen
 Version: 0.0.5
 Architecture: iphoneos-arm
 Maintainer: 82flex
@@ -1862,24 +1322,6 @@ Author: Netskao
 Icon: https://axs66.github.io/pro/icon/actionbar.png
 Name: ActionBar Reborn 键盘底部工具
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.actionbar.json
-
-Package: com.Axs.adguard
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 1756
-Depends: mobilesubstrate
-Filename: debs/com.Axs.adguard_0.0.1_iphoneos-arm64.deb
-Size: 347140
-MD5sum: d1fbe9c0763e6bfa35d14b45492d7a08
-SHA1: bdc8644f2da033c9427b781c460c9b007aaf9e74
-SHA256: 6f52647a87ceea16c330289833fc8e32b6787252b1a6bb383a762547304cc21c
-Section: 应用增强
-Description: AdGuard解锁会员。AdGuard 是 Safari 的超高效广告拦截器。它不仅可以删除烦人的 广告，还可以通过高级跟踪保护保护您的隐私。
-Author: 🅷🆆
-Icon: https://axs66.github.io/pro/icon/adguard.png
-Name: AdGuard 解锁会员
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.adguard.json
 
 Package: com.Axs.afc2d
 Version: 1.2.1
@@ -2078,24 +1520,6 @@ Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=appdemoDp
 Icon: file:///var/jb/Applications/AppSessionLauncher.app/AppIcon60x60@2x.png
 Name: AppDemo 演示
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.appsession.json
-
-Package: com.Axs.aptv
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 1448
-Depends: mobilesubstrate
-Filename: debs/com.Axs.aptv_0.0.1_iphoneos-arm64.deb
-Size: 291236
-MD5sum: df6f846a48b6f8a0445676117a60b101
-SHA1: dae298353d2166514e1ed8dfac88d7ce068af58c
-SHA256: e0aa86973e27a609d1ce48b2ff96dff0a8ba0f4caa81638e483b4a52d4e28326
-Section: 应用增强
-Description: APTV解锁永久SVIP
-Author: 🅷🆆
-Icon: https://axs66.github.io/pro/icon/aptv.png
-Name: APTV 解锁会员
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.aptv.json
 
 Package: com.Axs.aria
 Version: 0.9.8~RC
@@ -3047,25 +2471,6 @@ Icon: https://axs66.github.io/pro/icon/dismissalert.png
 Name: DismissAlert屏蔽弹窗
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.dismissalert.json
 
-Package: com.Axs.dockx
-Version: 2.6.2
-Architecture: iphoneos-arm64
-Maintainer: udevs
-Installed-Size: 2068
-Depends: mobilesubstrate, preferenceloader, firmware(>=14.0)
-Conflicts: com.restiveconch.actionbar
-Filename: debs/com.Axs.dockx_2.6.2_iphoneos-arm64.deb
-Size: 421276
-MD5sum: fc9ea4f1de6f31794d5e3d8ef08fe431
-SHA1: 00f5a14fe7267992c306f16f3da8745e7809abd2
-SHA256: 385c5c20563903ca2174f7a4f30a9283f37645d63792cdb081c6692e7a51323b
-Section: 键盘增强
-Description: Pasteboard shortcuts on your keyboard dock!
-Author: udevs
-Icon: https://axs66.github.io/pro/icon/dockx.png
-Name: DockX
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.dockx.json
-
 Package: com.Axs.dynamicfx
 Version: 1.0.8
 Architecture: iphoneos-arm64
@@ -3835,24 +3240,6 @@ Author: therealhoodboy
 Icon: https://axs66.github.io/pro/icon/visionos.png
 Name: iOS26控制中心
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.ios26.json
-
-Package: com.Axs.ioskaifa
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 624
-Depends: mobilesubstrate
-Filename: debs/com.Axs.ioskaifa_0.0.1_iphoneos-arm64.deb
-Size: 135484
-MD5sum: de4fef2cf1451b0391c88a943db533e5
-SHA1: 2394b6e5e34aa695e94ff5030e6a83471bdacc49
-SHA256: c0f68ff288557e939b2e1456a4e75d3cbe2ca876aecdb5ab1a7f14b410c0fd3c
-Section: 破解与内购
-Description: 解锁VIP
-Author: HW
-Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.ioskaifa.png
-Name: iOS开发教程 vip
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.ioskaifa.json
 
 Package: com.Axs.iossecuritysuite
 Version: 1.0.0
@@ -5135,25 +4522,6 @@ Name: 锁屏录屏
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.recordanywhere.json
 
 Package: com.Axs.recordpause
-Version: 2.0.2
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 168
-Depends: mobilesubstrate, firmware (>= 14.0), firmware (<< 18.0)
-Conflicts: org.thebigboss.recordpause, com.spicat.recordpause
-Filename: debs/com.Axs.recordpause_2.0.2_iphoneos-arm64.deb
-Size: 10196
-MD5sum: b4e2d2fb5ba045a58d8a2c3c763982a7
-SHA1: ff6c8881e8f043b90e58f1e9cd2e9d01f0bc7fd8
-SHA256: 6abe8af3a2952e83e36ab1b99b8fb09876a1451817e2516c7aab3199d548da63
-Section: 录屏
-Description: Pause/resume video recording.使用相机拍摄视频的时候，左侧有一个暂停功能。方便转场使用。
-Author: PoomSmart
-Icon: https://axs66.github.io/pro/icon/camera.png
-Name: RecordPause录像暂停
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.recordpause.json
-
-Package: com.Axs.recordpause
 Version: 2.0.5
 Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
@@ -5557,24 +4925,6 @@ Icon: https://axs66.github.io/pro/icon/springanimations.png
 Name: SpringAnimations桌面动画
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.springanimations.json
 
-Package: com.Axs.squidextender
-Version: 3.7.4-2
-Architecture: iphoneos-arm64
-Maintainer: SquidForce, Backup
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy
-Conflicts: com.squidforce.squidextender,cn.octoforce.squidextender
-Filename: debs/com.Axs.squidextender_3.7.4-2_iphoneos-arm64.deb
-Size: 2623880
-MD5sum: 2842eb2484107c4d3d23d7559af8c8e1
-SHA1: c39eeec9490fc170f6e931b168d17a05e3b3a9ac
-SHA256: fc3c603c01aa9a7c9967b169ffb6919334bdbb3a677d6de153a8bfc98ce597ca
-Section: 键盘增强
-Description: SquidExtender + PCrack 离线授权（本地生成合法授权，不改二进制）
-Author: SquidForce, Backup
-Icon: https://axs66.github.io/pro/icon/squidextender.png
-Name: SquidExtender 鱿鱼键盘
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.squidextender.json
-
 Package: com.Axs.squidforce
 Version: 1.0.1-1
 Architecture: iphoneos-arm64
@@ -5592,25 +4942,6 @@ Author: BVN
 Icon: https://axs66.github.io/pro/icon/squidforce.png
 Name: SquidForce VIP
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.squidforce.json
-
-Package: com.Axs.squidgesturepro
-Version: 2.7.6-2
-Architecture: iphoneos-arm64
-Maintainer: SquidForce, Backup
-Installed-Size: 7347
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Conflicts: com.lclrc.squidgesture, com.lclrc.squidgesturepro,cn.octoforce.squidgesturepro
-Filename: debs/com.Axs.squidgesturepro_2.7.6-2_iphoneos-arm64.deb
-Size: 1932796
-MD5sum: 6ff7aca0fd748a6b9400a39da6b4e367
-SHA1: 0ccdfaf64a094a22a5224576ded46417cda80aa3
-SHA256: fc0a86397b1318190e9dabbc8eb79c5d6ddd967f3d12e567fe089f559710d32f
-Section: 手势
-Description: 内置 DCrack 离线授权（本地生成、绑定设备、无需激活服务器）。
-Author: SquidForce, Backup
-Icon: https://axs66.github.io/pro/icon/gesturepro.png
-Name: SquidGesturePro 鱿鱼手势
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.squidgesturepro.json
 
 Package: com.Axs.stageduo
 Version: 1.2
@@ -5666,77 +4997,6 @@ Author: uz.ra
 Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.steppy.png
 Name: Steppy 步数修改器
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.steppy.json
-
-Package: com.Axs.stheno
-Version: 12.0
-Architecture: iphoneos-arm64
-Maintainer: Crassna
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.0)
-Filename: debs/com.Axs.stheno_12.0_iphoneos-arm64.deb
-Size: 325908
-MD5sum: a49cf67b7cdba4313d9d561fdd9cdfd0
-SHA1: 5f76869ab0882d826113194e0656f533fdbd2b5c
-SHA256: 8a47401c53e05187b945a522e8c779374360ef04bf8bc99a57f40f641969832c
-Section: 分屏
-Description: Medusa!分屏插件。无设置项，安装即生效。这授权版本，仅支持抖音和微信分屏。
-Author: Crassna
-Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.stheno.png
-Name: Stheno 分屏
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.stheno.json
-
-Package: com.Axs.stheno
-Version: 13.14
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 1912
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.0)
-Filename: debs/com.Axs.stheno_13.14_iphoneos-arm64.deb
-Size: 221424
-MD5sum: 001b275d194ed769fe821adf82a75f6f
-SHA1: 57c980b9489a6ac0b92d461f2bd9d8e93596753e
-SHA256: 6326b5900bc0bf643d74011295f21087f1745007387c54853273701b2dcf57b9
-Section: 分屏
-Description: Medusa!分屏插件。无设置项，安装即生效。
-Author: Crassna
-Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.stheno.png
-Name: Stheno 分屏
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.stheno.json
-
-Package: com.Axs.stheno
-Version: 77.1.4.6
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 1928
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
-Filename: debs/com.Axs.stheno_77.1.4.6_iphoneos-arm64.deb
-Size: 362816
-MD5sum: 496d19e36df16768ca0478d321e465c5
-SHA1: 95065ea8849cd45aad2d0848637276cc4efb952d
-SHA256: b8336fd5e22f286b740e987fc5f32757607d86af76032a6dbd5ba28c6437b894
-Section: 分屏
-Description: stheno分屏插件。无设置项，安装即生效。插件里面有使用方法。
-Author: Crassna
-Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.stheno.png
-Name: Stheno奥利奥分屏
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.stheno.json
-
-Package: com.Axs.stheno
-Version: 77.1.4.7
-Architecture: iphoneos-arm64
-Maintainer: Crassna
-Installed-Size: 1928
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 16.1)
-Filename: debs/com.Axs.stheno_77.1.4.7_iphoneos-arm64.deb
-Size: 363088
-MD5sum: 5fbdbccdfcdad8a2f100b7f007e7c10f
-SHA1: 5bb1ed47ca91a3aba2230024186b841d3cfe9821
-SHA256: 4decf448213828de7e48d62444b61d167ef365ef9568ae353c6f8ba378008b2e
-Section: 分屏
-Description: Medusa!
-Author: Crassna
-Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.stheno.png
-Name: Stheno奥利奥分屏
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.stheno.json
 
 Package: com.Axs.stheno
 Version: 77.1.4.8
@@ -6296,60 +5556,6 @@ Name: 喜马拉雅极速版vip
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.xmly.json
 
 Package: com.Axs.xos
-Version: 1.3.6
-Architecture: iphoneos-arm64
-Maintainer: XOS
-Installed-Size: 2004
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.Axs.xos_1.3.6_iphoneos-arm64.deb
-Size: 602568
-MD5sum: d61153a593b74a63804bcce7c7d65099
-SHA1: dfce9b446e249902b1ea37b11e4ce291b594fa58
-SHA256: 9563fd7794281b55b44ddaf323fd58e9ec26a8424ece235a61676c220c1314b8
-Section: 其他
-Description: An awesome MobileSubstrate tweak!!
-Author: XOS
-Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.xos.png
-Name: XOS
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.xos.json
-
-Package: com.Axs.xos
-Version: 1.4.7
-Architecture: iphoneos-arm64
-Maintainer: XOS
-Installed-Size: 2772
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.Axs.xos_1.4.7_iphoneos-arm64.deb
-Size: 837876
-MD5sum: 26e4ddabef363c28b2eaa3855b5dbe3d
-SHA1: 14e2c96b9f4ec4f9196a9c3f2a3114d20c107ca6
-SHA256: f3dfa48f60b5da53a3aa5852246f47acf45b4fabea1f54236323808e6ac3b4d4
-Section: 其他
-Description: An awesome MobileSubstrate tweak!!
-Author: XOS
-Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.xos.png
-Name: XOS
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.xos.json
-
-Package: com.Axs.xos
-Version: 1.4.8
-Architecture: iphoneos-arm64
-Maintainer: XOS
-Installed-Size: 2820
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.Axs.xos_1.4.8_iphoneos-arm64.deb
-Size: 854444
-MD5sum: 5032b43dc46bbb8b4b7a1b816372958f
-SHA1: a19989944713522fd4f8681edb28b53b570c5ad2
-SHA256: 59425766b1930ef41d5aba4b933942277099be57f334eb824b5271412d630511
-Section: 其他
-Description: An awesome MobileSubstrate tweak!!
-Author: XOS
-Icon: https://repo.qingye-repo.workers.dev/icons/com.Axs.xos.png
-Name: XOS
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.xos.json
-
-Package: com.Axs.xos
 Version: 1.5.1
 Architecture: iphoneos-arm64
 Maintainer: XOS
@@ -6492,28 +5698,6 @@ Name: 黄白助手(微信插件)-Rootless
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.HBWechatHelper.ailun.json
 
 Package: com.adlayer.roothide
-Version: 0.1.98+roothide
-Architecture: iphoneos-arm64e
-Maintainer: Flex 4 Beta Contributors
-Installed-Size: 3084
-Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
-Conflicts: com.adlayer.rootless
-Replaces: com.adlayer
-Provides: com.adlayer
-Filename: debs/com.adlayer.roothide-0.1.98+roothide-roothide.deb
-Size: 1886968
-MD5sum: c5cf9b5495606d718b6a4180bd13cdca
-SHA1: fe14209a54428119cd94899126ac210e8fb1117f
-SHA256: 612da50963ad5d9a714261d05788fd8b9eb14b5e715f18a2be7c03958b421f07
-Section: 终端与调试
-Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
-Tag: role::enduser
-Author: ColorBlack
-Icon: https://huayuarc.github.io/icon/AdLayer.png
-Name: Flex 4 Beta
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.adlayer.roothide.json
-
-Package: com.adlayer.roothide
 Version: 0.1.99+roothide
 Architecture: iphoneos-arm64e
 Maintainer: Flex 4 Beta Contributors
@@ -6534,28 +5718,6 @@ Author: ColorBlack
 Icon: https://huayuarc.github.io/icon/AdLayer.png
 Name: Flex 4 Beta
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.adlayer.roothide.json
-
-Package: com.adlayer.rootless
-Version: 0.1.98+rootless
-Architecture: iphoneos-arm64
-Maintainer: Flex 4 Beta Contributors
-Installed-Size: 3084
-Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit, libflex
-Conflicts: com.adlayer.roothide
-Replaces: com.adlayer
-Provides: com.adlayer
-Filename: debs/com.adlayer.rootless-0.1.98+rootless-rootless.deb
-Size: 1887028
-MD5sum: b9f8fde82860b161f211396a03729b82
-SHA1: 461b659bd9424ff54b3a343fcbff2496dd89b29a
-SHA256: 2a02a361b722da080ee203a4721ad3701e4732ee39c6ea38e9787f454e45a694
-Section: 终端与调试
-Description: Flex 4 Beta：越狱环境下的 UIKit 视图层级过滤与开屏倒计时辅助工具。
-Tag: role::enduser
-Author: ColorBlack
-Icon: https://huayuarc.github.io/icon/AdLayer.png
-Name: Flex 4 Beta
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.adlayer.rootless.json
 
 Package: com.adlayer.rootless
 Version: 0.1.99+rootless
@@ -6893,66 +6055,6 @@ Name: Axon
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.axon.json
 
 Package: com.axs.axsfont
-Version: 5.2.0-9
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 420
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.axsfont_5.2.0-9_iphoneos-arm64.deb
-Size: 29440
-MD5sum: 5327f3495ce5e6e7b4e3a955303822fc
-SHA1: 5d82f9edc7c7c58b8a4d768be0367b3a82a16633
-SHA256: 9b0b262a52630f6d04e555cf9d11377d9ac2eee5257f4e90e44c3ba15c8c321b
-Section: 主题与字体
-Description: 全局加载系统字体，直接插件面板导入字体，设置后，注销生效。省去烦人的挂载操作。
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/a-font.png
-Name: AxsFont
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.axsfont.json
-
-Package: com.axs.axsfont
-Version: 5.2.0-22
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 436
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.axsfont_5.2.0-22_iphoneos-arm64.deb
-Size: 32616
-MD5sum: bbd971503b32e69ee9b1ae86bd1d5ba2
-SHA1: a2ce0a1fccb6a5e2a546e7cc9ec916d147980ac0
-SHA256: ba144e9b70f26e0e98fa413851e54c071491ba1a234e8e5283aa019d23830a3b
-Section: 主题与字体
-Description: 全局加载系统字体，直接插件面板导入字体，设置后，部分用户需注销2次生效。
- * 1. 省去烦人的挂载操作
- * 2. 兼容BigTime锁屏大时间
- * 3. 插件面板"启用状态栏"关闭的时候，可兼容电话助手在状态栏添加的自定义时间布局不被打乱
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/a-font.png
-Name: AxsFont
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.axsfont.json
-
-Package: com.axs.axsfont
-Version: 5.2.0-26
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 436
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.axsfont_5.2.0-26_iphoneos-arm64.deb
-Size: 32942
-MD5sum: e3523ea74ba3f1188e13157ac42c39ca
-SHA1: aaa52ec91bfc1811659bb7ddfe23965c6c70d68a
-SHA256: 1fc5bc08c9c52d732076a4a11d65ac9471c4c94492dc50ce4d6812996fec5280
-Section: 主题与字体
-Description: 全局加载系统字体，直接插件面板导入字体，设置后，部分用户需注销2次生效。
- * 1. 省去烦人的挂载操作
- * 2. 兼容BigTime锁屏大时间
- * 3. 插件面板"启用状态栏"关闭的时候，可兼容电话助手在状态栏添加的自定义时间布局不被打乱
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/a-font.png
-Name: AxsFont
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.axsfont.json
-
-Package: com.axs.axsfont
 Version: 5.2.0-32
 Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
@@ -7005,54 +6107,6 @@ Author: Axs <qiaozhini000@163.com>
 Icon: https://axs66.github.io/pro/icon/axswidget.png
 Name: AxsWidget
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.axswidget-arm64e.json
-
-Package: com.axs.bigtime
-Version: 5.2.0-74
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 980
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
-Conflicts: com.axs.screenlocktime
-Filename: debs/com.axs.bigtime_5.2.0-74_iphoneos-arm64.deb
-Size: 135688
-MD5sum: df1e59309a6165cb14b27f40ac9de9b9
-SHA1: ceb6f946049029899426e74529c6807026389557
-SHA256: e16fa5b5a56beaf199c4ed4e72ab626cb45f7ccb7e55c983529831cb5414cd86
-Section: 锁屏
-Description: 一个简单的锁屏时钟插件，需要在“/var/mobile/Axs/字体素材”文件夹里面放入“axs66.otf"字体素材，才能生效。
- * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
- * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
- * 3.支持玻璃边缘、模糊、厚度和折射调节;
- * 4.支持浅色/深色染色强度与深浅模式覆盖;
- * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/bigtime.png
-Name: BigTime
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.bigtime.json
-
-Package: com.axs.bigtime
-Version: 5.2.0-80
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 1032
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
-Conflicts: com.axs.screenlocktime
-Filename: debs/com.axs.bigtime_5.2.0-80_iphoneos-arm64.deb
-Size: 144952
-MD5sum: 8815bab7f7b309763cdd267d893e56bd
-SHA1: 8ee387941f0ec80d647326ac9d3dceda43af895b
-SHA256: 5f98d4e97e2f2fa5238e5afd59e178bf6ebfdda8369b6649d4b0b04aa5b08204
-Section: 锁屏
-Description: 一个简单的锁屏时钟插件，支持在设置面板导入或选择 OTF、TTF 字体，素材目录为 /var/mobile/Axs/字体素材。
- * 1.锁屏大字时钟玻璃效果，隐藏系统时间（锁屏时）;
- * 2.支持锁屏时钟启用开关、帧率上限和垂直偏移调节;
- * 3.支持玻璃边缘、模糊、厚度和折射调节;
- * 4.支持浅色/深色染色强度与深浅模式覆盖;
- * 5.支持 iOS 16+ 可变字体粗细、大小、宽度、高度和柔和度调节。
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/bigtime.png
-Name: BigTime
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.bigtime.json
 
 Package: com.axs.bigtime
 Version: 5.2.0-81
@@ -7208,136 +6262,6 @@ Name: AxsClean
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.clean-arm64e.json
 
 Package: com.axs.clipboard
-Version: 5.2.0-98
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 824
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: debs/com.axs.clipboard_5.2.0-98_iphoneos-arm64.deb
-Size: 91372
-MD5sum: 8319588e91e09944b8d9650f5619370b
-SHA1: 48463457976fdf709d1b3951bb7edec61298a31e
-SHA256: 1ec59b12337c987757cbf1f9c809abbfb1328d968f47bf3a14797bf712d0f617
-Section: 键盘增强
-Description: 剪贴板管理器，支持自动保存文本和图片记录。
- 1. 支持自动粘贴，面板内一键复制/粘贴；
- 2. 支持多种激活方式：键盘预测栏、听写键、第三方手势插件；
- 3. 支持一键清空剪贴板；
- 4. 支持显示保存时间；
- 5. 支持收藏内容可以自定义排序；
- 6. 支持屏蔽iOS16+"粘贴自"横幅提示。
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/clipboard.png
-Name: Clipboard
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.clipboard.json
-
-Package: com.axs.clipboard
-Version: 5.2.0-110
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 944
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: debs/com.axs.clipboard_5.2.0-110_iphoneos-arm64.deb
-Size: 109900
-MD5sum: dbff16c9116887cb69b5f3e9c0ac19dc
-SHA1: 85fe07a5d299321b605f9508aa94ece562e95eb5
-SHA256: 3adeb7fd03f18c631e92e18625fb03c6cba34320cb3bed3bf5525d229d3b9d5d
-Section: 键盘增强
-Description: 剪贴板管理器，支持自动保存文本和图片记录。
- 1. 支持自动粘贴，面板内一键复制/粘贴；
- 2. 支持长按分词，独立复制；
- 3. 支持历史条数与显示行数设置；
- 4. 支持多种激活方式：键盘预测栏、听写键、第三方手势插件；
- 5. 支持一键清空剪贴板；
- 6. 支持显示保存时间；收藏内容可以自定义排序；
- 7. 支持屏蔽iOS16+"粘贴自"横幅提示。
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/clipboard.png
-Name: Clipboard
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.clipboard.json
-
-Package: com.axs.clipboard
-Version: 5.2.0-172
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 1136
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: debs/com.axs.clipboard_5.2.0-172_iphoneos-arm64.deb
-Size: 143828
-MD5sum: 6eecc98bd8034b75bfe230a34d5301b1
-SHA1: 7247c8bd38353f124cab0ba77e44c4b0963a6ab9
-SHA256: 893644887edb7ff477cbdaa6f5dfece82e13cb84570d52d76308de5771da7723
-Section: 键盘增强
-Description: 剪贴板管理器，支持自动保存文本和图片记录。
- 1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
- 2. 支持长按文字条目分词选取，独立复制选中词块；
- 3. 支持复制/粘贴音效反馈与触感反馈（可分别控制开关）；
- 4. 支持历史条数与内容预览行数设置；
- 5. 支持 4 种激活方式：听写键、编辑菜单、长按地球键、系统键盘上滑；
- 6. 支持内容过滤（全部/文本/链接/图片）、收藏夹拖拽排序、面板内容快捷搜索；
- 7. 支持显示保存时间和来源 App 图标，图片条目展示缩略图；
- 8. 支持深色/浅色模式自适应、全屏/抽屉切换、横屏全屏适配；
- 9. 支持屏蔽 iOS 16+ 粘贴横幅提示。
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/clipboard.png
-Name: Clipboard
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.clipboard.json
-
-Package: com.axs.clipboard
-Version: 5.2.0-175
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 1136
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: debs/com.axs.clipboard_5.2.0-175_iphoneos-arm64.deb
-Size: 144852
-MD5sum: a928cd613b3a9d0b42de957f65f69a2e
-SHA1: 2a63d3c6f36adee7349900b9649b4e187ffeea14
-SHA256: 22db46069c945673a3e1890a166ea99069cf06d07097165463f07adafeeac106
-Section: 键盘增强
-Description: 剪贴板管理器，支持自动保存文本和图片记录。
- 1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
- 2. 支持长按文字条目分词选取，独立复制选中词块；
- 3. 支持复制/粘贴音效反馈与触感反馈（可分别控制开关）；
- 4. 支持历史条数与内容预览行数设置；
- 5. 支持 4 种激活方式：听写键、编辑菜单、长按地球键、系统键盘上滑；
- 6. 支持内容过滤（全部/文本/链接/图片）、收藏夹拖拽排序、面板内容快捷搜索；
- 7. 支持显示保存时间和来源 App 图标，图片条目展示缩略图；
- 8. 支持深色/浅色模式自适应、全屏/抽屉切换、横屏全屏适配；
- 9. 支持屏蔽 iOS 16+ 粘贴横幅提示。
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/clipboard.png
-Name: Clipboard
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.clipboard.json
-
-Package: com.axs.clipboard
-Version: 5.2.0-178
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 1136
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: debs/com.axs.clipboard_5.2.0-178_iphoneos-arm64.deb
-Size: 145232
-MD5sum: 95892d56d0b4de79b9d77bd51edb0afd
-SHA1: 0d49ffb80c30fe633966830fa80a7f0bd6186150
-SHA256: 86f606d3a915ae7cef724cf9fa0e2edaea4271315f79c6947a19074175c845e7
-Section: 键盘增强
-Description: 剪贴板管理器，支持自动保存文本和图片记录。
- 1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
- 2. 支持长按文字条目分词选取，独立复制选中词块；
- 3. 支持复制/粘贴音效反馈与触感反馈（可分别控制开关）；
- 4. 支持历史条数与内容预览行数设置；
- 5. 支持 4 种激活方式：听写键、编辑菜单、长按地球键、系统键盘上滑；
- 6. 支持内容过滤（全部/文本/链接/图片）、收藏夹拖拽排序、面板内容快捷搜索；
- 7. 支持显示保存时间和来源 App 图标，图片条目展示缩略图；
- 8. 支持深色/浅色模式自适应、全屏/抽屉切换、横屏全屏适配；
- 9. 支持屏蔽 iOS 16+ 粘贴横幅提示。
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/clipboard.png
-Name: Clipboard
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.clipboard.json
-
-Package: com.axs.clipboard
 Version: 5.2.0-179
 Architecture: iphoneos-arm64
 Maintainer: Axs <qiaozhani000@163.com>
@@ -7472,185 +6396,6 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/debpush.png
 Name: DebPush
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.debpush.json
-
-Package: com.axs.duostatus
-Version: 5.2.0-19
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 464
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.duostatus_5.2.0-19_iphoneos-arm64.deb
-Size: 40600
-MD5sum: c7ff7b3a2ddf56a4265ce61813e1aaea
-SHA1: a121c65cac4f3848996ad5c037749c80756e0842
-SHA256: 2d89bfd693eff79b120bb791a1d816676b554544a6b0e5445548ed419bf6a813
-Section: 状态栏
-Description: 状态栏信号/网络/电量三合一圆环图标。
- * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
- * 2.全部取自系统真实数据，实时刷新（充电闪电、低电量、飞行模式、无服务）
- * 3.尺寸/位移/线宽/配色可调，改动即时生效，控制中心开合自动刷新
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/duostatus.png
-Name: DuoStatus
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.duostatus.json
-
-Package: com.axs.duostatus
-Version: 5.2.0-38
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 464
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.duostatus_5.2.0-38_iphoneos-arm64.deb
-Size: 46052
-MD5sum: e42c32ea76bcc19d617fbf7069815e48
-SHA1: 0a6c426b73755b9c5a20c96e3164ce6aae809f52
-SHA256: f301f2fadc1d4118e92f4aa69c88906b2cd42ba5219d45500d60aba1a9435299
-Section: 状态栏
-Description: 状态栏信号/网络/电量三合一圆环图标。
- * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
- * 2.全部取自系统真实数据，实时刷新（充电闪电、低电量、飞行模式、无服务）
- * 3.点按图标可展开系统原生图标，保持 3 秒后自动收回，期间再点按即续期
- * 4.前景色取系统样式对象（与原生图标同色），尺寸/位移/线宽/配色可调，改动即时生效
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/duostatus.png
-Name: DuoStatus
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.duostatus.json
-
-Package: com.axs.duostatus
-Version: 5.2.0-62
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 480
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.duostatus_5.2.0-62_iphoneos-arm64.deb
-Size: 47430
-MD5sum: 7262dcd4f8f0c9d994a34300b2515052
-SHA1: 375428667fa02ad93d00388e7e70cf68112b0fa6
-SHA256: 1d6fec1948c1f4efde6ded0470abfcecf787573a0d2f05f5e8268623c19d2604
-Section: 状态栏
-Description: 状态栏信号/网络/电量三合一圆环图标。
- * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
- * 2.全部取自系统真实数据，实时刷新（充电闪电、低电量、飞行模式、无服务）
- * 3.点按图标可展开系统原生图标，保持 3 秒后自动收回，期间再点按即续期
- * 4.前景色取系统样式对象（与原生图标同色），尺寸/位移/线宽/配色可调，改动即时生效
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/duostatus.png
-Name: DuoStatus
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.duostatus.json
-
-Package: com.axs.duostatus
-Version: 5.2.0-71
-Architecture: iphoneos-arm64
-Maintainer: Axs
-Installed-Size: 496
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.duostatus_5.2.0-71_iphoneos-arm64.deb
-Size: 48814
-MD5sum: 8b386446f2bb63064bee12d6c64adff1
-SHA1: c460f5ffec1af5d34827085b9c5bba3cac0738f9
-SHA256: 05c0042fa1b8669a9ef2f7b5570413e9bc441e258e48236056e183ffaed64166
-Section: 状态栏
-Description: 状态栏信号/网络/电量三合一圆环图标。
- * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
- * 2.全部取自系统真实数据，实时刷新（充电闪电、低电量、飞行模式、无服务）
- * 3.点按图标可展开系统原生图标，保持 2 秒后自动收回，期间再点按即续期
- * 4.前景色取系统样式对象（与原生图标同色），尺寸/位移/线宽/配色可调，改动即时生效
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/duostatus.png
-Name: DuoStatus
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.duostatus.json
-
-Package: com.axs.duostatus
-Version: 5.2.0-75
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 496
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.duostatus_5.2.0-75_iphoneos-arm64.deb
-Size: 49202
-MD5sum: 39a05858883f87475ac12f57f9b77ae5
-SHA1: b9637f9439d4b02345b618ff400e82fac2863bf4
-SHA256: 5d1c6c03be7de0dd10e69207acaadb4e5fc5e694a392a011272068d5d1a92d20
-Section: 状态栏
-Description: 状态栏信号/网络/电量三合一圆环图标。
- * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
- * 2.全部取自系统真实数据，实时刷新（充电闪电、低电量、飞行模式、无服务）
- * 3.点按图标可展开系统原生图标，保持 2 秒后自动收回，期间再点按即续期
- * 4.前景色取系统样式对象（与原生图标同色），尺寸/位移/线宽/配色可调，改动即时生效
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/duostatus.png
-Name: DuoStatus
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.duostatus.json
-
-Package: com.axs.duostatus
-Version: 5.2.0-82
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 496
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.duostatus_5.2.0-82_iphoneos-arm64.deb
-Size: 51102
-MD5sum: b1b72685e1d624b37b32f4668c362480
-SHA1: 3869dfb40eebe34c478b417f98607908d199440a
-SHA256: 17c4aefa0606fb6f0261a2865917497933f8f4effe73080b626119b4fb188e0c
-Section: 状态栏
-Description: 状态栏信号/网络/电量三合一圆环图标。
- * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
- * 2.全部取自系统真实数据，实时刷新（充电闪电、低电量红/黄、飞行模式、无服务、WiFi 按强度分档）
- * 3.点按图标可展开系统原生图标，保持 2 秒后自动收回，期间再点按即续期
- * 4.前景色取系统样式对象（与原生图标同色），尺寸/位移/线宽/配色可调，改动即时生效
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/duostatus.png
-Name: DuoStatus
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.duostatus.json
-
-Package: com.axs.duostatus
-Version: 5.2.0-96
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 496
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.duostatus_5.2.0-96_iphoneos-arm64.deb
-Size: 54298
-MD5sum: d4f2bd558457e49952eaa6fa2d26c48c
-SHA1: f2feb731f1b3cd612948a4d9be69572600b70090
-SHA256: 4fc94ade23bca6130d2b2b6e251daf7d0c6c3830c2911e4ccb5e4b04e97c8c65
-Section: 状态栏
-Description: 状态栏信号/网络/电量三合一圆环图标。
- * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
- * 2.全部取自系统真实数据，实时刷新
- * 3.点按图标可展开系统原生图标，保持 2 秒后自动收回
- * 4.支持自定义元素的尺寸/位移/线宽/配色等参数，改动即时生效
- * 5. 支持ios15.0~17.3.1系统
- * 6. 兼容电话助手
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/duostatus.png
-Name: DuoStatus
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.duostatus.json
-
-Package: com.axs.duostatus
-Version: 5.2.0-99
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 532
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.axs.duostatus_5.2.0-99_iphoneos-arm64.deb
-Size: 56618
-MD5sum: 2b74946bf2135bf35429e727bd215ff4
-SHA1: 40724b21303daa24ab96d75b80ad7a9c9d344587
-SHA256: fa6907e95a521f68d9695cba45e9ac44f400e99f0f82d2b36cb1ad9002ce7e42
-Section: 状态栏
-Description: 状态栏信号/网络/电量三合一圆环图标。
- * 1.圆环=电量、底部圆点=信号、环内=WiFi 或 5G/4G 制式
- * 2.全部取自系统真实数据，实时刷新
- * 3.点按图标可展开系统原生图标，保持 2 秒后自动收回
- * 4.支持自定义元素的尺寸/位移/线宽/配色等参数，改动即时生效
- * 5. 支持ios15.0~17.3.1系统
- * 6. 兼容电话助手
-Author: Axs <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/duostatus.png
-Name: DuoStatus
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.duostatus.json
 
 Package: com.axs.duostatus
 Version: 5.2.0-101
@@ -8305,43 +7050,6 @@ Name: ZZFilter
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.zzfilter.json
 
 Package: com.be-huge.floating-view
-Version: 1.5.7-1
-Architecture: iphoneos-arm64
-Maintainer: be-huge
-Installed-Size: 2692
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), com.opa334.altlist
-Filename: debs/com.be-huge.floating-view_1.5.7-1_iphoneos-arm64.deb
-Size: 641736
-MD5sum: 8282dd87c7170e17546ab02dc31d5c90
-SHA1: 28d352b701dc1572174794f13091d3023f90c532
-SHA256: 9ae4e9331a922fadd671474fa9311ef9952999f8d2c55f302e5d442279f1c199
-Section: 悬浮窗与多任务
-Description: 分屏，不必太复杂，一切从简即可。
-Author: be-huge
-Icon: https://huayuarc.github.io/icon/floating-view.jpg
-Name: floatingView
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.be-huge.floating-view-arm64.json
-
-Package: com.be-huge.floating-view
-Version: 1.5.7-1
-Architecture: iphoneos-arm64e
-Maintainer: be-huge
-Installed-Size: 2692
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), com.opa334.altlist
-Filename: debs/com.be-huge.floating-view_1.5.7-1_iphoneos-arm64e.deb
-Size: 628796
-MD5sum: f0320e76af1e76ad21abb10d3f44615a
-SHA1: 685c3b0ef2e8f811481c955c6b5c7a66be96c041
-SHA256: d94b2ba0b820d84265283edf34cb1b4129fd8393e83d2c0199965e3f4f3309a7
-Section: 悬浮窗与多任务
-Description: 分屏，不必太复杂，一切从简即可。
-Author: be-huge
-Icon: https://huayuarc.github.io/icon/floating-view.jpg
-Name: floatingView
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.be-huge.floating-view-arm64e.json
-
-Package: com.be-huge.floating-view
 Version: 1.6.0-6
 Architecture: iphoneos-arm64
 Maintainer: be-huge
@@ -8377,42 +7085,6 @@ Author: be-huge
 Icon: https://huayuarc.github.io/icon/floating-view.jpg
 Name: floatingView
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.be-huge.floating-view-arm64e.json
-
-Package: com.be-huge.insulation
-Version: 0.1.38.1
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 828
-Depends: firmware (>= 15.0)
-Filename: debs/com.be-huge.insulation_0.1.38.1_iphoneos-arm64.deb
-Size: 59776
-MD5sum: c87167d2c7b95cc3a85175dc693f99a2
-SHA1: f6d5b6642cf3f898044e435fea03d9db012bb24b
-SHA256: d56596b72ad8e8f8f280d37ed850dd8ea9653f4ab39a13924244b51d28efaeb1
-Section: 温控与刷新率
-Icon: https://repo.qingye-repo.workers.dev/icons/com.be-huge.insulation.png
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
-Author: be-huge & doimty
-Name: insulation
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.be-huge.insulation-arm64.json
-
-Package: com.be-huge.insulation
-Version: 0.1.38.1
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 780
-Depends: firmware (>= 15.0)
-Filename: debs/com.be-huge.insulation_0.1.38.1_iphoneos-arm64e.deb
-Size: 57016
-MD5sum: df362d9dd3d30862d392f5c37a281b3a
-SHA1: ca8813ffd8c112c74ba3135e93c77ec1065cd3c7
-SHA256: 2c4d2f60c12b3a9dd68cade9c96e6071900ba0793442fa4f5d0ea223ded635a3
-Section: 温控与刷新率
-Icon: https://repo.qingye-repo.workers.dev/icons/com.be-huge.insulation.png
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
-Author: be-huge & doimty
-Name: insulation
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.be-huge.insulation-arm64e.json
 
 Package: com.be-huge.tie-gesture
 Version: 1.0.0
@@ -10592,44 +9264,6 @@ Name: PicoBanner
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dao.picobanner-arm.json
 
 Package: com.dao.picobanner
-Version: 1.1
-Architecture: iphoneos-arm64
-Maintainer: daodao
-Installed-Size: 820
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Conflicts: love.litten.liddell, dev.traurige.liddell
-Filename: debs/PicoBanner(rootless)_1.1.deb
-Size: 127312
-MD5sum: 50e87c01477d2fe4ccb6dd61b53b17d1
-SHA1: 81d5d843329a48b4f8f2f8390872947631bd874e
-SHA256: 5132cde3f70c0bbdd724e2ef498aed377e50d14d303737c2abc6e942d4cbae71
-Section: 通知管理
-Icon: https://repo.qingye-repo.workers.dev/icons/com.dao.picobanner.png
-Description: 样式丰富多彩的小巧通知横幅。
-Author: daodao
-Name: PicoBanner(rootless)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dao.picobanner-arm64.json
-
-Package: com.dao.picobanner
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: daodao
-Installed-Size: 820
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Conflicts: love.litten.liddell, dev.traurige.liddell
-Filename: debs/PicoBanner(RootHide)_1.1.deb
-Size: 126052
-MD5sum: a46f8bef0f0904a6632d7e3b4a6e3d38
-SHA1: ea9db72b14ab11714fb229e7270037e32992059a
-SHA256: fe9495e0da22445ee1a63a816e2a52416f9da3057fa5ac2856c9e7dd23856e04
-Section: 通知管理
-Icon: https://repo.qingye-repo.workers.dev/icons/com.dao.picobanner.png
-Description: 样式丰富多彩的小巧通知横幅。
-Author: daodao
-Name: PicoBanner(RootHide)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dao.picobanner-arm64e.json
-
-Package: com.dao.picobanner
 Version: 1.2
 Architecture: iphoneos-arm
 Maintainer: daodao
@@ -11021,101 +9655,6 @@ Name: NR Manager
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.doimty.nrmanager-arm64e.json
 
 Package: com.doimty.promotion
-Version: 1.0.6
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 252
-Depends: mobilesubstrate
-Filename: debs/com.doimty.promotion_1.0.6_iphoneos-arm64.deb
-Size: 26068
-MD5sum: 3e73705a9d6b2498de1824e478d051cb
-SHA1: a6f05b168c76f1931759c9043dfea3b59a48d801
-SHA256: e0e50fb8d7ef61ce87020d1cf4a7c86c2deb8c779d7e43e37aa32a1c391d434c
-Section: 温控与刷新率
-Icon: https://repo.qingye-repo.workers.dev/icons/com.doimty.promotion.png
-Description: 强制全局 120Hz ProMotion 刷新率，解除系统 80Hz 限制。仅支持 iPhone 13 Pro 及以上。
-Tag: supports::roothide
-Author: doimty
-Name: ProMotion 120Hz
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.doimty.promotion-arm64.json
-
-Package: com.doimty.promotion
-Version: 1.0.6
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 236
-Depends: mobilesubstrate
-Filename: debs/com.doimty.promotion_1.0.6_iphoneos-arm64e.deb
-Size: 24660
-MD5sum: 3876f5e7061820f8fed9e3c9fd7b9a3a
-SHA1: 91958f135384a97ff8e365c4e0f8bdb1e8b40e53
-SHA256: 3973981313eacbf905ccd5d24f8b344552a0c9698f36d4d5a549e029581dd403
-Section: 温控与刷新率
-Icon: https://repo.qingye-repo.workers.dev/icons/com.doimty.promotion.png
-Description: 强制全局 120Hz ProMotion 刷新率，解除系统 80Hz 限制。仅支持 iPhone 13 Pro 及以上。
-Tag: supports::roothide
-Author: doimty
-Name: ProMotion 120Hz
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.doimty.promotion-arm64e.json
-
-Package: com.doimty.promotion
-Version: 1.0.7
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 236
-Depends: mobilesubstrate
-Filename: debs/com.doimty.promotion_1.0.7_iphoneos-arm64.deb
-Size: 25432
-MD5sum: fe014fd686cfe4e3da79271752c407f0
-SHA1: b543807a4ad3c6bbbf5bb2c689c83bf6bc20ef35
-SHA256: bde73321d5cc5bd9d2d1a68c137079e4199cf2896038205d6ff4d4faaa5c611c
-Section: 温控与刷新率
-Icon: https://repo.qingye-repo.workers.dev/icons/com.doimty.promotion.png
-Description: Enables full 120Hz ProMotion by overriding the system 80Hz refresh-rate cap. Requires iPhone 13 Pro or later.
-Tag: supports::roothide
-Author: doimty
-Name: ProMotion 120Hz
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.doimty.promotion-arm64.json
-
-Package: com.doimty.promotion
-Version: 1.0.7
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 236
-Depends: mobilesubstrate
-Filename: debs/com.doimty.promotion_1.0.7_iphoneos-arm64e.deb
-Size: 25376
-MD5sum: a9cbace58f527d65724b44bba3ba59e6
-SHA1: 7725a56b1ad38215a9dc4a3bb7031dc6e3f6859e
-SHA256: cd3f8ac35b617139f9b8b9f60c75f7c2d4fb3a721858a51cae3e54bed69d0e11
-Section: 温控与刷新率
-Icon: https://repo.qingye-repo.workers.dev/icons/com.doimty.promotion.png
-Description: Enables full 120Hz ProMotion by overriding the system 80Hz refresh-rate cap. Requires iPhone 13 Pro or later.
-Tag: supports::roothide
-Author: doimty
-Name: ProMotion 120Hz
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.doimty.promotion-arm64e.json
-
-Package: com.doimty.promotion
-Version: 1.0.8
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 236
-Depends: mobilesubstrate
-Filename: debs/com.doimty.promotion_1.0.8_iphoneos-arm64e.deb
-Size: 26080
-MD5sum: 9c17d0db8408aa0ee6aa6db50c354568
-SHA1: d223f9e357d967b4c077724cbbff6b8829081d77
-SHA256: ba8069fb87bcf1266be8d4eccea1fe9dd198f4e19d00336b5637e21376369e2d
-Section: 温控与刷新率
-Icon: https://repo.qingye-repo.workers.dev/icons/com.doimty.promotion.png
-Description: Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13 Pro and above only.
-Tag: supports::roothide
-Author: doimty
-Name: ProMotion 120Hz
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.doimty.promotion-arm64e.json
-
-Package: com.doimty.promotion
 Version: 1.0.11
 Architecture: iphoneos-arm64e
 Maintainer: doimty
@@ -11132,7 +9671,7 @@ Description: Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13
 Tag: supports::roothide
 Author: doimty
 Name: ProMotion 120Hz
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.doimty.promotion-arm64e.json
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.doimty.promotion.json
 
 Package: com.duo.themelab
 Version: 1.8.2
@@ -11283,25 +9822,6 @@ Author: Ivano Bilenchi
 Icon: https://axs66.github.io/pro/icon/iCleanerPro.png
 Name: iCleaner Pro 小扫把
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.exile90.icleanerpro.json
-
-Package: com.fluoxetine.jumor
-Version: 1.0.4
-Architecture: iphoneos-arm64e
-Maintainer: Fluoxetine <1103945342@qq.com>
-Installed-Size: 1361
-Depends: ldid, ellekit
-Replaces: com.opa334.trollstorelite
-Filename: debs/com.fluoxetine.jumor_1.0.4_iphoneos-arm64e.deb
-Size: 592146
-MD5sum: 20794d003aada8d04e7184672c35d9d8
-SHA1: 9a1cfa18fc748317a351dbdfaba15f1e2dd41e8e
-SHA256: 1b706cc5a3209f0eebf6e4b14508757eac11919d4b7de1174575721c34e94e97
-Section: 包管理与安装
-Icon: https://repo.qingye-repo.workers.dev/icons/com.fluoxetine.jumor.png
-Description: 巨魔R由Fluoxetine为Relaxin越狱特别制作。支持免签安装IPA,Tipa应用。支持注入任意dylib和deb插件。Bug反馈及意见建议:1103945342@qq.com。感谢Relaxin越狱，感谢opa334。
-Author: Fluoxetine为Relaxin越狱特别制作
-Name: 巨魔R
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.fluoxetine.jumor.json
 
 Package: com.ginsu.ytmusicultimate
 Version: 2.3.1
@@ -13435,60 +11955,6 @@ Name: K2gecamen
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.m4fn3.k2gecamen-arm64e.json
 
 Package: com.m4fn3.myrtle
-Version: 1.4.0
-Architecture: iphoneos-arm
-Maintainer: mafu
-Installed-Size: 15320
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.m4fn3.myrtle_1.4.0_iphoneos-arm.deb
-Size: 4623256
-MD5sum: 27c029e009ec51b34c4093bd022484c2
-SHA1: 12edb08242d66707538c0c89e4472af355c72290
-SHA256: 71bda4545b1cbf3f7e916f746a3fab4945307d5ff69b680287e48997cf4c73c3
-Section: 悬浮窗与多任务
-Description: Ultimate control over your device through multitasking.
-Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
-Name: Myrtle
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.m4fn3.myrtle-arm.json
-
-Package: com.m4fn3.myrtle
-Version: 1.4.0
-Architecture: iphoneos-arm64
-Maintainer: mafu
-Installed-Size: 15272
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.m4fn3.myrtle_1.4.0_iphoneos-arm64.deb
-Size: 4595800
-MD5sum: 8617128b6296f61931a728393b5ef729
-SHA1: 2859d51ba34f604e551cf168af8ac2c6763321d6
-SHA256: 21fabbb4cd2ce82127361c8630c59977ebc345ee6da993117924e1be1b2d836f
-Section: 悬浮窗与多任务
-Description: Ultimate control over your device through multitasking.
-Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
-Name: Myrtle
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.m4fn3.myrtle-arm64.json
-
-Package: com.m4fn3.myrtle
-Version: 1.4.0
-Architecture: iphoneos-arm64e
-Maintainer: mafu
-Installed-Size: 15352
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/com.m4fn3.myrtle_1.4.0_iphoneos-arm64e.deb
-Size: 4535684
-MD5sum: 51cb4db44acf82528c57c3399fa7dda8
-SHA1: 239bbf4b6f16e4ebb693b92462cf5755b4ab2853
-SHA256: 80df6e355cee6c14d3f7b9587b4f12ef3034b8300df28bc6459e7cc570ce19c8
-Section: 悬浮窗与多任务
-Description: Ultimate control over your device through multitasking.
-Author: mafu
-Icon: https://m4fn3.github.io/repo/web/images/Myrtle.png
-Name: Myrtle
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.m4fn3.myrtle-arm64e.json
-
-Package: com.m4fn3.myrtle
 Version: 1.4.1
 Architecture: iphoneos-arm64
 Maintainer: mafu
@@ -13802,24 +12268,6 @@ Architecture: iphoneos-arm64
 Maintainer: mlgm
 Installed-Size: 6384
 Depends: firmware (>= 15.0)
-Filename: debs/com.mlgm.idata-1.0-rootless.deb
-Size: 2058276
-MD5sum: c6a201eb36f96e5c96424873822ee6d6
-SHA1: 08b803521dd3360cb66dfc624c4d8d80653bacfe
-SHA256: 4fd51a666baf2c628e4354e391068a94fc1285748784c025401c151547f61f39
-Section: 文件管理
-Description: 应用、插件数据管理工具，一键备份/恢复
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/idata.png
-Name: iData
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.idata-arm64.json
-
-Package: com.mlgm.idata
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: mlgm
-Installed-Size: 6384
-Depends: firmware (>= 15.0)
 Filename: debs/com.mlgm.idata_1.0_iphoneos-arm64.deb
 Size: 2055580
 MD5sum: 2847e949b94ff3497853169465eae7c7
@@ -13838,65 +12286,11 @@ Architecture: iphoneos-arm64e
 Maintainer: mlgm
 Installed-Size: 6384
 Depends: firmware (>= 15.0)
-Filename: debs/com.mlgm.idata-1.0-roothide.deb
-Size: 2056032
-MD5sum: ef7586d7a88ab2613cc9231452bb870f
-SHA1: 5ff59cd8adec29fb48af195addfaff61576eb891
-SHA256: 2588de6f091e469bfd345cec81078094f8eed35ab3def8eee66d33b870e27e76
-Section: 文件管理
-Description: 应用、插件数据管理工具，一键备份/恢复
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/idata.png
-Name: iData
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.idata-arm64e.json
-
-Package: com.mlgm.idata
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: mlgm
-Installed-Size: 6384
-Depends: firmware (>= 15.0)
 Filename: debs/com.mlgm.idata_1.0_iphoneos-arm64e.deb
 Size: 2056198
 MD5sum: 50808d720703ab5df87a3bb75971d44a
 SHA1: 244cab5fe6ac707b9a479afb93c42a9788a3aff7
 SHA256: 1fd72158e126d16072673cb929c6b66a91aea5c1201f9f5fbdb0a0310b7582de
-Section: 文件管理
-Description: 应用、插件数据管理工具，一键备份/恢复
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/idata.png
-Name: iData
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.idata-arm64e.json
-
-Package: com.mlgm.idata
-Version: 1.1
-Architecture: iphoneos-arm64
-Maintainer: mlgm
-Installed-Size: 6648
-Depends: firmware (>= 15.0)
-Filename: debs/com.mlgm.idata-1.1-rootless.deb
-Size: 2113860
-MD5sum: 1fa0a1ff8585d94ec3390c92b1851e6c
-SHA1: d5af00dd69c18e3658c93e07b4695e60855b48aa
-SHA256: 59e2d371bac6f8e7ba6342bb04acc1c384e3ffffd49b959254fa978e0c759ca6
-Section: 文件管理
-Description: 应用、插件数据管理工具，一键备份/恢复
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/idata.png
-Name: iData
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.idata-arm64.json
-
-Package: com.mlgm.idata
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: mlgm
-Installed-Size: 6648
-Depends: firmware (>= 15.0)
-Filename: debs/com.mlgm.idata-1.1-roothide.deb
-Size: 2114316
-MD5sum: 7399ec281b7cf236d7b873132e73918e
-SHA1: 84496c0be399d323f7499d47707f8ddf1711e60c
-SHA256: 749eda9355c2d83d97b56bcde9c966bf1cc5970015a10c97e838a00b5cbc5c89
 Section: 文件管理
 Description: 应用、插件数据管理工具，一键备份/恢复
 Author: mlgm
@@ -13946,24 +12340,6 @@ Architecture: iphoneos-arm64
 Maintainer: mlgm
 Installed-Size: 2364
 Depends: firmware (>= 15.0)
-Filename: debs/com.mlgm.ilog-1.0-rootless.deb
-Size: 1514340
-MD5sum: 4c260bd0af87480aa6d328d79c60c279
-SHA1: 66f84e9eab291ca5bcadb9ea8ff84f38ebb6692e
-SHA256: c9e3852d67315cbcc817a1f17f800aec5dff2ab9b0445d8950019e446964173a
-Section: 终端与调试
-Description: 查看、预览、分享和清理 iOS 日志
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/ilog.png
-Name: iLog
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.ilog-arm64.json
-
-Package: com.mlgm.ilog
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: mlgm
-Installed-Size: 2364
-Depends: firmware (>= 15.0)
 Filename: debs/com.mlgm.ilog_1.0_iphoneos-arm64.deb
 Size: 1514268
 MD5sum: 3959f13a45953d95aa4c7833076232b8
@@ -13982,65 +12358,11 @@ Architecture: iphoneos-arm64e
 Maintainer: mlgm
 Installed-Size: 2364
 Depends: firmware (>= 15.0)
-Filename: debs/com.mlgm.ilog-1.0-roothide.deb
-Size: 1514580
-MD5sum: fd96f36e459858822b1516cdc16c8a91
-SHA1: 2b18008e30d897d86fdd1a7e8933eb8276969ef5
-SHA256: fdd5ac3e9d9e0a8a10fc81fc16993345461e944fa712e94063a8dc59b7a350e0
-Section: 终端与调试
-Description: 查看、预览、分享和清理 iOS 日志
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/ilog.png
-Name: iLog
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.ilog-arm64e.json
-
-Package: com.mlgm.ilog
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: mlgm
-Installed-Size: 2364
-Depends: firmware (>= 15.0)
 Filename: debs/com.mlgm.ilog_1.0_iphoneos-arm64e.deb
 Size: 1514134
 MD5sum: 78200b9c58947d3f073086809a153c2b
 SHA1: 74efbd1861ff796365447830f80e7580de3c5f5b
 SHA256: 6135ae1a7771ed9962d531eb32faecb0abcf49d16bd1399465a296fd50d2ac3f
-Section: 终端与调试
-Description: 查看、预览、分享和清理 iOS 日志
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/ilog.png
-Name: iLog
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.ilog-arm64e.json
-
-Package: com.mlgm.ilog
-Version: 1.1
-Architecture: iphoneos-arm64
-Maintainer: mlgm
-Installed-Size: 2516
-Depends: firmware (>= 15.0)
-Filename: debs/com.mlgm.ilog-1.1-rootless.deb
-Size: 1553964
-MD5sum: 0e74c351c3729b3d7124f1adaa4537f3
-SHA1: 93963401afbd022dec44e4f2e1bb4a9ce3999e2e
-SHA256: bd89493c10c5c976d3c5cf6746faa271729188b15a5599ce9afd33e37ddb0c7f
-Section: 终端与调试
-Description: 查看、预览、分享和清理 iOS 日志
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/ilog.png
-Name: iLog
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mlgm.ilog-arm64.json
-
-Package: com.mlgm.ilog
-Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: mlgm
-Installed-Size: 2516
-Depends: firmware (>= 15.0)
-Filename: debs/com.mlgm.ilog-1.1-roothide.deb
-Size: 1553652
-MD5sum: ef9fc4b2aa799c06dd3586a5da1e198e
-SHA1: 2257ee3988e32cafa074bfa96bd01ae91393f8ec
-SHA256: 645bd90e9c5792cc6a63bbc68f5a427642fecf6a7763130d8bb2247bffd8677b
 Section: 终端与调试
 Description: 查看、预览、分享和清理 iOS 日志
 Author: mlgm
@@ -14830,49 +13152,6 @@ Depiction: https://axs66.github.io/pro
 Icon: https://axs66.github.io/pro/icon/harlemshakereborn.png
 Name: HarlemShake桌面图标舞动
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.pkgfiles.harlemshakereborn.json
-
-Package: com.ps.recordpauses
-Version: 2.0.3
-Architecture: iphoneos-arm64
-Maintainer: PoomSmart
-Installed-Size: 168
-Depends: mobilesubstrate, firmware (>= 14.0), firmware (<< 18.0)
-Conflicts: org.thebigboss.recordpause, com.spicat.recordpause, com.ps.recordpause
-Replaces: org.thebigboss.recordpause, com.spicat.recordpause, com.ps.recordpause
-Provides: org.thebigboss.recordpause, com.spicat.recordpause,com.ps.recordpause
-Filename: debs/com.ps.recordpauses_2.0.3_iphoneos-arm64.deb
-Size: 10168
-MD5sum: 76cedc66136d64f842a759bc4eb42a04
-SHA1: 347970b78428c3fd056ec08ac038d5f3defc8be3
-SHA256: 85df3e4de99b4c39195421508ae626991334edc8f74f16b9cea0ad52ce7a0e5b
-Section: 录屏
-Description: 录像暂停 Pause/resume video recording in iOS Camera app.
-Author: PoomSmart
-Icon: https://TrollStoreX.Github.io/sileodepiction/repo_pic/camera.png
-Name: 录像暂停 RecordPause
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ps.recordpauses-arm64.json
-
-Package: com.ps.recordpauses
-Version: 2.0.3
-Architecture: iphoneos-arm64e
-Maintainer: PoomSmart
-Installed-Size: 168
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 14.0), firmware (<< 18.0)
-Conflicts: org.thebigboss.recordpause, com.spicat.recordpause, com.ps.recordpause
-Replaces: org.thebigboss.recordpause, com.spicat.recordpause, com.ps.recordpause
-Provides: org.thebigboss.recordpause, com.spicat.recordpause,com.ps.recordpause
-Filename: debs/com.ps.recordpauses_2.0.3_iphoneos-arm64e.deb
-Size: 14110
-MD5sum: 3b0e765faa529846dce074600e9dd4b1
-SHA1: 28588b1ebdfbe4fb0075ff9a43a60c0b6bc6ee89
-SHA256: 6de5641f3392fde73b477a5d94e3914e89393d27dc14fa6111293c9c47a37626
-Section: 录屏
-Description: 录像暂停 Pause/resume video recording in iOS Camera app.
-Author: PoomSmart
-Icon: https://TrollStoreX.Github.io/sileodepiction/repo_pic/camera.png
-Name: 录像暂停 RecordPause
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ps.recordpauses-arm64e.json
 
 Package: com.qimiao.WCRefine
 Version: 2.1-9
@@ -15859,24 +14138,6 @@ Icon: https://media.havoc.app/672ab6f3a80bcf5e2e0abe8c?w=1920&q=75
 Name: Immortalizer
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sergy.immortalizer-arm64e.json
 
-Package: com.sini.3dappversionspoofer
-Version: 2.1.1
-Architecture: iphoneos-arm64
-Maintainer: 0xkuj
-Installed-Size: 408
-Depends: com.opa334.altlist
-Filename: debs/com.sini.3dappversionspoofer_2.1.1_iphoneos-arm64.deb
-Size: 60180
-MD5sum: a7d5e9c1bc45d0aed8a2f46fb82584d3
-SHA1: f6106b01c03a1898d2fdea260cbe897cc50b56b5
-SHA256: c1986cc0f6a18e29fb897e044b547202ce9188d0c3d2780627973d35c0598631
-Section: 破解与内购
-Description: 暂无汉化
-Author: 0xkuj
-Icon: https://repo.qingye-repo.workers.dev/icons/com.sini.3dappversionspoofer.png
-Name: 3DAppVersionSpoofer(rootless)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.3dappversionspoofer.json
-
 Package: com.sini.3dnetworkfixer
 Version: 1.1-8
 Architecture: iphoneos-arm64
@@ -15983,24 +14244,6 @@ Icon: https://sini921.github.io/repo/sileodepiction/icon/adsspee.png
 Name: VideoAdsSpeed(rootless)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.adsspee.json
 
-Package: com.sini.afhook.app
-Version: 3.5.0
-Architecture: iphoneos-arm64
-Maintainer: BigBoss <bigboss@thebigboss.org>
-Installed-Size: 1024
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
-Filename: debs/com.sini.afhook.app_3.5.0_iphoneos-arm64.deb
-Size: 157960
-MD5sum: de03f60388757c9a07739af31a38ed75
-SHA1: 93ddf2a1b80d6d6a4b27fccdd039e72cd5c45225
-SHA256: cdb9502a39f2a1a29fabb280e90f1e4a3e0f340368707fbe233e433b64033d3e
-Section: 应用增强
-Description: 季伯毅要求备份这个
-Author: 小哥哥 <zhulongfei28@gmail.com>
-Icon: https://sini921.github.io/repo/sileodepiction/icon/afhook.png
-Name: 改个应用(rootless)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.afhook.app.json
-
 Package: com.sini.airpodscompanion
 Version: 1.5
 Architecture: iphoneos-arm64
@@ -16054,42 +14297,6 @@ Author: MTAC
 Icon: https://repo.qingye-repo.workers.dev/icons/com.sini.alpine.png
 Name: Alpine(rootless)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.alpine.json
-
-Package: com.sini.appdata
-Version: 1.4.1
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 14408
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.sini.appdata_1.4.1_iphoneos-arm64.deb
-Size: 4647156
-MD5sum: ab8550365308d1cb5f061e3d6ca57db0
-SHA1: 53793893714426be4b9ec948e1ba457f5047133e
-SHA256: 00c42698e8659a739ac02514581b824f937b18cdfc29987851536155bca1b70f
-Section: 性能监测
-Description: 桌面图标上滑或下滑或3D长按菜单选择即可唤出图标应用数据快捷工具，此版本由站长完整汉化并修改优化。修改优化:增加简单版降级应用，增加可选向下滑动唤出，增加查看应用加密状态，增加面板可选去除面板分割线，增加长按面板图标以安全模式启动，修改原版卸载应用为真实卸载不保留数据，修改原版清除缓存后未同步刷新总数据显示问题，修复原版更多信息页面长按复制的信息错误问题，修改原版重置数据为包括重置程序组内文件夹数据，修改原版重置数据栏数据大小显示为包括程序组内文件夹数据，修改原版重置数据后未同步刷新缓存数据显示和权限个数显示问题，修改原版在非AppStore中下载的应用唤出时无法使用重置数据/重置权限/卸载应用(修改后仅在系统应用上禁止)
-Author: Fouad Raheb
-Icon: https://sini921.github.io/repo/sileodepiction/icon/appdata.png
-Name: AppData(rootless)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.appdata.json
-
-Package: com.sini.appdata
-Version: 1.4.7
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 5156
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.sini.appdata_1.4.7_iphoneos-arm64.deb
-Size: 1499088
-MD5sum: 2e101f72f921a5c03a0ec18ce34e7bc1
-SHA1: 079fd8fad64b71e21b01874d0507341aed839e56
-SHA256: fc0b6deb903a3359a9f7eb7993e5a581382fb2bbe1b8f39feef922b4f4a737ae
-Section: 性能监测
-Description: 从主屏幕查看和管理应用程序数据
-Author: Fouad Raheb
-Icon: https://sini921.github.io/repo/sileodepiction/icon/appdata.png
-Name: AppData(rootless)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.appdata.json
 
 Package: com.sini.applecard
 Version: 0.1
@@ -16178,24 +14385,6 @@ Author: MiRO 来了老弟
 Icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
 Name: 相册画中画(rootless)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.avphotos.json
-
-Package: com.sini.awemedisablebar
-Version: 1.1-6
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 708
-Depends: firmware (>= 12.0), mobilesubstrate
-Filename: debs/com.sini.awemedisablebar_1.1-6_iphoneos-arm64.deb
-Size: 304740
-MD5sum: c82d04041b6d37bb376e5e2f9bb3642a
-SHA1: a861604e7bf6627687ed4d5921106d4a3dc99b6e
-SHA256: 86b7faa4b2324b07b00a6e53c14d7170ca2dc2d27606c0fff8f11ff0da356490
-Section: 抖音插件
-Description: 禁用顶部/底部/右侧选项卡按钮。仅在30.3.0及以上版本上测试
-Author: Netskao
-Icon: https://sini921.github.io/repo/sileodepiction/icon/dy.png
-Name: AwemeDisableBar(rootless)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.awemedisablebar.json
 
 Package: com.sini.baiduhook
 Version: 1.5.5
@@ -16430,23 +14619,6 @@ Icon: https://repo.qingye-repo.workers.dev/icons/com.sini.cornbar.png
 Name: CornBar(rootless)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.cornbar.json
 
-Package: com.sini.db
-Version: 1.0-4
-Architecture: iphoneos-arm64
-Maintainer: Beanbuns
-Depends: mobilesubstrate
-Filename: debs/com.sini.db_1.0-4_iphoneos-arm64.deb
-Size: 638552
-MD5sum: bd706202392109900f8e2a88d5c2cb54
-SHA1: 42c8f20c53bfa5d04d20d89e7da016360bd43489
-SHA256: 4f69d930fbd3ada19a2923fcf7cf96b50e3dccf746da04542cd7d80dec08a106
-Section: 抖音插件
-Description: 豆包助手(DouYin)抖音项目（仅供逆向学习），给自己的小抖音添加一些小功能
-Author: Beanbuns
-Icon: https://sini921.github.io/repo/sileodepiction/icon/db.png
-Name: 豆包助手(rootless)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.db.json
-
 Package: com.sini.deletephotoscompletely-rootless
 Version: 1.2-2
 Architecture: iphoneos-arm64
@@ -16500,24 +14672,6 @@ Author: Netskao
 Icon: https://sini921.github.io/repo/sileodepiction/icon/sileopink.png
 Name: DisableBottomBarLRSwipe(rootless)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.disablebottombarlrswipe.json
-
-Package: com.sini.dismissalert
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: lenglengyu <lenglengyu@126.com>
-Installed-Size: 620
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.sini.dismissalert_1.0.0_iphoneos-arm64.deb
-Size: 108256
-MD5sum: 4181c490482144d9a1f5b92837be7205
-SHA1: 9f483049d111004dbcadcefc2a70b58609e39835
-SHA256: 04dbf0dfe29032120360c1ab29933fda5ef3b0acfdc6d5e89ad964931811d415
-Section: 系统工具
-Description: 强制取消系统弹窗，如授权弹窗、app签名到期弹窗等等。
-Author: lenglengyu
-Icon: https://sini921.github.io/repo/sileodepiction/icon/miss.png
-Name: DismissAlert(rootless)
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sini.dismissalert.json
 
 Package: com.sini.fightenegery
 Version: 1.0.0
@@ -17411,61 +15565,6 @@ Icon: https://s1.imagehub.cc/images/2025/02/16/6184f5a172c0da2db10df7ddce6977bc.
 Name: SnowBoard
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.spark.snowboard.json
 
-Package: com.subdiox.storeswitcher2
-Version: 1.0.1
-Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 216
-Depends: firmware (>= 11), mobilesubstrate
-Filename: debs/com.subdiox.storeswitcher2_1.0.1_iphoneos-arm.deb
-Size: 23052
-MD5sum: 94beced2f9446a72554c405623785e33
-SHA1: 6ef28474d5759b9e7fa24691fe468b832371eb2e
-SHA256: 724890010d653cffe6ed652db4af98f9af71d0a9d575b225c730b9b753c0d418
-Section: 破解与内购
-Icon: https://repo.qingye-repo.workers.dev/icons/com.subdiox.storeswitcher2.png
-Description: Adds a button to switch account in App Store account page on iOS 11+.
-Author: subdiox
-Name: StoreSwitcher 2
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.subdiox.storeswitcher2-arm.json
-
-Package: com.subdiox.storeswitcher2
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 216
-Depends: firmware (>= 11), mobilesubstrate
-Filename: debs/com.subdiox.storeswitcher2_1.0.1_iphoneos-arm64.deb
-Size: 22992
-MD5sum: a32a1007054a39ae4c84668c780e21c8
-SHA1: 5b06f03ab59cd26887ac39ad62001274bcd10c96
-SHA256: 8ad13e59c9932df26dfcc8c1acaaa0fe525f4a1ec81c642732f2d61d55e8c5b4
-Section: 破解与内购
-Icon: https://repo.qingye-repo.workers.dev/icons/com.subdiox.storeswitcher2.png
-Description: Adds a button to switch account in App Store account page on iOS 11+.
-Author: subdiox
-Name: StoreSwitcher 2
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.subdiox.storeswitcher2-arm64.json
-
-Package: com.subdiox.storeswitcher2
-Version: 1.0.1
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 216
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: firmware (>= 11), mobilesubstrate
-Filename: debs/com.subdiox.storeswitcher2_1.0.1_iphoneos-arm64e.deb
-Size: 32470
-MD5sum: 751fbfa772cbfe86ed9d40af75001984
-SHA1: a84e54f6ef59b191f6302f28ec8cd386f47056e8
-SHA256: 0e11daf259d6aac2e33c750ffbd7a88edd5cfdc81910cfe865369d892903caf3
-Section: 破解与内购
-Icon: https://repo.qingye-repo.workers.dev/icons/com.subdiox.storeswitcher2.png
-Description: Adds a button to switch account in App Store account page on iOS 11+.
-Author: subdiox
-Name: StoreSwitcher 2
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.subdiox.storeswitcher2-arm64e.json
-
 Package: com.sunshinesong.dynamic-notifier
 Version: 1.0.4
 Architecture: iphoneos-arm64
@@ -17501,25 +15600,6 @@ Author: sunshinesong
 Icon: https://axs66.github.io/pro/icon/notifier.png
 Name: native-island-notifier灵动岛
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sunshinesong.native-island.json
-
-Package: com.sunshinesong.split-view-pro
-Version: 1.1.6
-Architecture: iphoneos-arm64
-Maintainer: sunshinesong
-Installed-Size: 13648
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: debs/com.sunshinesong.split-view-pro_1.1.6_iphoneos-arm64.deb
-Size: 3482196
-MD5sum: f9446e3114909754f0f23d4a4a3321da
-SHA1: 69cc3326eb439e3563755ae63fe17343878963a4
-SHA256: 66ff6e82d231ee893f7fca625dc3c5f7aff5b320fd32848cb3a8b70b8da939f7
-Section: 分屏
-Description: 分屏，不必太复杂，一切从简即可。
-Author: sunshinesong
-Icon: https://axs66.github.io/pro/icon/split.png
-Name: split-view-pro
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sunshinesong.split-view-pro.json
-Ts: sp-sss
 
 Package: com.susu.fuckwechatads
 Version: 1.0.2
@@ -19344,96 +17424,6 @@ Author: daniel
 Name: Batman (roothide)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/daniel.batman.json
 
-Package: dev.mineek.appstoretroller
-Version: 0.0.2-1+debug
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 212
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/dev.mineek.appstoretroller_0.0.2-1+debug_iphoneos-arm64.deb
-Size: 14284
-MD5sum: d7511656cd3bdf744cda2c824fe3cbdf
-SHA1: a0903bfadeb76ebcfd025adda30b591168fe1a66
-SHA256: f0e4b4bca179f0ad7a1c916ff7f99efe617a3036a8ff1c50e0c8f33ab1ef40d1
-Section: 破解与内购
-Icon: https://repo.qingye-repo.workers.dev/icons/dev.mineek.appstoretroller.png
-Description: An awesome MobileSubstrate tweak! 将设置移至桌面AppStore长按快捷菜单
-Author: Mineek
-Name: appstoretroller
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.mineek.appstoretroller-arm64.json
-
-Package: dev.mineek.appstoretroller
-Version: 0.0.2-2+debug
-Architecture: iphoneos-arm64e
-Maintainer: iosdump
-Installed-Size: 176
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/dev.mineek.appstoretroller_0.0.2-2+debug_iphoneos-arm64e.deb
-Size: 12988
-MD5sum: acc3976ba86fac51be3933bd66b2e989
-SHA1: 9d24fbf65fcf1219f7136e6f85749f9ab8bc71e2
-SHA256: b7696f3abc158dd82a21a4c4ccffca43974c0d809cfb281f485f1b7c3ad7c677
-Section: 破解与内购
-Icon: https://repo.qingye-repo.workers.dev/icons/dev.mineek.appstoretroller.png
-Description: An awesome MobileSubstrate tweak! 将设置移至桌面AppStore长按快捷菜单
-Author: Mineek
-Name: appstoretroller
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.mineek.appstoretroller-arm64e.json
-
-Package: dylv.liquidass
-Version: 0.0.9a
-Architecture: iphoneos-arm
-Maintainer: dylv
-Installed-Size: 3756
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: debs/dylv.liquidass_0.0.9a_iphoneos-arm.deb
-Size: 1367204
-MD5sum: abbd2994c97046b05c5c46cb8a706ad2
-SHA1: ca4f6a43dba419e8ee37d309162d46f23b826a48
-SHA256: 555200e9a7b7923ce4d3e2c1676731907f2d78656cd2674d42fa0a548aabd6d8
-Section: 主题与字体
-Description: next level diarrhea
-Author: dylv
-Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
-Name: Liquid (Gl)ass
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dylv.liquidass-arm.json
-
-Package: dylv.liquidass
-Version: 0.0.9a
-Architecture: iphoneos-arm64
-Maintainer: dylv
-Installed-Size: 3756
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: debs/dylv.liquidass_0.0.9a_iphoneos-arm64.deb
-Size: 1367296
-MD5sum: 1337f303ecae5b3178b44298ca4d23a1
-SHA1: 6376f0fd2cd4794d8f12cedd2d46217f476104f5
-SHA256: cdb2f412f8e92d331df5185ed9d946f2af0fa781a95c356c1171f0bf44ecd837
-Section: 主题与字体
-Description: next level diarrhea
-Author: dylv
-Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
-Name: Liquid (Gl)ass
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dylv.liquidass-arm64.json
-
-Package: dylv.liquidass
-Version: 0.0.9a
-Architecture: iphoneos-arm64e
-Maintainer: dylv
-Installed-Size: 3756
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), preferenceloader
-Filename: debs/dylv.liquidass_0.0.9a_iphoneos-arm64e.deb
-Size: 1367580
-MD5sum: 2d923f4488864cb2b07c4f2fb04afca9
-SHA1: 1c54d2728513f2a526ef51eab497aca209daddc3
-SHA256: f36cd545a71568f4efa780e00d35080c5ef1794233d0da7008cbde087a8adbd2
-Section: 主题与字体
-Description: next level diarrhea
-Author: dylv
-Icon: https://winaviation.github.io/repo/depictions/dylv.liquidass/icon.png
-Name: Liquid (Gl)ass
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dylv.liquidass-arm64e.json
-
 Package: dylv.liquidass.zh-hans
 Version: 0.0.9a
 Architecture: iphoneos-arm
@@ -20788,40 +18778,6 @@ Description: 自用
 Author: 𝙓
 Name: 小红薯
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/xhs.x.json
-
-Package: xyz.cypwn.ersatz
-Version: 1.0.1
-Architecture: iphoneos-arm
-Maintainer: Skitty
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/xyz.cypwn.ersatz_1.0.1_iphoneos-arm.deb
-Size: 47744
-MD5sum: 3e9c45c7f1ee3602cda1325f6d582517
-SHA1: a2da4ca1d95c79b006fc0428e3e432024bacb2aa
-SHA256: 8aeeb39667fc14d8622fa6813775bbf787c23dc7ae39819ec58cd704034cf704
-Section: 应用增强
-Icon: https://repo.qingye-repo.workers.dev/icons/xyz.cypwn.ersatz.png
-Description: Replace any text, system-wide! 替换系统任何文字
-Author: Skitty
-Name: Ersatz
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/xyz.cypwn.ersatz-arm.json
-
-Package: xyz.cypwn.ersatz
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: Skitty
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/xyz.cypwn.ersatz_1.0.1_iphoneos-arm64.deb
-Size: 49048
-MD5sum: 23cb61b344f7e3d366fe523649e49668
-SHA1: 166bd7c1aa57b25e7c584a76febea99f5aeeccb4
-SHA256: 63fe809640422a0d5b4538b50c7415161c3b2e0d72e2b59b4d96b9703411ddde
-Section: 应用增强
-Icon: https://repo.qingye-repo.workers.dev/icons/xyz.cypwn.ersatz.png
-Description: Replace any text, system-wide! 替换系统任何文字
-Author: Skitty
-Name: Ersatz
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/xyz.cypwn.ersatz-arm64.json
 
 Package: xyz.cypwn.jetsamunlimited
 Version: 1.0
