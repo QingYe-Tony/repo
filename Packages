@@ -18384,6 +18384,51 @@ Author: Junhong
 Name: QQ 音乐去开屏广告 (Roothide)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/im.mjh.qqmusicadkiller.roothide.json
 
+Package: im.mjh.tgm
+Version: 1.3.4
+Architecture: iphoneos-arm
+Maintainer: Junhong
+Filename: debs/TGM_1.3.4_rootful.deb
+Size: 2341004
+MD5sum: 979f59c2673606b689afa9f626b95d6f
+SHA1: 5a73b444842e95bd084b783d717c337a8f83351c
+SHA256: 15e8074d71cd92992c0df41f10437886ffbc22bc5cc08ba5523d68e0c20ee39a
+Section: 视频与社交 App
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Author: Junhong
+Name: TGM
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/im.mjh.tgm-arm.json
+
+Package: im.mjh.tgm
+Version: 1.3.4
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Filename: debs/TGM_1.3.4_rootless.deb
+Size: 2344948
+MD5sum: a250991b759f098ef5cea8e4a7e8fc17
+SHA1: c6ca3c5e4309760011bd10d8a1b8567f6f92f05c
+SHA256: 66c760368c424ccb4f73d6f17e9dddec24dee707d627dd1b720bb88b29d7a0fd
+Section: 视频与社交 App
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Author: Junhong
+Name: TGM
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/im.mjh.tgm-arm64.json
+
+Package: im.mjh.tgm.roothide
+Version: 1.3.4
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Filename: debs/TGM_1.3.4_roothide.deb
+Size: 2343024
+MD5sum: 190a2cf5427a7b269ae035f88ed94491
+SHA1: 640e45643f26f11233c79083dd52a2dbf628da5b
+SHA256: 87ef52bdbad5d3a16f4c5e5ecdc4dc409603e2610e0063f6db2c13e4bb77538a
+Section: 视频与社交 App
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Author: Junhong
+Name: TGM (Roothide)
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/im.mjh.tgm.roothide.json
+
 Package: im.mjh.xianyuadblock
 Version: 3.0.0
 Architecture: iphoneos-arm64
