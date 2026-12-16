@@ -14138,10 +14138,10 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), fi
 Conflicts: com.ultrateam.ultraswitcher
 Replaces: com.ultrateam.ultraswitcher
 Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm.deb
-Size: 989262
-MD5sum: 3f4f0568643fbdc4ecc59b8e96ff49e5
-SHA1: 9966fc175de84bad78c81b79a466e09f39b51a9f
-SHA256: 978321d5d9e4cc46ae651b39f97b87789bcfd71d13781b64a36734cf2c0caa1c
+Size: 989752
+MD5sum: 761b373ce4983eb9670ceb9172ac81b1
+SHA1: 954d5a874d00181a7e326509882283200dbde1ae
+SHA256: 00782da5c4298095bfd6f283f1e29303c9144bc2652b90227458cb9ec7b64821
 Section: 后台与内存
 Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Author: Ultra Team
@@ -14158,10 +14158,10 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), fi
 Conflicts: com.ultrateam.ultraswitcher
 Replaces: com.ultrateam.ultraswitcher
 Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm64.deb
-Size: 989124
-MD5sum: 15362d190773deac54f33fbba3171d61
-SHA1: a87ab8b654316b7eda9d2aeb720a4ec71998bdde
-SHA256: 065b4695ae69d14e440e02ef7bd176f9dff4209df031d9293f11abcd938da420
+Size: 989484
+MD5sum: 44d0476ecf2bf13f8ddb7879b28258e6
+SHA1: b3cb8c1709b31af55e78214a534d9741a3d3ecf4
+SHA256: 08665d65f4b5dff7cd1240cab92e8c9c99c537f2e4388dd3925a8d00723e1698
 Section: 后台与内存
 Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Author: Ultra Team
@@ -14178,10 +14178,10 @@ Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), fi
 Conflicts: com.ultrateam.ultraswitcher
 Replaces: com.ultrateam.ultraswitcher
 Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm64e.deb
-Size: 988220
-MD5sum: 14f5d0adb17b067b3482ef88b692a4b0
-SHA1: ec207bad9b8c219f2e61d9324287d6f2e9a197be
-SHA256: 311a04e8d2eef1fa6798b4fc7a23eab5610167f2c8b353c5b84a8958dcb4b0fb
+Size: 988542
+MD5sum: 9291e36c4cd3951883db049d472d6aa9
+SHA1: c7a449a3ebc3981e09fdcc08e06bd73eeb0cb576
+SHA256: 0e9410664d9b6c7c6c0a16fc2a8e36170e5aebb257ffb68cfd4b4ad3ebc64866
 Section: 后台与内存
 Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Author: Ultra Team
@@ -14198,9 +14198,9 @@ Conflicts: com.ultrateam.ultraswitcher.whitelist
 Replaces: com.ultrateam.ultraswitcher.whitelist
 Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-rootful.deb
 Size: 19128
-MD5sum: 8dac1a894875ccab93654cbd64416808
-SHA1: e91a797cb6d8346dc1cdb2a4dee63f6f164ab465
-SHA256: 1574dc0eaf130da9b79247009e7c3462d06ffffd51b40dd56c0cf5a834abc4cf
+MD5sum: bbfeb404432126cc78ec2f25aa0652d6
+SHA1: fdde09cc754a518f173c0daedad6deed9c4bbc6f
+SHA256: 6a881221b27760ca81c87269754ff0c2b83fb59cbfe4b3e70038e2cae21b94be
 Section: 后台与内存
 Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
 Author: Ultra Team
@@ -14216,9 +14216,9 @@ Conflicts: com.ultrateam.ultraswitcher.whitelist
 Replaces: com.ultrateam.ultraswitcher.whitelist
 Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-arm64.deb
 Size: 19162
-MD5sum: 88781aedae63a6e92141793c6c1dbf91
-SHA1: a0db73b6c89bec071309d97e525a29bccded6ba1
-SHA256: 492c61e55ef04e22d633f7e3b0c2a2d5c632eb560c4d6a29d85ecd777a3d9d0a
+MD5sum: 209ddbe4e06a6b995d6388ef3258235c
+SHA1: 4e5a95c4dd42c6d744e58dfcd823eb1d0421c3e7
+SHA256: 7fdaa23cadc5c137d8958436fd4d279709f3f20fe58fb8e264c5f4de9394530f
 Section: 后台与内存
 Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
 Author: Ultra Team
@@ -14234,9 +14234,9 @@ Conflicts: com.ultrateam.ultraswitcher.whitelist
 Replaces: com.ultrateam.ultraswitcher.whitelist
 Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-arm64e.deb
 Size: 19082
-MD5sum: a1a2f27f013dc75f7060357a02cd08fe
-SHA1: bf0fbbd23ea2aeca21bf5de72b4ebd8bb64d3738
-SHA256: f1db4a2f47cf3e9cdd4368b0cdaa0f5ae3077605fac03d0f991e165dd1e49120
+MD5sum: 150e0144642d225d3afa2e2ffc1ea64f
+SHA1: 41a81cf021c0a51ba52a3596fb62b499c2cb4c6a
+SHA256: 1470ca3e9c1ba9e733abf60e31a44e67d32f7c5bc227d85f623da1875acbae3a
 Section: 后台与内存
 Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
 Author: Ultra Team
