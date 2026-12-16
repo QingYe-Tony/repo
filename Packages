@@ -7131,6 +7131,23 @@ Icon: https://huayuarc.github.io/icon/floating-view.jpg
 Name: floatingView
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.be-huge.floating-view-arm64e.json
 
+Package: com.be-huge.floating-view
+Version: 1.6.0-6.1
+Architecture: iphoneos-arm64e
+Maintainer: be-huge
+Installed-Size: 3324
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.be-huge.floating-view_1.6.0-6.1_iphoneos-arm64e.deb
+Size: 728254
+MD5sum: 9b1f5669b99f67be27617655e9fccd52
+SHA1: f8a49c3a856fd3c5de5aebd952dcab4ceb575d63
+SHA256: 2da5b9a2289fc5fd9ded49a60d09b3455fd43b1b8a6de11db8ede91b19580c48
+Section: 悬浮窗与多任务
+Description: 分屏，不必太复杂，一切从简即可。
+Author: be-huge
+Name: floatingView
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.be-huge.floating-view-arm64e.json
+
 Package: com.be-huge.tie-gesture
 Version: 1.0.0
 Architecture: iphoneos-arm64
