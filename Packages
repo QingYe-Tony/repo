@@ -7168,42 +7168,6 @@ Icon: https://repo.qingye-repo.workers.dev/icons/com.brend0n.qqmusicdesktoplyric
 Name: DesktopLyrics 桌面歌词
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.brend0n.qqmusicdesktoplyrics.json
 
-Package: com.brkr1.tweaks.betterccvpn
-Version: 3.6
-Architecture: iphoneos-arm64
-Maintainer: Ntonia
-Installed-Size: 696
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.6_rootless.deb
-Size: 214148
-MD5sum: 978b71479d660dbf922efb1ccf326269
-SHA1: 4a3d5458df1d69bed28935835dd602acea4b1aa0
-SHA256: 39bdf9beebe7a01d1199e5140855f087c1a5154a43ecfe2c0f6f89f88a1c6a94
-Section: 控制中心模块
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.brkr1.tweaks.betterccvpn-arm64.json
-
-Package: com.brkr1.tweaks.betterccvpn
-Version: 3.6
-Architecture: iphoneos-arm64e
-Maintainer: Ntonia
-Installed-Size: 696
-Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
-Filename: debs/VPN切换_3.6_RootHide.deb
-Size: 291360
-MD5sum: ccaa63191d67a7ce773d802ab871f698
-SHA1: 1c8133315b795916fd0f0fa202fb653b5cc46751
-SHA256: 8293c2b330c98cd1d5f7d2aedfcc12163b1c8095d29d5556193767f3616e2fa0
-Section: 控制中心模块
-Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星、涟漪与 Filza 素材入口。
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
-Name: VPN切换
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.brkr1.tweaks.betterccvpn-arm64e.json
-
 Package: com.bvm.wuzeililiang
 Version: 1.0.1-1
 Architecture: iphoneos-arm64e
@@ -13559,6 +13523,90 @@ Author: 清野
 Name: 多页 Dock
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qingye.dock-arm64e.json
 
+Package: com.qingye.dock
+Version: 4.9.1.9
+Architecture: iphoneos-arm64
+Maintainer: 清野
+Installed-Size: 1084
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.riffle, com.alienjax.dockpages
+Replaces: com.alienjax.riffle, com.alienjax.dockpages
+Filename: debs/com.qingye.dock_4.9.1.9_iphoneos-arm64.deb
+Size: 181044
+MD5sum: d058eb21d58d60d54905093437836c61
+SHA1: a740f7e5c4705f33079be295c66aed9684b271c5
+SHA256: fbc2107e4604c1bd12362ad82294602189dd88143b146b57a5fbcc63f7f297c7
+Section: 桌面美化
+Icon: https://repo.qingye-repo.workers.dev/icons/com.qingye.dock.png
+Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
+ .
+ 多页 Dock 把 iPhone 底部 Dock 扩展为可分页的托盘，所有项目仍由 SpringBoard 原生管理：拖入的文件夹会从主屏幕真正移出并保存，点击即可在 Dock 内打开。
+ .
+ # 页面与布局
+ · 每页图标数可调（自动 4 个，最多 6 个），最多 10 页、按需自动新增；左右滑动切页，页码小圆点可隐藏；每页图标按页宽均匀铺开，页内与跨页间距一致，主屏幕列数不足时自动改为均匀铺开。
+ .
+ # 文件夹与拖放
+ · 抖动编辑模式下把主屏幕文件夹拖到 Dock 的任意一页，拖入后从桌面移除、真正进入 Dock 并由系统保存；支持拖动到边缘时翻页，最后一页满后自动出现空白页。
+ .
+ # 文件夹显示首个图标
+ · 开启后 Dock 里的文件夹直接显示其中第一个 App 的图标，替代九宫格预览；文件夹拖回桌面立即恢复九宫格，无需重启桌面。
+ · 打开文件夹时图标显示九宫格，收起时始终显示首标，整个过程不翻转、不闪回。
+ .
+ # 动画与交互
+ · 七种切页动画（滚动、滑动、立方体、翻转、卡片、淡入淡出、缩放）；可开启拖动时边缘翻页；可设置按 Home 键或启动 App 后回到第一页。
+ · 「滑动」全程跟手，松手后停在最近的整图标位置，图标在 Dock 里左右留白相同，任何时候都不会切到半个图标；其余六种动画保持系统分页。
+ .
+ # 设置与维护
+ · 设置 → 多页 Dock 提供总开关、每页图标数、切页动画、隐藏页码点、浮动 Dock 每页数量与恢复 Dock；内置诊断报告与重启桌面按钮，重启后自动恢复多出来的 Dock 图标。
+ .
+ # 兼容与安全
+ · iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
+Author: 清野
+Name: 多页 Dock
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qingye.dock-arm64.json
+
+Package: com.qingye.dock
+Version: 4.9.1.9
+Architecture: iphoneos-arm64e
+Maintainer: 清野
+Installed-Size: 1084
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Conflicts: com.alienjax.riffle, com.alienjax.dockpages
+Replaces: com.alienjax.riffle, com.alienjax.dockpages
+Filename: debs/com.qingye.dock_4.9.1.9_iphoneos-arm64e.deb
+Size: 181700
+MD5sum: 82cd9c0c513c84b990d5721c3c071750
+SHA1: 9e088c11ee928afb76c988598cd2871d50f5e208
+SHA256: 8e44a303583f826e9afc5cf513cc22b875fff6ad21f62e6bc1522e2ff194bb20
+Section: 桌面美化
+Icon: https://repo.qingye-repo.workers.dev/icons/com.qingye.dock.png
+Description: 多页 Dock：把 iPhone 底部 Dock 变成可左右滑动的分页托盘，文件夹能真正移进去。
+ .
+ 多页 Dock 把 iPhone 底部 Dock 扩展为可分页的托盘，所有项目仍由 SpringBoard 原生管理：拖入的文件夹会从主屏幕真正移出并保存，点击即可在 Dock 内打开。
+ .
+ # 页面与布局
+ · 每页图标数可调（自动 4 个，最多 6 个），最多 10 页、按需自动新增；左右滑动切页，页码小圆点可隐藏；每页图标按页宽均匀铺开，页内与跨页间距一致，主屏幕列数不足时自动改为均匀铺开。
+ .
+ # 文件夹与拖放
+ · 抖动编辑模式下把主屏幕文件夹拖到 Dock 的任意一页，拖入后从桌面移除、真正进入 Dock 并由系统保存；支持拖动到边缘时翻页，最后一页满后自动出现空白页。
+ .
+ # 文件夹显示首个图标
+ · 开启后 Dock 里的文件夹直接显示其中第一个 App 的图标，替代九宫格预览；文件夹拖回桌面立即恢复九宫格，无需重启桌面。
+ · 打开文件夹时图标显示九宫格，收起时始终显示首标，整个过程不翻转、不闪回。
+ .
+ # 动画与交互
+ · 七种切页动画（滚动、滑动、立方体、翻转、卡片、淡入淡出、缩放）；可开启拖动时边缘翻页；可设置按 Home 键或启动 App 后回到第一页。
+ · 「滑动」全程跟手，松手后停在最近的整图标位置，图标在 Dock 里左右留白相同，任何时候都不会切到半个图标；其余六种动画保持系统分页。
+ .
+ # 设置与维护
+ · 设置 → 多页 Dock 提供总开关、每页图标数、切页动画、隐藏页码点、浮动 Dock 每页数量与恢复 Dock；内置诊断报告与重启桌面按钮，重启后自动恢复多出来的 Dock 图标。
+ .
+ # 兼容与安全
+ · iOS 15 及以上，无根（arm64）与隐根（arm64e）双版本二选一安装；内置冻结保护，异常时自动关闭并等待重新开启。
+Author: 清野
+Name: 多页 Dock
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qingye.dock-arm64e.json
+
 Package: com.qingye.plrename
 Version: 4.9.1.12
 Architecture: iphoneos-arm64
@@ -13900,6 +13948,42 @@ Icon: https://huayuarc.github.io/icon/binglanKongzhi.png
 Name: CCPrimeX
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.binglan.kongzhidiy-arm64e.json
 
+Package: com.qy.brkr1.tweaks.betterccvpn
+Version: 4.9.1.1
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 872
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN切换_4.9.1.1_rootless_开关.deb
+Size: 231256
+MD5sum: 1cbdfa9a2a4be1761950baa4504a27ed
+SHA1: e89b3f6d3273bce1857a993e0374d474880e16df
+SHA256: a63cc04a62795dea0408b4fd67644e1d1bf44e3382fe9e68b56f411d4bb3bb49
+Section: 控制中心模块
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星（含轨道环）、涟漪开关与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.brkr1.tweaks.betterccvpn-arm64.json
+
+Package: com.qy.brkr1.tweaks.betterccvpn
+Version: 4.9.1.1
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 872
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/VPN切换_4.9.1.1_roothide_隐根.deb
+Size: 231486
+MD5sum: ab6bff3021c825876d7d03e7f3a6035d
+SHA1: f68d93b532ee1a75f984ded5ea29e2988eb16956
+SHA256: d6258c570f3bd269ad4bcadb714c86e3988eeb844ecac4a5fabda0d32eba0691
+Section: 控制中心模块
+Description: 控制中心 VPN 开关：轻点连接/断开，长按切换配置。设置→控制中心→VPN切换提供「图标主体」统一调整矢量地球与 PNG 的大小和开关颜色，另有彗星（含轨道环）、涟漪开关与 Filza 素材入口。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/VPNControlCenter/vpn-3.0-sileo-icon/VPNControlCenter/Resources/IconSquare.png
+Name: VPN切换
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.brkr1.tweaks.betterccvpn-arm64e.json
+
 Package: com.qy.freememory
 Version: 4.9.1.3
 Architecture: iphoneos-arm64
@@ -14027,6 +14111,120 @@ Description: 解除温控，一切从简即可。
 Author: be-huge & doimty
 Name: insulation
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.insulation-arm64e.json
+
+Package: com.qy.ultraswitcher
+Version: 4.9.1.1
+Architecture: iphoneos-arm
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher
+Replaces: com.ultrateam.ultraswitcher
+Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm.deb
+Size: 989262
+MD5sum: 3f4f0568643fbdc4ecc59b8e96ff49e5
+SHA1: 9966fc175de84bad78c81b79a466e09f39b51a9f
+SHA256: 978321d5d9e4cc46ae651b39f97b87789bcfd71d13781b64a36734cf2c0caa1c
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm.json
+
+Package: com.qy.ultraswitcher
+Version: 4.9.1.1
+Architecture: iphoneos-arm64
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher
+Replaces: com.ultrateam.ultraswitcher
+Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm64.deb
+Size: 989124
+MD5sum: 15362d190773deac54f33fbba3171d61
+SHA1: a87ab8b654316b7eda9d2aeb720a4ec71998bdde
+SHA256: 065b4695ae69d14e440e02ef7bd176f9dff4209df031d9293f11abcd938da420
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64.json
+
+Package: com.qy.ultraswitcher
+Version: 4.9.1.1
+Architecture: iphoneos-arm64e
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher
+Replaces: com.ultrateam.ultraswitcher
+Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm64e.deb
+Size: 988220
+MD5sum: 14f5d0adb17b067b3482ef88b692a4b0
+SHA1: ec207bad9b8c219f2e61d9324287d6f2e9a197be
+SHA256: 311a04e8d2eef1fa6798b4fc7a23eab5610167f2c8b353c5b84a8958dcb4b0fb
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64e.json
+
+Package: com.qy.ultraswitcher.whitelist
+Version: 4.9.1.1
+Architecture: iphoneos-arm
+Maintainer: Ultra Team (汉化版)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-rootful.deb
+Size: 19128
+MD5sum: 8dac1a894875ccab93654cbd64416808
+SHA1: e91a797cb6d8346dc1cdb2a4dee63f6f164ab465
+SHA256: 1574dc0eaf130da9b79247009e7c3462d06ffffd51b40dd56c0cf5a834abc4cf
+Section: 后台与内存
+Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
+Author: Ultra Team
+Name: Ultra Switcher Whitelist
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm.json
+
+Package: com.qy.ultraswitcher.whitelist
+Version: 4.9.1.1
+Architecture: iphoneos-arm64
+Maintainer: Ultra Team (汉化版)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-arm64.deb
+Size: 19162
+MD5sum: 88781aedae63a6e92141793c6c1dbf91
+SHA1: a0db73b6c89bec071309d97e525a29bccded6ba1
+SHA256: 492c61e55ef04e22d633f7e3b0c2a2d5c632eb560c4d6a29d85ecd777a3d9d0a
+Section: 后台与内存
+Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
+Author: Ultra Team
+Name: Ultra Switcher Whitelist
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm64.json
+
+Package: com.qy.ultraswitcher.whitelist
+Version: 4.9.1.1
+Architecture: iphoneos-arm64e
+Maintainer: Ultra Team (汉化版)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-arm64e.deb
+Size: 19082
+MD5sum: a1a2f27f013dc75f7060357a02cd08fe
+SHA1: bf0fbbd23ea2aeca21bf5de72b4ebd8bb64d3738
+SHA256: f1db4a2f47cf3e9cdd4368b0cdaa0f5ae3077605fac03d0f991e165dd1e49120
+Section: 后台与内存
+Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
+Author: Ultra Team
+Name: Ultra Switcher Whitelist
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm64e.json
 
 Package: com.rain.wallpapergenerator
 Version: 1.0.0-15+debug
