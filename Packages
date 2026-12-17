@@ -10153,6 +10153,44 @@ Author: huami
 Name: XHSNative
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huami.xhsnative-arm64e.json
 
+Package: com.huami.xhsnative
+Version: 1.9
+Architecture: iphoneos-arm64
+Maintainer: huami
+Installed-Size: 800
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.huami.xhsnative_1.9_iphoneos-arm64.deb
+Size: 176416
+MD5sum: e5234ea67917b076d96289a02aa0350d
+SHA1: ee60a922066370a930409c96779b413544f811d5
+SHA256: 6d6399b12792b97151546d6a60da65615d12b4549be6bcd2e80a1b63ada8114a
+Section: 视频与社交 App
+Homepage: https://github.com/huami1314/XHSNative
+Icon: https://repo.qingye-repo.workers.dev/icons/com.huami.xhsnative.png
+Description: 小红书液态玻璃插件。iOS 26 及以上用系统的液态玻璃，更早的系统用仿玻璃。
+Author: huami
+Name: XHSNative
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huami.xhsnative-arm64.json
+
+Package: com.huami.xhsnative
+Version: 1.9
+Architecture: iphoneos-arm64e
+Maintainer: huami
+Installed-Size: 800
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.huami.xhsnative_1.9_iphoneos-arm64e.deb
+Size: 176110
+MD5sum: 4ff789018c08efd10e1ae78a2d2824c6
+SHA1: 1940650c379b671072a3218d047e5daaa3852163
+SHA256: 6a09a5ec6eafd6b99705c5e520442849f495199dd0ba6a694b6126ecf2b1e84d
+Section: 视频与社交 App
+Homepage: https://github.com/huami1314/XHSNative
+Icon: https://repo.qingye-repo.workers.dev/icons/com.huami.xhsnative.png
+Description: 小红书液态玻璃插件。iOS 26 及以上用系统的液态玻璃，更早的系统用仿玻璃。
+Author: huami
+Name: XHSNative
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huami.xhsnative-arm64e.json
+
 Package: com.huayuarc.cputhermal
 Version: 1.6.2-64
 Architecture: iphoneos-arm64
