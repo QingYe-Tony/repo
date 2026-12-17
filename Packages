@@ -14081,6 +14081,46 @@ Author: 清野
 Name: free memory
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.freememory-arm64e.json
 
+Package: com.qy.freememory
+Version: 4.9.1.8
+Architecture: iphoneos-arm64
+Maintainer: 清野
+Installed-Size: 1037
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Replaces: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Filename: debs/com.qy.freememory_4.9.1.8_iphoneos-arm64.deb
+Size: 234816
+MD5sum: a3d5458f1cef43bddf59961bd6b31254
+SHA1: 8ca67fee07b9a8cb2a15976ebb4638c0fad38bdf
+SHA256: da7550ea37044faab235534c79ac1c9892914d6cbad135cdea2de74b5990a648
+Section: 后台与内存
+Icon: https://repo.qingye-repo.workers.dev/icons/com.qy.freememory.png
+Description: 一键结束后台 App 释放物理内存，只在设置页点「立即回收」时执行。(iOS 15-17)
+Author: 清野
+Name: free memory
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.freememory-arm64.json
+
+Package: com.qy.freememory
+Version: 4.9.1.8
+Architecture: iphoneos-arm64e
+Maintainer: 清野
+Installed-Size: 1037
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Replaces: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Filename: debs/com.qy.freememory_4.9.1.8_iphoneos-arm64e.deb
+Size: 234774
+MD5sum: 92f76c87f476d14dabfc0d028b11b353
+SHA1: 347e470a4383639a25c776893e2dbc0c6180101e
+SHA256: 308db50d004a635ba8943225439fbd01e62f618018252ced033408927ea7c171
+Section: 后台与内存
+Icon: https://repo.qingye-repo.workers.dev/icons/com.qy.freememory.png
+Description: 一键结束后台 App 释放物理内存，只在设置页点「立即回收」时执行。(iOS 15-17)
+Author: 清野
+Name: free memory
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.freememory-arm64e.json
+
 Package: com.qy.insulation
 Version: 4.9.1.2
 Architecture: iphoneos-arm64
@@ -16162,6 +16202,54 @@ Author: SuSuDear
 Icon: https://repo.susubaby.cn/icons/ThemeCore.png
 Name: ThemeCore
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.susudear.themecore-arm64e.json
+
+Package: com.templelab.dtemplesu
+Version: 1.0.3+7
+Architecture: iphoneos-arm
+Maintainer: TempleLab
+Depends: firmware (>= 14.0)
+Filename: debs/DTempleSu_1.0.3+7_rootful.deb
+Size: 47044
+MD5sum: e7d99c1beafefc309ebdcec21265a459
+SHA1: bcf6df267ee7b7715e9ea91dd56397f2f43136ec
+SHA256: d4de4da1ae5212a261fef4eb9535fd7a2306cfd3a07e2c5c873c1a96d2ca11f2
+Section: 抖音插件
+Description: DTempleSu：账号通行 / 团购通行 / 付费通行 三项通行凭证。支持 com.ss.iphone.ugc.Aweme 前缀的任意后缀宿主，零 CydiaSubstrate 依赖。
+Author: TempleLab
+Name: DTempleSu
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.templelab.dtemplesu-arm.json
+
+Package: com.templelab.dtemplesu
+Version: 1.0.3+7
+Architecture: iphoneos-arm64
+Maintainer: TempleLab
+Depends: firmware (>= 14.0)
+Filename: debs/DTempleSu_1.0.3+7_rootless.deb
+Size: 47080
+MD5sum: 5fc98771251f7680d1fe6a28829b1fa1
+SHA1: 459333d95b5207452550e407c04a349a42a7da3e
+SHA256: f70c7c2f58f3e26a69df6a7147e4f8a1cb4eab026357973995d4d76fa87cc2f0
+Section: 抖音插件
+Description: DTempleSu：账号通行 / 团购通行 / 付费通行 三项通行凭证。支持 com.ss.iphone.ugc.Aweme 前缀的任意后缀宿主，零 CydiaSubstrate 依赖。
+Author: TempleLab
+Name: DTempleSu
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.templelab.dtemplesu-arm64.json
+
+Package: com.templelab.dtemplesu
+Version: 1.0.3+7
+Architecture: iphoneos-arm64e
+Maintainer: TempleLab
+Depends: firmware (>= 14.0)
+Filename: debs/DTempleSu_1.0.3+7_roothide.deb
+Size: 47046
+MD5sum: cc7fdba224c1d309b6a5eba971a59dbe
+SHA1: fa7c5797006b94059b6dad80fc404a4e3460511b
+SHA256: d0b02660131c36596f13018c49dffdebe82d897f1c2941473caae6e1608b5b99
+Section: 抖音插件
+Description: DTempleSu：账号通行 / 团购通行 / 付费通行 三项通行凭证。支持 com.ss.iphone.ugc.Aweme 前缀的任意后缀宿主，零 CydiaSubstrate 依赖。
+Author: TempleLab
+Name: DTempleSu
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.templelab.dtemplesu-arm64e.json
 
 Package: com.thefool.ccaudioplay
 Version: 0.0.1-7+debug
