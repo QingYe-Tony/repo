@@ -14305,6 +14305,66 @@ Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
 Name: Ultra Switcher
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64e.json
 
+Package: com.qy.ultraswitcher
+Version: 4.9.1.3
+Architecture: iphoneos-arm
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher
+Replaces: com.ultrateam.ultraswitcher
+Filename: debs/com.qy.ultraswitcher_4.9.1.3_iphoneos-arm.deb
+Size: 1004226
+MD5sum: adc26c79523614784eeda3149f0dd15a
+SHA1: b12211a1252e8328fa9d42939bd34d3f37b8c5fd
+SHA256: 4e7ed7245d2449d7586c553e0fe26e9c7d6e44159b5bfef03b9a545e0e678f97
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm.json
+
+Package: com.qy.ultraswitcher
+Version: 4.9.1.3
+Architecture: iphoneos-arm64
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher
+Replaces: com.ultrateam.ultraswitcher
+Filename: debs/com.qy.ultraswitcher_4.9.1.3_iphoneos-arm64.deb
+Size: 1004012
+MD5sum: 69708369816c113ed866952a142f0bae
+SHA1: b50d872e3b14a7a325719c1ec38680f4fe1d0e63
+SHA256: 4d1ed6d0b0d06e66c664157ad32fc4866960cc6363a25f3b455ad2eba45a4da6
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64.json
+
+Package: com.qy.ultraswitcher
+Version: 4.9.1.3
+Architecture: iphoneos-arm64e
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher
+Replaces: com.ultrateam.ultraswitcher
+Filename: debs/com.qy.ultraswitcher_4.9.1.3_iphoneos-arm64e.deb
+Size: 1003014
+MD5sum: 80192b1a0d009dd6dd20d18b822beddf
+SHA1: cbca7b5ca6b29f2560207c8af4ca01962e09ce87
+SHA256: bde3f0a21eb8f670cd67bd5bef97f39222de3c6c340fbfc4e01fe21614703500
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64e.json
+
 Package: com.qy.ultraswitcher.whitelist
 Version: 4.9.1.1
 Architecture: iphoneos-arm
@@ -14353,6 +14413,60 @@ Size: 19082
 MD5sum: 150e0144642d225d3afa2e2ffc1ea64f
 SHA1: 41a81cf021c0a51ba52a3596fb62b499c2cb4c6a
 SHA256: 1470ca3e9c1ba9e733abf60e31a44e67d32f7c5bc227d85f623da1875acbae3a
+Section: 后台与内存
+Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
+Author: Ultra Team
+Name: Ultra Switcher Whitelist
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm64e.json
+
+Package: com.qy.ultraswitcher.whitelist
+Version: 4.9.1.3
+Architecture: iphoneos-arm
+Maintainer: Ultra Team (汉化版)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.3_iphoneos-rootful.deb
+Size: 19128
+MD5sum: 3d39800de1bc90ea9bbdfeae20730937
+SHA1: 56542c3604a60bf4cb524c8e83aa56c9fb52d42c
+SHA256: 8233ca4a58ff0cea3ea5b01c0ae503b01bc395f938aaf33aa09661ca3e9ed5b9
+Section: 后台与内存
+Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
+Author: Ultra Team
+Name: Ultra Switcher Whitelist
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm.json
+
+Package: com.qy.ultraswitcher.whitelist
+Version: 4.9.1.3
+Architecture: iphoneos-arm64
+Maintainer: Ultra Team (汉化版)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.3_iphoneos-arm64.deb
+Size: 19162
+MD5sum: fe62f60b9f82c76d431039d01216746d
+SHA1: 45d940c5702676f82896fb182d12d8216982d557
+SHA256: 51c9dd1d8a1252ab64d023ea6305de12886e9ca3c64672454c62c00c822d1468
+Section: 后台与内存
+Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
+Author: Ultra Team
+Name: Ultra Switcher Whitelist
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm64.json
+
+Package: com.qy.ultraswitcher.whitelist
+Version: 4.9.1.3
+Architecture: iphoneos-arm64e
+Maintainer: Ultra Team (汉化版)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.3_iphoneos-arm64e.deb
+Size: 19082
+MD5sum: 4b57d6ed0eb83f327a85bb1af3266681
+SHA1: 83b8cb6f1f422d475be25bab5dca0c0e06db9737
+SHA256: fb1de54e553498718896ad94676a2fe2ad22720ccb7021bae0735f0c81b141e1
 Section: 后台与内存
 Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
 Author: Ultra Team
