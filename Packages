@@ -658,6 +658,40 @@ Author: zqbb
 Name: Hello Shortcut 17
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.fix.shortcut-arm64e.json
 
+Package: cn.zqbb.hello.gitfari
+Version: 1.1.6
+Architecture: iphoneos-arm64
+Maintainer: zqbb
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: debs/cn.zqbb.hello.gitfari_1.1.6_iphoneos-arm64.deb
+Size: 43762
+MD5sum: ebba2aec3c21f0375ac1822935cd68d2
+SHA1: f75adbe30a59d3668a22749b8270ac57f46285a0
+SHA256: c590d15ca4add0f150cabde90cc5ae1a99ea8cdeb475fb99d3359f9cacbde92f
+Section: 包工具与降级
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Author: zqbb
+Name: Hello GitFari
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.gitfari-arm64.json
+
+Package: cn.zqbb.hello.gitfari
+Version: 1.1.6
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: debs/cn.zqbb.hello.gitfari_1.1.6_iphoneos-arm64e.deb
+Size: 43684
+MD5sum: cc53a101aa62a034d6a06d69deb5ef7c
+SHA1: 5108f641cb655e85a5388e3906797ad29faf93e7
+SHA256: 23fbfad1e8b668f443431cb20c01822ed1678d28033ba2ba9cbaabff32034fb6
+Section: 包工具与降级
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Author: zqbb
+Name: Hello GitFari
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.gitfari-arm64e.json
+
 Package: cn.zqbb.hello.keyboard.ai
 Version: 6.6.6-3
 Architecture: iphoneos-arm64e
@@ -959,6 +993,44 @@ Author: 0xkuj
 Icon: https://sini921.github.io/repo/sileodepiction/icon/safarix.png
 Name: SafariX(rootless)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.0xkuj.safarix.json
+
+Package: com.25mao.leftpan
+Version: 2.0-1
+Architecture: iphoneos-arm64
+Maintainer: admin@25mao.com
+Installed-Size: 376
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>=1.0.4)
+Filename: debs/com.25mao.leftpan_2.0-1_iphoneos-arm64.deb
+Size: 33172
+MD5sum: 46f5835fd5be82050a4d947838020598
+SHA1: 7fa6332fcbf542fa91509d36b4f01aed12c821cb
+SHA256: ee665b2bcf5ba21892ae247c5fa14d87c72311fb5f3052f70efd5ccba0c5c316
+Section: 手势
+Description: 左滑返回
+Author: Mao
+Icon: https://huayuarc.github.io/icon/leftPan.png
+Name: 左滑返回
+Sponsor: admin@25mao.com
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.25mao.leftpan-arm64.json
+
+Package: com.25mao.leftpan
+Version: 2.0-1
+Architecture: iphoneos-arm64e
+Maintainer: admin@25mao.com
+Installed-Size: 376
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>=1.0.4)
+Filename: debs/com.25mao.leftpan_2.0-1_iphoneos-arm64e.deb
+Size: 32856
+MD5sum: a64570056fc9c2aca626f59b6fdf15ed
+SHA1: 5a8ef5a00d4167496e0b5834aed364f54d59d031
+SHA256: 87809e5979a20abf4d192c8003c3a2a5867e367403f01242fc0f95f0e11bedfc
+Section: 手势
+Description: 左滑返回
+Author: Mao
+Icon: https://huayuarc.github.io/icon/leftPan.png
+Name: 左滑返回
+Sponsor: admin@25mao.com
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.25mao.leftpan-arm64e.json
 
 Package: com.25mao.leftpan.rootless
 Version: 2.0
@@ -7072,6 +7144,60 @@ Author: Mao
 Icon: https://axs66.github.io/pro/icon/wechat.png
 Name: 微信插件管理
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.wcplugins.rootless-85ad2e.json
+
+Package: com.axs.yincamera
+Version: 5.2.0-28
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.axs.yincamera_5.2.0-28_iphoneos-arm64.deb
+Size: 86072
+MD5sum: 39e770b9d5276ba01dea13c8f3cea3ef
+SHA1: 8dbc03ff1e6adc935a50f56764a7ff42d0546859
+SHA256: e6306e3e563c71a2b7e00316eaaf1bd1d676155f82772cb66eba25279ecb9a39
+Section: 相机与相册
+Description: 摄隐 - 高端后台/锁屏静默录像插件，支持ios15.0~17.3.1系统。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 支持录像指示点自定义X和Y坐标
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ *    总开关：prefs:root=camera_toggle
+ *    拍照：prefs:root=camera_photo
+ *    录像：prefs:root=camera_video
+ *    切摄像头：prefs:root=camera_switch
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+Name: 高端摄隐
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.yincamera-arm64.json
+
+Package: com.axs.yincamera
+Version: 5.2.0-28
+Architecture: iphoneos-arm64e
+Maintainer: Axs
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.axs.yincamera_5.2.0-28_iphoneos-arm64e.deb
+Size: 140014
+MD5sum: 29a6ad0629c73de641025f9565be3a17
+SHA1: 7b98c355380b66078a7ae8525bde5c30a1a454a2
+SHA256: 78dde5975b889f6fa28591bbe85d934afb31c8f90b771e9b1e4aee539060d8b8
+Section: 相机与相册
+Description: 摄隐 - 高端后台/锁屏静默录像插件，支持ios15.0~17.3.1系统。
+ * 支持音量键开始/停止录像（触发方式、时长可自定义）
+ * 支持录像中切换前后摄像头
+ * 支持录像指示点自定义X和Y坐标
+ * 内置多场景振动反馈，可保存到系统相册或指定文件夹
+ * 支持系统url深链接：
+ *    总开关：prefs:root=camera_toggle
+ *    拍照：prefs:root=camera_photo
+ *    录像：prefs:root=camera_video
+ *    切摄像头：prefs:root=camera_switch
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/yincamera.png
+Name: 高端摄隐
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.yincamera-arm64e.json
 
 Package: com.axs.zzfilter
 Version: 5.2.0-8
@@ -14246,232 +14372,64 @@ Name: insulation
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.insulation-arm64e.json
 
 Package: com.qy.ultraswitcher
-Version: 4.9.1.1
+Version: 4.9.1.9
 Architecture: iphoneos-arm
 Maintainer: Ultra Team
 Installed-Size: 1648
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
-Conflicts: com.ultrateam.ultraswitcher
-Replaces: com.ultrateam.ultraswitcher
-Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm.deb
-Size: 989752
-MD5sum: 761b373ce4983eb9670ceb9172ac81b1
-SHA1: 954d5a874d00181a7e326509882283200dbde1ae
-SHA256: 00782da5c4298095bfd6f283f1e29303c9144bc2652b90227458cb9ec7b64821
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher_4.9.1.9_iphoneos-arm.deb
+Size: 1009574
+MD5sum: cdbc4bc69c8d21b62edeafe696a5ec34
+SHA1: 1a77e3717b882d8a1bb01d0b468cdf777606e915
+SHA256: 930ca673d08fd406f4b37a4b4ba714e6f2753fbd1de12df6811984e30d29d6bb
 Section: 后台与内存
-Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
 Name: Ultra Switcher
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm.json
 
 Package: com.qy.ultraswitcher
-Version: 4.9.1.1
+Version: 4.9.1.9
 Architecture: iphoneos-arm64
 Maintainer: Ultra Team
 Installed-Size: 1648
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
-Conflicts: com.ultrateam.ultraswitcher
-Replaces: com.ultrateam.ultraswitcher
-Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm64.deb
-Size: 989484
-MD5sum: 44d0476ecf2bf13f8ddb7879b28258e6
-SHA1: b3cb8c1709b31af55e78214a534d9741a3d3ecf4
-SHA256: 08665d65f4b5dff7cd1240cab92e8c9c99c537f2e4388dd3925a8d00723e1698
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher_4.9.1.9_iphoneos-arm64.deb
+Size: 1009328
+MD5sum: ab3028616e2cf2c2130994ecc65e6db9
+SHA1: 71369020f6c7f3fc2bd9e24f393013a5dd6470f4
+SHA256: cb27c18399eb53dc6a1303bb1ebcb695300aeb8b7db3bcdb90b3d00b4290fe5d
 Section: 后台与内存
-Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
 Name: Ultra Switcher
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64.json
 
 Package: com.qy.ultraswitcher
-Version: 4.9.1.1
+Version: 4.9.1.9
 Architecture: iphoneos-arm64e
 Maintainer: Ultra Team
 Installed-Size: 1648
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
-Conflicts: com.ultrateam.ultraswitcher
-Replaces: com.ultrateam.ultraswitcher
-Filename: debs/com.qy.ultraswitcher_4.9.1.1_iphoneos-arm64e.deb
-Size: 988542
-MD5sum: 9291e36c4cd3951883db049d472d6aa9
-SHA1: c7a449a3ebc3981e09fdcc08e06bd73eeb0cb576
-SHA256: 0e9410664d9b6c7c6c0a16fc2a8e36170e5aebb257ffb68cfd4b4ad3ebc64866
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher_4.9.1.9_iphoneos-arm64e.deb
+Size: 1008304
+MD5sum: fe770ecba5d181ee807d0c6456b0fa8a
+SHA1: 8159cb055baee637755cc1dab7ae09c13595a911
+SHA256: 54576ea29a3c80485c70bea8ddd5769adb671d7c98668ce81c78e892a68f10a2
 Section: 后台与内存
-Description: 全新 3D 应用切换器，提供 11 种切换样式与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
 Author: Ultra Team
 Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
 Name: Ultra Switcher
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64e.json
-
-Package: com.qy.ultraswitcher
-Version: 4.9.1.3
-Architecture: iphoneos-arm
-Maintainer: Ultra Team
-Installed-Size: 1648
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
-Conflicts: com.ultrateam.ultraswitcher
-Replaces: com.ultrateam.ultraswitcher
-Filename: debs/com.qy.ultraswitcher_4.9.1.3_iphoneos-arm.deb
-Size: 1004226
-MD5sum: adc26c79523614784eeda3149f0dd15a
-SHA1: b12211a1252e8328fa9d42939bd34d3f37b8c5fd
-SHA256: 4e7ed7245d2449d7586c553e0fe26e9c7d6e44159b5bfef03b9a545e0e678f97
-Section: 后台与内存
-Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
-Author: Ultra Team
-Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
-Name: Ultra Switcher
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm.json
-
-Package: com.qy.ultraswitcher
-Version: 4.9.1.3
-Architecture: iphoneos-arm64
-Maintainer: Ultra Team
-Installed-Size: 1648
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
-Conflicts: com.ultrateam.ultraswitcher
-Replaces: com.ultrateam.ultraswitcher
-Filename: debs/com.qy.ultraswitcher_4.9.1.3_iphoneos-arm64.deb
-Size: 1004012
-MD5sum: 69708369816c113ed866952a142f0bae
-SHA1: b50d872e3b14a7a325719c1ec38680f4fe1d0e63
-SHA256: 4d1ed6d0b0d06e66c664157ad32fc4866960cc6363a25f3b455ad2eba45a4da6
-Section: 后台与内存
-Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
-Author: Ultra Team
-Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
-Name: Ultra Switcher
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64.json
-
-Package: com.qy.ultraswitcher
-Version: 4.9.1.3
-Architecture: iphoneos-arm64e
-Maintainer: Ultra Team
-Installed-Size: 1648
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
-Conflicts: com.ultrateam.ultraswitcher
-Replaces: com.ultrateam.ultraswitcher
-Filename: debs/com.qy.ultraswitcher_4.9.1.3_iphoneos-arm64e.deb
-Size: 1003014
-MD5sum: 80192b1a0d009dd6dd20d18b822beddf
-SHA1: cbca7b5ca6b29f2560207c8af4ca01962e09ce87
-SHA256: bde3f0a21eb8f670cd67bd5bef97f39222de3c6c340fbfc4e01fe21614703500
-Section: 后台与内存
-Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。应用白名单功能需另外安装同版本的白名单伴侣插件（包标识 com.qy.ultraswitcher.whitelist），在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
-Author: Ultra Team
-Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
-Name: Ultra Switcher
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64e.json
-
-Package: com.qy.ultraswitcher.whitelist
-Version: 4.9.1.1
-Architecture: iphoneos-arm
-Maintainer: Ultra Team (汉化版)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.ultrateam.ultraswitcher.whitelist
-Replaces: com.ultrateam.ultraswitcher.whitelist
-Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-rootful.deb
-Size: 19128
-MD5sum: bbfeb404432126cc78ec2f25aa0652d6
-SHA1: fdde09cc754a518f173c0daedad6deed9c4bbc6f
-SHA256: 6a881221b27760ca81c87269754ff0c2b83fb59cbfe4b3e70038e2cae21b94be
-Section: 后台与内存
-Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
-Author: Ultra Team
-Name: Ultra Switcher Whitelist
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm.json
-
-Package: com.qy.ultraswitcher.whitelist
-Version: 4.9.1.1
-Architecture: iphoneos-arm64
-Maintainer: Ultra Team (汉化版)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.ultrateam.ultraswitcher.whitelist
-Replaces: com.ultrateam.ultraswitcher.whitelist
-Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-arm64.deb
-Size: 19162
-MD5sum: 209ddbe4e06a6b995d6388ef3258235c
-SHA1: 4e5a95c4dd42c6d744e58dfcd823eb1d0421c3e7
-SHA256: 7fdaa23cadc5c137d8958436fd4d279709f3f20fe58fb8e264c5f4de9394530f
-Section: 后台与内存
-Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
-Author: Ultra Team
-Name: Ultra Switcher Whitelist
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm64.json
-
-Package: com.qy.ultraswitcher.whitelist
-Version: 4.9.1.1
-Architecture: iphoneos-arm64e
-Maintainer: Ultra Team (汉化版)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.ultrateam.ultraswitcher.whitelist
-Replaces: com.ultrateam.ultraswitcher.whitelist
-Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.1_iphoneos-arm64e.deb
-Size: 19082
-MD5sum: 150e0144642d225d3afa2e2ffc1ea64f
-SHA1: 41a81cf021c0a51ba52a3596fb62b499c2cb4c6a
-SHA256: 1470ca3e9c1ba9e733abf60e31a44e67d32f7c5bc227d85f623da1875acbae3a
-Section: 后台与内存
-Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
-Author: Ultra Team
-Name: Ultra Switcher Whitelist
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm64e.json
-
-Package: com.qy.ultraswitcher.whitelist
-Version: 4.9.1.3
-Architecture: iphoneos-arm
-Maintainer: Ultra Team (汉化版)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.ultrateam.ultraswitcher.whitelist
-Replaces: com.ultrateam.ultraswitcher.whitelist
-Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.3_iphoneos-rootful.deb
-Size: 19128
-MD5sum: 3d39800de1bc90ea9bbdfeae20730937
-SHA1: 56542c3604a60bf4cb524c8e83aa56c9fb52d42c
-SHA256: 8233ca4a58ff0cea3ea5b01c0ae503b01bc395f938aaf33aa09661ca3e9ed5b9
-Section: 后台与内存
-Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
-Author: Ultra Team
-Name: Ultra Switcher Whitelist
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm.json
-
-Package: com.qy.ultraswitcher.whitelist
-Version: 4.9.1.3
-Architecture: iphoneos-arm64
-Maintainer: Ultra Team (汉化版)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.ultrateam.ultraswitcher.whitelist
-Replaces: com.ultrateam.ultraswitcher.whitelist
-Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.3_iphoneos-arm64.deb
-Size: 19162
-MD5sum: fe62f60b9f82c76d431039d01216746d
-SHA1: 45d940c5702676f82896fb182d12d8216982d557
-SHA256: 51c9dd1d8a1252ab64d023ea6305de12886e9ca3c64672454c62c00c822d1468
-Section: 后台与内存
-Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
-Author: Ultra Team
-Name: Ultra Switcher Whitelist
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm64.json
-
-Package: com.qy.ultraswitcher.whitelist
-Version: 4.9.1.3
-Architecture: iphoneos-arm64e
-Maintainer: Ultra Team (汉化版)
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.ultrateam.ultraswitcher.whitelist
-Replaces: com.ultrateam.ultraswitcher.whitelist
-Filename: debs/com.qy.ultraswitcher.whitelist_4.9.1.3_iphoneos-arm64e.deb
-Size: 19082
-MD5sum: 4b57d6ed0eb83f327a85bb1af3266681
-SHA1: 83b8cb6f1f422d475be25bab5dca0c0e06db9737
-SHA256: fb1de54e553498718896ad94676a2fe2ad22720ccb7021bae0735f0c81b141e1
-Section: 后台与内存
-Description: Ultra Switcher 白名单伴侣插件。在设置界面勾选需要保留的应用，执行「清理后台」时这些应用不会被关闭。需配合 Ultra Switcher 使用。
-Author: Ultra Team
-Name: Ultra Switcher Whitelist
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher.whitelist-arm64e.json
 
 Package: com.rain.wallpapergenerator
 Version: 1.0.0-15+debug
