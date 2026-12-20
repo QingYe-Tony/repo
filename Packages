@@ -4870,23 +4870,6 @@ Icon: https://axs66.github.io/pro/icon/SmallBoard.png
 Name: SmallBoard 键盘下沉
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.smallboards.json
 
-Package: com.Axs.sneakycam
-Version: 2.0.7
-Architecture: iphoneos-arm64
-Maintainer: Axs <qiaozhani000@163.com>
-Depends: mobilesubstrate, preferenceloader, oldabi
-Filename: debs/com.Axs.sneakycam_2.0.7.deb
-Size: 104652
-MD5sum: 4a0a4c040a6a416b421c6b3b3674fe60
-SHA1: f000271e6126a833b42fc125715ff075f253e76f
-SHA256: b2090d0c69be1282cec39c058a74c7e1e7fb813b37fcb9511ab87c5c15e8a828
-Section: 相机与相册
-Description: Discretely take a photo or record a video from anywhere, even with your screen off.即使在屏幕关闭的情况下，也可以在任何地方随意拍照或录制视频。 使用方法∶快速按两次音量上键开始录制视频，再次按两次停止录制，快速按两次音量下键拍摄照片。 此插件为转插，需要legacy64插件支持。
-Author: Spark <qiaozhani000@163.com>
-Icon: https://axs66.github.io/pro/icon/camera.png
-Name: 隐私相机SneakyCam
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.Axs.sneakycam.json
-
 Package: com.Axs.souvenir
 Version: 1.14
 Architecture: iphoneos-arm64
@@ -10353,78 +10336,6 @@ Icon: https://huayuarc.github.io/icon/cputhermal.png
 Name: CPU 解除温控
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huayuarc.cputhermal-arm64e.json
 
-Package: com.huayuarc.sneakycam
-Version: 2.2.5
-Architecture: iphoneos-arm64
-Maintainer: Huayuarc
-Installed-Size: 1732
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.huayuarc.sneakycam-2.2.5-rootless.deb
-Size: 159316
-MD5sum: 6de940ed094e6310a0cb9ed4ac8c9f90
-SHA1: cbc86896d869a41b910b80b05339aeb53333a5af
-SHA256: e1860cbb3605c71c38c7c6443cb9ef52e5dacbe1100b753490521c28f31adae9
-Section: 相机与相册
-Description: iOS 16 native SneakyCam build for Dopamine rootless and RootHide. SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心CC模块可一键启用/关闭。视频或者照片默认保存路径：/var/mobile/Media/Camera。
-Author: Spark
-Icon: https://huayuarc.github.io/icon/SneakyCam.png
-Name: SneakyCam 隐私相机
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huayuarc.sneakycam-arm64.json
-
-Package: com.huayuarc.sneakycam
-Version: 2.2.5
-Architecture: iphoneos-arm64e
-Maintainer: Huayuarc
-Installed-Size: 1732
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.huayuarc.sneakycam-2.2.5-roothide.deb
-Size: 159260
-MD5sum: e0170f050280769fcce4ea9d913e46e4
-SHA1: 1111e0e45eacbec6053c674efaba8bae23443a79
-SHA256: cc2aea3dcae13e011cceb21f87d3981075167283cc74f47c403e9a8376980277
-Section: 相机与相册
-Description: iOS 16 native SneakyCam build for Dopamine rootless and RootHide. SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心CC模块可一键启用/关闭。视频或者照片默认保存路径：/var/mobile/Media/Camera。
-Author: Spark
-Icon: https://huayuarc.github.io/icon/SneakyCam.png
-Name: SneakyCam 隐私相机
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huayuarc.sneakycam-arm64e.json
-
-Package: com.huayuarc.sneakycam
-Version: 2.2.5-1
-Architecture: iphoneos-arm64
-Maintainer: Huayuarc
-Installed-Size: 1424
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.huayuarc.sneakycam-2.2.5-1-rootless.deb
-Size: 124820
-MD5sum: e865483a9eed94d5e88c4a19e714f9cd
-SHA1: 0522b0661f151bc003128060fffa50eba62f0540
-SHA256: fdcd334abece5c2f059f9516b08a471e8f67c7c96c52ad4704fb0c65779ea9cb
-Section: 相机与相册
-Description: iOS 16 native SneakyCam build for Dopamine rootless and RootHide. SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心CC模块可一键启用/关闭。视频或者照片默认保存路径：/var/mobile/Media/Camera。
-Author: Spark
-Icon: https://huayuarc.github.io/icon/SneakyCam.png
-Name: SneakyCam 隐私相机
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huayuarc.sneakycam-arm64.json
-
-Package: com.huayuarc.sneakycam
-Version: 2.2.5-1
-Architecture: iphoneos-arm64e
-Maintainer: Huayuarc
-Installed-Size: 1424
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: debs/com.huayuarc.sneakycam-2.2.5-1-roothide.deb
-Size: 124820
-MD5sum: 2236c5455738cbfb2115d5d9a3c043c1
-SHA1: 403b9b03d7ead28d1cb09b9ea6804ab386c196ea
-SHA256: 5f0d721d9e6c1dc6abb0a03d9a3ea42f736196cffbfd9db2151f45a726f11503
-Section: 相机与相册
-Description: iOS 16 native SneakyCam build for Dopamine rootless and RootHide. SneakyCam 是一款支持息屏状态使用拍照或录像的插件。即使在关闭屏幕的情况下，也能随时随地谨慎地拍照或录制视频。控制中心CC模块可一键启用/关闭。视频或者照片默认保存路径：/var/mobile/Media/Camera。
-Author: Spark
-Icon: https://huayuarc.github.io/icon/SneakyCam.png
-Name: SneakyCam 隐私相机
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huayuarc.sneakycam-arm64e.json
-
 Package: com.icraze.keepmyjb
 Version: 1.1
 Architecture: iphoneos-arm64
@@ -12235,6 +12146,70 @@ Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、�
  - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
  - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
  - Wi-Fi 分享：可为当前连接或已保存的网络生成分享二维码。需要密码时通过系统验证查看，再手动复制和粘贴。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Author: M哥
+Icon: https://wwg151.github.io/images/pavo.png
+Name: Pavo
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mg.pavo-arm64e.json
+
+Package: com.mg.pavo
+Version: 1.5.0
+Architecture: iphoneos-arm64
+Maintainer: M哥
+Installed-Size: 7078
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/com.mg.pavo_1.5.0_iphoneos-arm64.deb
+Size: 3156944
+MD5sum: f4d3e6ce336ef66b334d03769fdb7199
+SHA1: d62379c89ce225c4c54dd50ed09abc00d7ef33c9
+SHA256: 7a974ae6e84e32956dff387a692626576b8f57804fe3a856827dd3f65d4aedcd
+Section: 界面美化与动效
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持一键清理，可保留来源应用并在清理后返回，也可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - 显示 Wi-Fi 二维码：在系统设置的已连接或已保存网络详情中直接显示 Wi-Fi 二维码；个人热点开启后也会在个人热点页显示二维码。
+ - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
+ - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
+ .
+ 兼容性：安装要求为 iOS 16.0 或以上，提供 Rootless 与 RootHide 对应版本。具体功能因 iOS 版本、设备和宿主应用而异，请以 Pavo 设置中的可用项为准。部分改动需要重新打开对应应用或注销后生效。
+Author: M哥
+Icon: https://wwg151.github.io/images/pavo.png
+Name: Pavo
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.mg.pavo-arm64.json
+
+Package: com.mg.pavo
+Version: 1.5.0
+Architecture: iphoneos-arm64e
+Maintainer: M哥
+Installed-Size: 7077
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Suggests: com.opa334.ccsupport
+Filename: debs/com.mg.pavo_1.5.0_iphoneos-arm64e.deb
+Size: 3159286
+MD5sum: 50865e4e7caa8ca02595948da65763af
+SHA1: 6c039c35700d9a916713331c535a3f0cd3aefe71
+SHA256: d0ebe92a0e4a679d1e18591757277a8a230435455dbb89ac69859344c093bac0
+Section: 界面美化与动效
+Description: 模块化 iOS 美化与系统增强：自定义锁屏、桌面、状态栏、控制中心及常用系统应用。
+ Pavo 将系统外观与实用功能集中在「设置 → Pavo」。支持简体中文和英文，可按模块启用，也可在 Pavo 首页搜索单项设置。
+ .
+ - 锁屏：调整时钟字体、大小、颜色和对齐方式，显示秒数；可模糊或调暗锁屏壁纸、隐藏实时倒计时卡片背景，或启用锁屏来电拒接按钮。iOS 16 另提供经典锁屏样式。
+ - 主屏幕：调整图标网格、间距、边距和文件夹布局；自定义图标名称、角标及长按菜单，管理隐藏应用、小组件和 App 资源库。应用选择列表也可显示通过 deb 安装的应用。
+ - Dock 与多任务：设置 Dock 图标数量、背景和边框，可使用浮动 Dock 或显示运行中应用的指示标记；应用切换器支持一键清理，可保留来源应用并在清理后返回，也可指定不清理的应用。
+ - 键盘：显示或隐藏键盘工具栏按钮，调整键盘底部高度、删除手势与深色外观；密码输入框也可继续使用已安装的第三方键盘。
+ - 状态栏与通知：自定义时间和日期格式、状态栏布局及实时上下行网速，按场景调整网速显示；也可调整通知的外观及部分操作。
+ - 控制中心与连接：调整控制中心背景模糊及模块外观。添加 Pavo 快捷模块需兼容的 CCSupport；解锁后可从快捷模块打开 Pavo 设置。长按低电量模式模块可查看电池循环次数、温度及容量等设备可提供的数据。
+ - 显示 Wi-Fi 二维码：在系统设置的已连接或已保存网络详情中直接显示 Wi-Fi 二维码；个人热点开启后也会在个人热点页显示二维码。
  - 影音与拍摄：自定义锁屏播放器的背景、边框、进度和音量控件，并提供音乐、照片和相机设置。录像补光限后置摄像头；录像暂停与继续仅面向 iOS 18 及以上的受支持录制模式。
  - 常用应用：可自定义电话的通话时间格式和记录颜色、信息的发送延迟、Safari 地址栏外观、备忘录强调色和系统设置页壁纸；「文件」页可隐藏「最近项目」和「共享」标签等分栏，并让文件打开时直接进入 iCloud 云盘。
  .
@@ -14370,6 +14345,44 @@ Description: 解除温控，一切从简即可。
 Author: be-huge & doimty
 Name: insulation
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.insulation-arm64e.json
+
+Package: com.qy.picsewcc
+Version: 4.9.1.1
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/PicsewCC-rootless-4.9.1.1.deb
+Size: 54628
+MD5sum: 0e6959d729c8834f47588f4c0845eeda
+SHA1: a009b7955a67f5059e16a23b02cf8bae4d121dfb
+SHA256: fe69c1b802aaeda0a6a657f6d362a4e4bc21dfc70c05f3d4ba6038a3c2efd3b9
+Section: 截图与标注
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+ picsewcc://start — 开始录制
+Author: Ntonia
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Name: Picsew-cc模块
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.picsewcc-arm64.json
+
+Package: com.qy.picsewcc
+Version: 4.9.1.1
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/PicsewCC-roothide-4.9.1.1.deb
+Size: 54560
+MD5sum: a6cf657cc3add7c96cc8d3c86a82f88e
+SHA1: 695e6f01162ae9d034785964e469cab5cea29384
+SHA256: 2963de7e7d1a5d4c9c8c698e5f291f78f4fe79274fe6dd3507a425943528347e
+Section: 截图与标注
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+ picsewcc://start — 开始录制
+Author: Ntonia
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Name: Picsew-cc模块
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.picsewcc-arm64e.json
 
 Package: com.qy.ultraswitcher
 Version: 4.9.1.9
@@ -18926,6 +18939,33 @@ Author: XsF1re
 Icon: https://axs66.github.io/pro/icon/vnodebypass.png
 Name: Vnodebypass 屏蔽越狱检测
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/kr.xsf1re.vnodebypass.json
+
+Package: local.qqallinone.control
+Version: 9.3.78-1.90
+Architecture: iphoneos-arm64
+Maintainer: Hao
+Filename: debs/QQRainbowCandy_1.90_rootless_iphoneos-arm64.deb
+Size: 1895630
+MD5sum: 647759af93807259dcb2dfc65f588718
+SHA1: 53b3982715e7fb7aeb4d2080000c95cbc39fbdd7
+SHA256: 06050b004aa8b34a61d3b481445ce3fba3a549ffe3b9d83a1b23cefd10f46d31
+Section: QQ 插件
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.90：优化悬浮底栏的拖动与回弹，保留清晰折射，默认关闭。
+ 可在彩虹糖设置 → 禁用功能 → 液态玻璃底栏开启。
+Author: Hao
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
+Name: QQ彩虹糖
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/local.qqallinone.control.json
 
 Package: love.litten.rose
 Version: 1.1.0
