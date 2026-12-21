@@ -9082,6 +9082,52 @@ Author: 清野
 Name: 电信优化-Roothide
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.custom.ctclient.donk-arm64e.json
 
+Package: com.custom.ctclient.donk
+Version: 4.9.1.5
+Architecture: iphoneos-arm64
+Maintainer: 清野
+Filename: debs/电信优化_4.9.1.5_无根.deb
+Size: 375284
+MD5sum: 3836cde67ca685d3912a859d54392e3a
+SHA1: d50a47eaeadb7badbcadc75944531b459185bd53
+SHA256: 38da4ec194e9793a0d1cfdaec7e04261c253b326938ac21335e41dcaf86ab074
+Section: 通讯与网络
+Icon: https://repo.qingye-repo.workers.dev/icons/com.custom.ctclient.donk.png
+Description: 话费修正：账单欠费时首页标签与金额显示红色「欠费金额」（原误显示「剩余话费」）；
+ 欠费/余额实时判断，每次进入首页清除 1 秒节流并重新抓取话费数据。
+ 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口，开屏广告与原底栏一并去掉。
+ - 话费账单：主卡大字显示，点按直达详细账单
+ - 流量语音：双半卡并排，实时数据自动抓取
+ - 常用入口：搜索、服务大厅、客服、充话费直达
+ - 原版切换：右上角一键互切，原版顶栏搜索旁带圆环的「新版」钮切回（PS：个别机型不显示切回新版按钮，点击搜索按钮旁空白处也可切回新版）
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: 清野
+Name: 电信优化-Rootless
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.custom.ctclient.donk-arm64.json
+
+Package: com.custom.ctclient.donk
+Version: 4.9.1.5
+Architecture: iphoneos-arm64e
+Maintainer: 清野
+Filename: debs/电信优化_4.9.1.5_隐根.deb
+Size: 375736
+MD5sum: dd4a614a6a193f8df4434009528a8b05
+SHA1: 2ccba543930df64402bba1e8a87c999451c435c1
+SHA256: a3d75fa3d70fab4a1c0bb730c197c2dcb832dca0b0672003f2f641d80fbbf8bf
+Section: 通讯与网络
+Icon: https://repo.qingye-repo.workers.dev/icons/com.custom.ctclient.donk.png
+Description: 话费修正：账单欠费时首页标签与金额显示红色「欠费金额」（原误显示「剩余话费」）；
+ 欠费/余额实时判断，每次进入首页清除 1 秒节流并重新抓取话费数据。
+ 中国电信整页重构：首页换成清爽盖层，只留话费、流量语音与常用入口，开屏广告与原底栏一并去掉。
+ - 话费账单：主卡大字显示，点按直达详细账单
+ - 流量语音：双半卡并排，实时数据自动抓取
+ - 常用入口：搜索、服务大厅、客服、充话费直达
+ - 原版切换：右上角一键互切，原版顶栏搜索旁带圆环的「新版」钮切回（PS：个别机型不显示切回新版按钮，点击搜索按钮旁空白处也可切回新版）
+ - 源内所有插件仅供本人学习交流使用,下载后请于24小时内删除!
+Author: 清野
+Name: 电信优化-Roothide
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.custom.ctclient.donk-arm64e.json
+
 Package: com.custom.mobilebusiness.donk
 Version: 1.0
 Architecture: iphoneos-arm64
