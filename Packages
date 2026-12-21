@@ -14298,6 +14298,46 @@ Author: 清野
 Name: free memory
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.freememory-arm64e.json
 
+Package: com.qy.freememory
+Version: 4.9.1.9
+Architecture: iphoneos-arm64
+Maintainer: 清野
+Installed-Size: 1038
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Replaces: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Filename: debs/com.qy.freememory_4.9.1.9_iphoneos-arm64.deb
+Size: 237182
+MD5sum: ffbe8a7b840e42693e74b31d2e564086
+SHA1: d4db3b03ca46708f889561faa9528af36d0fe77d
+SHA256: 6cf3e2a00454c171d2ed320cb5eea1fc6b53542e9b4b577dd5d59916d0391453
+Section: 后台与内存
+Icon: https://repo.qingye-repo.workers.dev/icons/com.qy.freememory.png
+Description: 一键结束后台 App 释放物理内存，只在设置页点「立即回收」时执行。(iOS 15-17)
+Author: 清野
+Name: free memory
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.freememory-arm64.json
+
+Package: com.qy.freememory
+Version: 4.9.1.9
+Architecture: iphoneos-arm64e
+Maintainer: 清野
+Installed-Size: 1038
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Replaces: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Filename: debs/com.qy.freememory_4.9.1.9_iphoneos-arm64e.deb
+Size: 237142
+MD5sum: c026d3272db00576d5a6a4ca3a1ea82a
+SHA1: d61ce4c3dfd5327241a0d10482a63c27c36c1f97
+SHA256: b53ef7efc9be487bb5a4abfd8cc69d842c1354e11fb78f22578a4c3a8f7806de
+Section: 后台与内存
+Icon: https://repo.qingye-repo.workers.dev/icons/com.qy.freememory.png
+Description: 一键结束后台 App 释放物理内存，只在设置页点「立即回收」时执行。(iOS 15-17)
+Author: 清野
+Name: free memory
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.freememory-arm64e.json
+
 Package: com.qy.insulation
 Version: 4.9.1.2
 Architecture: iphoneos-arm64
