@@ -16177,7 +16177,7 @@ Description: Snowboard theming engine
 Author: Spark & Dennis D. Bednarz
 Icon: https://axs66.github.io/pro/icon/snowboard.png
 Name: SnowBoard
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.spark.snowboard.json
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.spark.snowboard-arm64.json
 
 Package: com.spark.snowboard
 Version: 1.5.50
@@ -16198,7 +16198,75 @@ Description: Snowboard本体，所有扩展都将依赖此插件，单独使用�
 Author: Spark & Dennis D. Bednarz
 Icon: https://s1.imagehub.cc/images/2025/02/16/6184f5a172c0da2db10df7ddce6977bc.png
 Name: SnowBoard
-SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.spark.snowboard.json
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.spark.snowboard-arm64.json
+
+Package: com.spark.snowboard
+Version: 2.0.6
+Architecture: iphoneos-arm
+Maintainer: Spark
+Installed-Size: 14639
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Conflicts: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Replaces: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Provides: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Filename: debs/com.spark.snowboard_2.0.6_zh_iphoneos-arm.deb
+Size: 4124910
+MD5sum: 08d2f8829c171c929c9e0fb207c9f01f
+SHA1: 428766caf1f86b176779e51c28f2e855550c4cba
+SHA256: e81c95a25423932b5f34f568809cd01e0cecf326301c6bb282e6de1493bed366
+Section: 主题与字体
+Description: SnowBoard 2.0.6 全汉化集成版
+ 集成 SnowBoard 主题引擎、设置应用与全部 14 个扩展，
+ 基于 sparkdev.me 官方 2.0.6 安装包制作，界面已完整汉化。
+Author: Spark
+Name: SnowBoard
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.spark.snowboard-arm.json
+
+Package: com.spark.snowboard
+Version: 2.0.6
+Architecture: iphoneos-arm64
+Maintainer: Spark
+Installed-Size: 10148
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Replaces: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Provides: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Filename: debs/com.spark.snowboard_2.0.6_zh_iphoneos-arm64.deb
+Size: 3025180
+MD5sum: 10c1d76accee36551c04d075919dffda
+SHA1: bd1acbd4e58ae908110f40b11e27f49f227f1d06
+SHA256: fda39a17ba1b05462f996d227f5cc7d32ee661397c90a6786f1db7627e5fcc15
+Section: 主题与字体
+Description: SnowBoard 2.0.6 全汉化集成版
+ 集成 SnowBoard 主题引擎、设置应用与全部 14 个扩展，
+ 基于 sparkdev.me 官方 2.0.6 安装包制作，界面已完整汉化。
+Author: Spark
+Name: SnowBoard
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.spark.snowboard-arm64.json
+
+Package: com.spark.snowboard
+Version: 2.0.6
+Architecture: iphoneos-arm64e
+Maintainer: Spark
+Installed-Size: 10148
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Replaces: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Provides: com.spark.snowboardapplication,com.spark.snowboard.blur,com.spark.snowboard.dock,com.spark.snowboard.effects,com.spark.snowboard.fonts,com.spark.snowboard.labels,com.spark.snowboard.masks,com.spark.snowboard.pagedots,com.spark.snowboard.presetextension,com.spark.snowboard.respringextension,com.spark.snowboard.settingsicons,com.spark.snowboard.sharesheets,com.spark.snowboard.sounds,com.spark.snowboard.statusbar,com.spark.snowboard.ui,com.ipr.bytafont,com.bytafont.bytafont3,com.ipr.bytasharesheet,com.bytasharesheet.bytasharesheet3
+Filename: debs/com.spark.snowboard_2.0.6_zh_iphoneos-arm64e-nopatch.deb
+Size: 3056004
+MD5sum: 53a6d98a89ad3e193d7f914a5675bb3a
+SHA1: b32d17736b3b03616b20e1e2c04c4f2384e2866b
+SHA256: 0abd727d9ead6940c7a8420f837e29b630addef7a3acce3fd8ba698c19f771b1
+Section: 主题与字体
+Description: SnowBoard 2.0.6 全汉化集成版
+ 集成 SnowBoard 主题引擎、设置应用与全部 14 个扩展，
+ 基于 sparkdev.me 官方 2.0.6 安装包制作，界面已完整汉化。
+ RootHide 隐根版（iphoneos-arm64e）。
+Author: Spark
+Name: SnowBoard
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.spark.snowboard-arm64e.json
 
 Package: com.sunshinesong.dynamic-notifier
 Version: 1.0.4
