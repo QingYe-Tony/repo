@@ -765,6 +765,60 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
 Name: Hello Memory Status
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
 
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-15
+Architecture: iphoneos-arm
+Maintainer: zqbb
+Installed-Size: 22228
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-15_iphoneos-arm.deb
+Size: 5916872
+MD5sum: 34572bafdb4debf405fb3fb634a3d681
+SHA1: 7bfbbf85e3da8f954072b8136920882057c46927
+SHA256: 8368634e5eace1b74dc2d1e98c9b6b6cb1fa4f1b42046dd867223f3be14806ab
+Section: 后台与内存
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm.json
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-15
+Architecture: iphoneos-arm64
+Maintainer: zqbb
+Installed-Size: 22388
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-15_iphoneos-arm64.deb
+Size: 5948592
+MD5sum: 40cf22e73be3d78f70d8f5130813a1ab
+SHA1: c074102be843faf35db2b21f5596e344bce6a99e
+SHA256: 5c4cf09938404f0805325fd62cabbfa599897b3c699b357c680ea09c360ab7f8
+Section: 后台与内存
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64.json
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-15
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 22292
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-15_iphoneos-arm64e.deb
+Size: 6104324
+MD5sum: 6ea6ae1e5b6b5f739c1f5beab2eb4459
+SHA1: f247030b930005a4daebca1b51d9ff9311caf301
+SHA256: de786c6ee22436e8cb9aee0d936b0381b04acb21acd68ad08426f0a6eb027fe4
+Section: 后台与内存
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
+
 Package: cn.zqbb.hello.qactions
 Version: 1.3.0-1
 Architecture: iphoneos-arm64e
