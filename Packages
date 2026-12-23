@@ -19321,6 +19321,23 @@ Icon: https://axs66.github.io/pro/icon/sileo.png
 Name: Sileo
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/org.coolstar.sileo-arm64e.json
 
+Package: org.coolstar.sileo
+Version: 5.2.0-29
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_5.2.0-29_iphoneos-arm64e.deb
+Size: 2835236
+MD5sum: 3463143219673287b588e6f9ff43ce7a
+SHA1: 81f76b750187d4f8b57acb0670cf3af039429dbf
+SHA256: 7e11697b5962aa94183f31d963b1a4f8437f154551c39dd6d45d52193e8c99f1
+Section: 包管理与安装
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/org.coolstar.sileo-arm64e.json
+
 Package: org.mlgm.sileo
 Version: 2.5.1-22
 Architecture: iphoneos-arm64e
