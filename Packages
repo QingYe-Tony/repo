@@ -6121,6 +6121,47 @@ Author: Axs
 Name: AppGuard
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.appguard.json
 
+Package: com.axs.appicondance
+Version: 5.2.0-5
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 616
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.axs.appicondance_5.2.0-5_iphoneos-arm64.deb
+Size: 99620
+MD5sum: 1799d9326a8ad27d3dcbd6b55c11b21c
+SHA1: b0e98ec4a7e9414eebc3d5adf745837adc7c98ef
+SHA256: 7ad185470530ff1d13777ebf4c7d33d0ca69a0dd8696db186b4b662833057fd3
+Section: 桌面美化
+Description: SpringBoard 主屏特效合集：摇晃手机打篮球，以及主屏圣诞树
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+Name: AppiconDance
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.appicondance.json
+
+Package: com.axs.appicondance
+Version: 5.2.0-9
+Architecture: iphoneos-arm64
+Maintainer: Axs
+Installed-Size: 732
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.axs.appicondance_5.2.0-9_iphoneos-arm64.deb
+Size: 135074
+MD5sum: 8eaa559643c5d8084f8399847411cade
+SHA1: c6d45b460342cd5082ac89a35e4544772e70d20c
+SHA256: d7890cd31b877a083bb642b09569b2370a4db4bb3deddb6c933ddb2702b83d79
+Section: 桌面美化
+Description: SpringBoard 主屏特效合集：主屏列队舞动、摇晃打篮球与主屏圣诞树
+ * 开启“主屏图标浮动”后，主屏与 Dock 图标持续波浪列队舞动。
+ * 摇晃手机后主屏图标拼成打篮球动画，再摇一次回到原位。
+ * 主屏空白处双指长按开始圣诞树（图标拼成自转 3D 圣诞树，带星星、彩灯、飘雪和烟花），单击停止，长按打开圣诞主题设置面板。
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/appicon.png
+Name: AppiconDance
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.axs.appicondance.json
+
 Package: com.axs.appselect
 Version: 5.2.0-12
 Architecture: iphoneos-arm64
@@ -19483,6 +19524,40 @@ Size: 2835236
 MD5sum: 3463143219673287b588e6f9ff43ce7a
 SHA1: 81f76b750187d4f8b57acb0670cf3af039429dbf
 SHA256: 7e11697b5962aa94183f31d963b1a4f8437f154551c39dd6d45d52193e8c99f1
+Section: 包管理与安装
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/org.coolstar.sileo-arm64e.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-30
+Architecture: iphoneos-arm64
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_5.2.0-30_iphoneos-arm64.deb
+Size: 2562648
+MD5sum: 72517ee27277e40a4b2c0b1724eccc26
+SHA1: 214fbc1806b83199c86b7ec79af2e783f4186336
+SHA256: 0cfa69d99bf10f83b89050c58b72eed23a0eff0c39641443d7cfa0700ffd2777
+Section: 包管理与安装
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
+Author: Amy While & Axs <me@anamy.gay>
+Icon: https://axs66.github.io/pro/icon/sileo.png
+Name: Sileo
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/org.coolstar.sileo-arm64.json
+
+Package: org.coolstar.sileo
+Version: 5.2.0-30
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_5.2.0-30_iphoneos-arm64e.deb
+Size: 2600344
+MD5sum: 20ac6bcf3bf754df93bbe44c829567ea
+SHA1: 8ec4f37d136af4a63a41dfad8cfa8acc31edf91d
+SHA256: 9f3ee74e3ebfd2781e4a67f269d80a6425513fd8754b9de8ffcd1db16396d84c
 Section: 包管理与安装
 Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新等功能。
 Author: Amy While & Axs <me@anamy.gay>
