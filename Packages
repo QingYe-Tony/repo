@@ -9980,6 +9980,40 @@ Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resourc
 Name: YTLite
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dvntm.ytlite-arm64e.json
 
+Package: com.dyins.tweak
+Version: 1.2.1
+Architecture: iphoneos-arm
+Maintainer: DYins
+Installed-Size: 20426
+Depends: mobilesubstrate
+Filename: debs/DYins-1.2.1-rootful.deb
+Size: 7545808
+MD5sum: bf2eed5546c96c578f3cd4266c19136e
+SHA1: cf71a1a3ff397698684d89a639c2059ec9391d70
+SHA256: 7c59aafbac106d325bc70a49bcd9fb86bba55f56170a72ec5e6d4af3011b3e1a
+Section: 抖音插件
+Description: Douyin Ins/X Style & Enhancement Tweak
+Author: DYins
+Name: DYins
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dyins.tweak-arm.json
+
+Package: com.dyins.tweak
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: DYins
+Installed-Size: 20426
+Depends: mobilesubstrate
+Filename: debs/DYins-1.2.1-rootless.deb
+Size: 7549138
+MD5sum: 2bbbd184d3acea9393e43fafb81f1fe7
+SHA1: e9c6a9f08453d38b948aa8658d94984628c53ed1
+SHA256: ffd822864332743f2e6377cde470baf1123252d2a644084a2d61cf6daf37bd94
+Section: 抖音插件
+Description: Douyin Ins/X Style & Enhancement Tweak
+Author: DYins
+Name: DYins
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dyins.tweak-arm64.json
+
 Package: com.edge.siri
 Version: 3.1.1-9
 Architecture: iphoneos-arm64
@@ -13159,6 +13193,88 @@ Author: c1d3r
 Icon: https://axs66.github.io/pro/icon/PullOverPro.png
 Name: PullOver Pro
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.netskao.pulloverpro.json
+
+Package: com.ntonia.screenshottools
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 3492
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Recommends: com.opa334.ccsupport
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/截图工具_1.0.1_Rootless.deb
+Size: 1805766
+MD5sum: 589ef34ad89d1ad29118786ec48c74a6
+SHA1: 7de643f521e107a48a4f4f8770f59c64602e38cf
+SHA256: d29513ef1a24bd045117df491e5de5b051b45b14bd5a8037006f4419cac3013d
+Section: 截图与标注
+Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+Name: 截图工具
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.screenshottools-arm64.json
+
+Package: com.ntonia.screenshottools
+Version: 1.0.1+roothide
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 3492
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Recommends: com.opa334.ccsupport
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/截图工具_1.0.1_RootHide.deb
+Size: 1805726
+MD5sum: 56329b2f44dae47125c0399b9c79b902
+SHA1: 186419717e937ea68dc8cab241700ab03009461c
+SHA256: 329eb98c7d805f6ca1fe042a67e8af8f64f349c7908ea69ddf84c842aeabf4c6
+Section: 截图与标注
+Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+Name: 截图工具
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.screenshottools-arm64e.json
+
+Package: com.ntonia.scrollshotcc
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 33976
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Filename: debs/滚动长截图-1.0-rootless.deb
+Size: 30631996
+MD5sum: 983d9981e6881e6cef8826ba771f06f9
+SHA1: f0545b431cfb80f28f15b4586342e699d0fe1398
+SHA256: 784a1b3813dd918a374d0fa8b1f7189c8fd927e9b15b041bdf80157ed25a0bb3
+Section: 截图与标注
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑完需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Name: 滚动长截图
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc-arm64.json
+
+Package: com.ntonia.scrollshotcc
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 33976
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Conflicts: com.minis.scrollshotcc, com.minis.picsewcc
+Replaces: com.minis.scrollshotcc, com.minis.picsewcc
+Filename: debs/滚动长截图-1.0-roothide(1).deb
+Size: 30631004
+MD5sum: c829bc74aae4c4157af51911118bb4b0
+SHA1: c044967c4520fda8ea651ee91ee27f663844cccd
+SHA256: e67ddcc3b9070ee7506ae9834a443241227119f6219a847f5fc65cb3dcf4c3cb
+Section: 截图与标注
+Description: 滚动长截图-控制中心模块CC，自行到控制中心添加模块。❶采用SpringBoard全屏采集，❷ZNCC拼接无损，❸图片PNG保存并可复制到粘贴板，❹内置Picsew的套壳素材204款。提示：第一次震动代表运行了，等待通知横幅消失即可滑动，滑完需要的内容停下手指，第二次震动代表长截图结束，去相册查看即可
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC.png
+Name: 滚动长截图
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc-arm64e.json
 
 Package: com.nx.accode
 Version: 1.0
