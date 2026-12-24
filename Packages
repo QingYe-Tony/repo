@@ -14683,15 +14683,15 @@ Package: com.qy.mlgm.clippa
 Version: 4.9.1.1
 Architecture: iphoneos-arm64
 Maintainer: mlgm
-Installed-Size: 7764
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Installed-Size: 39260
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.mlgm.clippa
 Replaces: com.mlgm.clippa
 Filename: debs/com.qy.mlgm.clippa_4.9.1.1_iphoneos-arm64.deb
-Size: 2462724
-MD5sum: cb4636d5c307b6245a00859619a19bdd
-SHA1: 73899b926361e1fa5df147b86ec3583da1575fc8
-SHA256: ec0b7afff5849be53c9c50b362335d3bec77bdb519b5be0215124d6626af0b19
+Size: 32909820
+MD5sum: 5ef8f5b6a9d024444cccec8fdd803251
+SHA1: efe3fef80a7871cd0c299b65efd02bb7e0d7adf4
+SHA256: 8bbaa31b6e6764911e8acfa34c9899b6b1584eeaaf3e4e7c2e12fffe076f87a9
 Section: 后台与内存
 Priority: optional
 Description: 截图与悬浮贴图工具。清野二改
@@ -14704,16 +14704,16 @@ Package: com.qy.mlgm.clippa
 Version: 4.9.1.1
 Architecture: iphoneos-arm64e
 Maintainer: mlgm
-Installed-Size: 7820
+Installed-Size: 39320
 Pre-Depends: rootless-compat (>= 0.9)
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.mlgm.clippa
 Replaces: com.mlgm.clippa
 Filename: debs/com.qy.mlgm.clippa_4.9.1.1_iphoneos-arm64e.deb
-Size: 2476888
-MD5sum: 2f1448f56a06605b65ef91c28067a9dc
-SHA1: 634b118d34c150b175f35102f4deac13b13a556d
-SHA256: e08d00697246c149f9ffc3bdbb69525e7226f9c85287a904ff47f3a21b36e8e4
+Size: 32925456
+MD5sum: aa2666fc6125957df30f78ff2a218636
+SHA1: 2c62a9f739f59c0d4c8ce1b1edda0dc1ee07bd38
+SHA256: a1abfc0e37927d8eaf5d3fee1ea91c1999361be138bba41354df44b1ddaba7f9
 Section: 后台与内存
 Priority: optional
 Description: 截图与悬浮贴图工具。清野二改
