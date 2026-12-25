@@ -13724,6 +13724,63 @@ Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c1
 Name: WCRefine
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qimiao.WCRefine-arm64e.json
 
+Package: com.qimiao.WCRefine
+Version: 2.2.2-END
+Architecture: iphoneos-arm
+Maintainer: 热心网友
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/WCRefine_2.2.2-END_有根.deb
+Size: 9779412
+MD5sum: 0b435fcafc5bc64841dc25f24dec048b
+SHA1: 26a2bc54f567fde32f671e7ae04afc2c6aba15a5
+SHA256: 07290c7832ca14cab923a85f40c0ef734b03b900f97287918f7a33060a8a061a
+Section: 微信插件
+Priority: optional
+Description: 微信优化的重制版，上百种功能优化你的微信。
+Author: 热心网友
+Dev: 君临
+Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c161-c79f-ba51-2089219fb833/source/512x512bb.jpg
+Name: WCRefine
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qimiao.WCRefine-arm.json
+
+Package: com.qimiao.WCRefine
+Version: 2.2.2-END
+Architecture: iphoneos-arm64
+Maintainer: 热心网友
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/WCRefine_2.2.2-END_无根.deb
+Size: 9779040
+MD5sum: 2fe7dd552a4dfc64cb5c03d99f62cfb2
+SHA1: ab286a4b2a81e5fcadad491e269fe9e36430552e
+SHA256: 36d06e549eff02ed18b9f3697a896362622228e5e6cafd8169f40ccae803c405
+Section: 微信插件
+Priority: optional
+Description: 微信优化的重制版，上百种功能优化你的微信。
+Author: 热心网友
+Dev: 君临
+Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c161-c79f-ba51-2089219fb833/source/512x512bb.jpg
+Name: WCRefine
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qimiao.WCRefine-arm64.json
+
+Package: com.qimiao.WCRefine
+Version: 2.2.2-END
+Architecture: iphoneos-arm64e
+Maintainer: 热心网友
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: debs/WCRefine_2.2.2-END_隐根.deb
+Size: 9778860
+MD5sum: a0289a6d02fb0befec007bd5c52d2ccd
+SHA1: fc22da4c8ebf78741f766a4beb2cc5bcc41f5209
+SHA256: b2540f54249e261e51fa870191238c3a2cd0b75ba419c7085cf982bde3dd389a
+Section: 微信插件
+Priority: optional
+Description: 微信优化的重制版，上百种功能优化你的微信。
+Author: 热心网友
+Dev: 君临
+Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c161-c79f-ba51-2089219fb833/source/512x512bb.jpg
+Name: WCRefine
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qimiao.WCRefine-arm64e.json
+
 Package: com.qingye.airdropboost
 Version: 4.9.1.1
 Architecture: iphoneos-arm64
