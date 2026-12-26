@@ -10055,6 +10055,57 @@ Author: DYins
 Name: DYins
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dyins.tweak-arm64.json
 
+Package: com.dyins.tweak
+Version: 1.3.0
+Architecture: iphoneos-arm
+Maintainer: DyKit
+Installed-Size: 21775
+Depends: mobilesubstrate
+Filename: debs/DyKit-1.3.0-rootful.deb
+Size: 7303048
+MD5sum: b638baadace6dc31a299d09d12855f34
+SHA1: 28ac570ac31a4ce03d4bd02c3594e75728079e8a
+SHA256: 7dd0bc784e9c058da6d563739b32d3523c5cb10fb25be604c292f443141b0d0e
+Section: 抖音插件
+Description: Douyin Ins/X Style & Enhancement Tweak
+Author: DyKit
+Name: DyKit
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dyins.tweak-arm.json
+
+Package: com.dyins.tweak
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: DyKit
+Installed-Size: 21775
+Depends: mobilesubstrate
+Filename: debs/DyKit-1.3.0-rootless.deb
+Size: 7293910
+MD5sum: 970c5d6054e8ff1a7064c4b1d9d485eb
+SHA1: fe63de61e4af0d96c2783d439fbb37b147036772
+SHA256: f0f008ce6e0d43c944a32ee2ea48ad8837643da044e4b9b7e6af210e4a2a1e10
+Section: 抖音插件
+Description: Douyin Ins/X Style & Enhancement Tweak
+Author: DyKit
+Name: DyKit
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dyins.tweak-arm64.json
+
+Package: com.dyins.tweak
+Version: 1.3.0
+Architecture: iphoneos-arm64e
+Maintainer: DyKit
+Installed-Size: 21775
+Depends: mobilesubstrate
+Filename: debs/DyKit-1.3.0-roothide.deb
+Size: 7294372
+MD5sum: 0f927ffb51cb59b727c9a33681939cbf
+SHA1: 339448c3484bd955468991fe09c6f42457111a51
+SHA256: 665c63d13d61d136a56db5b0cce296e2ddb3d38dffe40d50e7b429ac6f45b245
+Section: 抖音插件
+Description: Douyin Ins/X Style & Enhancement Tweak (RootHide)
+Author: DyKit
+Name: DyKit
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dyins.tweak-arm64e.json
+
 Package: com.edge.siri
 Version: 3.1.1-9
 Architecture: iphoneos-arm64
