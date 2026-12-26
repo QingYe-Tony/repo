@@ -10021,6 +10021,24 @@ Author: duo
 Name: ThemeLab
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.duo.themelab.json
 
+Package: com.duo.themelab
+Version: 1.8.3
+Architecture: iphoneos-arm64
+Maintainer: duo
+Installed-Size: 35900
+Depends: mobilesubstrate
+Filename: debs/ThemeLab-1.8.3-arm64-arm64e.deb
+Size: 10156526
+MD5sum: 5428f9cc98fe81004dca3e87b04829a7
+SHA1: 6b322a153f1951d5b7a31792ee36ded5d3e3a1c0
+SHA256: 87248c80d8b1abf79ccdd514061788a965d163afdab302702fd799a16207e58d
+Section: 微信插件
+Icon: https://repo.qingye-repo.workers.dev/icons/com.duo.themelab.png
+Description: 微信主题美化插件 - ThemeLab
+Author: duo
+Name: ThemeLab
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.duo.themelab.json
+
 Package: com.dvntm.ytlite
 Version: 5.2~b4
 Architecture: iphoneos-arm
