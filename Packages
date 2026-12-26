@@ -18750,6 +18750,25 @@ Author: junhong
 Name: 番茄净化
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/fanqiefn.json
 
+Package: fanqiefn
+Version: 3.6.0
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 4888
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/番茄净化_3.6.0_rootless.deb
+Size: 2130446
+MD5sum: d48c4365cfa70b585b71843531331382
+SHA1: 52796e9f5c820358d76d318b9c8cafd2eeac1efa
+SHA256: 5c6e7d59cd11b22e92daded3aa27e5af51ea980712e6b398d520eb1674b91630
+Section: 视频与社交 App
+Homepage: https://fanqie.weiaifadian.com
+Icon: https://repo.qingye-repo.workers.dev/icons/fanqiefn.png
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Author: junhong
+Name: 番茄净化
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/fanqiefn.json
+
 Package: fanqiefn.roothide
 Version: 3.5.3
 Architecture: iphoneos-arm64e
@@ -18766,6 +18785,28 @@ SHA1: 12bb3a8cbcae288b5b409346ebde5e307c5d031f
 SHA256: fd818d647c6260ee3ba659f85ec43806994b3c8c54cc39bef59a69ed76b068f4
 Section: 视频与社交 App
 Homepage: https://fanqie.goforit.si
+Icon: https://repo.qingye-repo.workers.dev/icons/fanqiefn.roothide.png
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Author: junhong
+Name: 番茄净化 (Roothide)
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/fanqiefn.roothide.json
+
+Package: fanqiefn.roothide
+Version: 3.6.0
+Architecture: iphoneos-arm64e
+Maintainer: junhong
+Installed-Size: 4872
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: fanqiefn
+Replaces: fanqiefn
+Provides: fanqiefn
+Filename: debs/番茄净化_3.6.0_roothide.deb
+Size: 2119756
+MD5sum: 58d86a5a21631975e511430cd9481557
+SHA1: 17be9c2f4dbfe14e83b5629e582b0703e8ea62b2
+SHA256: a02f6fcb53e6c679c4bc9da1b3cfece0277e3cd740c8df2a6b00f6f30ff9d106
+Section: 视频与社交 App
+Homepage: https://fanqie.weiaifadian.com
 Icon: https://repo.qingye-repo.workers.dev/icons/fanqiefn.roothide.png
 Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
 Author: junhong
@@ -18789,6 +18830,23 @@ Author: Junhong
 Name: 红果净化
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/hongguofn.json
 
+Package: hongguofn
+Version: 2.3.0
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 14608
+Filename: debs/红果净化_2.3.0_rootless.deb
+Size: 7367594
+MD5sum: 316602178ee05f491b6a3930bfd84d2a
+SHA1: 724cb9ddd4f977332ccbf70d5386a911c582e9b5
+SHA256: 92cf333923333b66a6ef14a967aa4e03af4b2a5a790542aba692e0ed7dcaf88a
+Section: 视频与社交 App
+Icon: https://repo.qingye-repo.workers.dev/icons/hongguofn.png
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
+Name: 红果净化
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/hongguofn.json
+
 Package: hongguofn.roothide
 Version: 2.2.13
 Architecture: iphoneos-arm64e
@@ -18799,6 +18857,23 @@ Size: 8138978
 MD5sum: 72388480ef6ce21b016c4ca810491654
 SHA1: c03d953d96fec2493224d15a97dcc8e1a5eda857
 SHA256: 1e961ec6406f35715e8bc344d2f28ff92f35713078a8825cce6dd191494c3963
+Section: 视频与社交 App
+Icon: https://repo.qingye-repo.workers.dev/icons/hongguofn.roothide.png
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
+Name: 红果净化 (Roothide)
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/hongguofn.roothide.json
+
+Package: hongguofn.roothide
+Version: 2.3.0
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 14672
+Filename: debs/红果净化_2.3.0_roothide.deb
+Size: 7405408
+MD5sum: d615bf10508f27d8af9c82f9e4acaee0
+SHA1: fcb9584830856cbe0a912a73f0ab924368b24837
+SHA256: 08e79dd0a7f42ed9fb68193ebd2c5e2bf20a6430c9cd962e238cd5fec6b18358
 Section: 视频与社交 App
 Icon: https://repo.qingye-repo.workers.dev/icons/hongguofn.roothide.png
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
