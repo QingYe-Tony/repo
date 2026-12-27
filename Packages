@@ -13476,6 +13476,76 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/i
 Name: 滚动长截图
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc-arm64e.json
 
+Package: com.ntonia.scrollshotcc
+Version: 1.1.3
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 1092
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图-1.1.3-无根.deb
+Size: 244038
+MD5sum: a116e7d287d478e4ebb131ddb1f5ef54
+SHA1: 2b6973d08eb67e8b1bafd74998a68a3fc3afcd8a
+SHA256: cdcb76446cd57a85a2e503d6c4261b1f3e254664faf58fc1ab48740a295ff23d
+Section: 截图与标注
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc-arm64.json
+
+Package: com.ntonia.scrollshotcc
+Version: 1.1.3
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 1092
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图-1.1.3-隐根.deb
+Size: 369532
+MD5sum: cfb3a4f49d2f0891cd90e1abed563df6
+SHA1: ab0ab8de18a66da5db690c26387b88679810592e
+SHA256: a069c3d82d92bcd17a5874612e4eae0763822dedb7130dee1fd225b7f0fba060
+Section: 截图与标注
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc-arm64e.json
+
+Package: com.ntonia.scrollshotcc.mockups
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Ntonia
+Depends: firmware (>= 15.0)
+Filename: debs/滚动长截图套壳素材包-1.0-rootless .deb
+Size: 30707088
+MD5sum: 896e7394e271674ae7c7427d5c4018fe
+SHA1: d88b59b00ef020d5addbc9343e9f45c561dd7a45
+SHA256: 4c72bc04729014ac19a7aa382c4079fa4726b30a7c0d5571c2685872c27ad80f
+Section: 截图与标注
+Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图套壳素材
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc.mockups-arm.json
+
+Package: com.ntonia.scrollshotcc.mockups
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Depends: firmware (>= 15.0)
+Filename: debs/滚动长截图套壳素材包-1.0-roothide.deb
+Size: 30705688
+MD5sum: 6e0c2ea840c92528f31273cf704ecae2
+SHA1: 95429c2d5a623e1d45fd3b8c13fc3ec42a373c20
+SHA256: cdadc4b249b1474ff88407289524d0fe46513d536312ce110842eef08e7c04a6
+Section: 截图与标注
+Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件 ）
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图套壳素材
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc.mockups-arm64e.json
+
 Package: com.nx.accode
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -18863,6 +18933,69 @@ Author: daniel
 Name: Batman (roothide)
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/daniel.batman.json
 
+Package: dev.px86.encore-lite
+Version: 0.4.14
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/dev.px86.encore-lite_0.4.14_iphoneos-arm.deb
+Size: 2870080
+MD5sum: 666b76c399c9068cb528496cedb1efda
+SHA1: a59be8d5655f72801af4e2481cc0c5352d1239c9
+SHA256: 33a2525d20d2893a24092eb301a9df51dd1983026715483515974b0c07fa04bb
+Section: 依赖库
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm.json
+
+Package: dev.px86.encore-lite
+Version: 0.4.14
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/dev.px86.encore-lite_0.4.14_iphoneos-arm64.deb
+Size: 2876332
+MD5sum: 49a21005ad2ae8620afe9b8790621182
+SHA1: 9154adc54e43ad5d17f1e1e11627a5aa4a101b00
+SHA256: a7a6752fff510af651c70da95712fa6c5e441454df3e21c3f513d92917a0fa53
+Section: 依赖库
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm64.json
+
+Package: dev.px86.encore-lite
+Version: 0.4.14
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/dev.px86.encore-lite_0.4.14_iphoneos-arm64e.deb
+Size: 2875572
+MD5sum: c60f30d10fc1e75c3617712593790c02
+SHA1: 392e62332c3ba3495ea284e03a9f9c5de2e6cb87
+SHA256: 25afc191f5e2bfe3e628ec8eed9b036b6e9e8aea9b7d9ff5c7747c70f66d36a3
+Section: 依赖库
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm64e.json
+
 Package: dylv.liquidass.zh-hans
 Version: 0.0.9a
 Architecture: iphoneos-arm
@@ -19051,6 +19184,23 @@ Author: Junhong
 Name: 红果净化
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/hongguofn.json
 
+Package: hongguofn
+Version: 2.3.1
+Architecture: iphoneos-arm64
+Maintainer: Junhong
+Installed-Size: 15160
+Filename: debs/红果净化_2.3.1_rootless.deb
+Size: 7679604
+MD5sum: d84de67bf265b1236d7fa9ee53e55aaa
+SHA1: a389f1556e6b35364b3b010bb48eb766624c44c7
+SHA256: e4c231296d8e6a1598fd429a8aea9085f90f53856a05bf6f88739a46f4442f6a
+Section: 视频与社交 App
+Icon: https://repo.qingye-repo.workers.dev/icons/hongguofn.png
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
+Name: 红果净化
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/hongguofn.json
+
 Package: hongguofn.roothide
 Version: 2.2.13
 Architecture: iphoneos-arm64e
@@ -19078,6 +19228,23 @@ Size: 7405408
 MD5sum: d615bf10508f27d8af9c82f9e4acaee0
 SHA1: fcb9584830856cbe0a912a73f0ab924368b24837
 SHA256: 08e79dd0a7f42ed9fb68193ebd2c5e2bf20a6430c9cd962e238cd5fec6b18358
+Section: 视频与社交 App
+Icon: https://repo.qingye-repo.workers.dev/icons/hongguofn.roothide.png
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
+Name: 红果净化 (Roothide)
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/hongguofn.roothide.json
+
+Package: hongguofn.roothide
+Version: 2.3.1
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 15032
+Filename: debs/红果净化_2.3.1_roothide.deb
+Size: 7652330
+MD5sum: a5cf9d6f05d03e5019f9e3fa5eb719a2
+SHA1: ede2a5dd38e3de1771ff5178b8a8580000bb0b68
+SHA256: 01751ecd54a8780e6281855cf56e2d4fa7f203b0040b5c9cf40353aea56c16a2
 Section: 视频与社交 App
 Icon: https://repo.qingye-repo.workers.dev/icons/hongguofn.roothide.png
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
