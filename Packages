@@ -13584,6 +13584,42 @@ Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/i
 Name: 滚动长截图
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc-arm64e.json
 
+Package: com.ntonia.scrollshotcc
+Version: 1.1.6
+Architecture: iphoneos-arm64
+Maintainer: Ntonia
+Installed-Size: 2180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图-1.1.6-rootless.deb
+Size: 527208
+MD5sum: a38e4f2ec8a95dbddbfc1fce510a972d
+SHA1: 261c3e22888f9edb7f19ac825d2ce698df240cde
+SHA256: 2d24d936f0883838c6c0a1349729dc9f266377c6a7ad5da33bd366eb7c70785c
+Section: 截图与标注
+Description: 启动方式：URL链接、控制中心模块、实体按键。点击长截图预览进入编辑界面
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc-arm64.json
+
+Package: com.ntonia.scrollshotcc
+Version: 1.1.6
+Architecture: iphoneos-arm64e
+Maintainer: Ntonia
+Installed-Size: 2180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图-1.1.6-roothide(5).deb
+Size: 893434
+MD5sum: 5cf390a2d87a77b1875d2d4f7860ac0f
+SHA1: 8417dd265b258f85fe9babfc3ffb559b913b64ae
+SHA256: de14bef3c90749191022c0a152d707b19f37252764454406550058fa25fd459a
+Section: 截图与标注
+Description: 启动方式：URL链接、控制中心模块、实体按键。点击长截图预览进入编辑界面
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Name: 滚动长截图
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.ntonia.scrollshotcc-arm64e.json
+
 Package: com.ntonia.scrollshotcc.mockups
 Version: 1.0
 Architecture: iphoneos-arm
