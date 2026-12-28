@@ -17446,6 +17446,46 @@ Icon: https://img.chariz.cloud/icon/akara/icon@3x.png
 Name: Akara
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.trifecta.akara.json
 
+Package: com.tsangbaby.dragenablerx
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 749
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, iya.banana.hide2less.compat (>= 0.1.0)
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: debs/com.tsangbaby.dragenablerx-1.0.3-rootless.deb
+Size: 165892
+MD5sum: 7f77a9b44be11b2d0f8750883d398d43
+SHA1: d538a54cc4c2f3ad302e24cf757565ed81a587fc
+SHA256: 2ac0a8333d340c15647d55e1d8a0287157a3b9c33c05d5b70a791e3f3e71d101
+Section: QQ 插件
+Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
+Author: Tsangbaby
+Name: DragEnablerX
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.tsangbaby.dragenablerx-arm64.json
+
+Package: com.tsangbaby.dragenablerx
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 772
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: debs/com.tsangbaby.dragenablerx-1.0.3-roothide.deb
+Size: 168500
+MD5sum: e8c83cdb97973ea9b21b653c348a6754
+SHA1: 958589dd4a97cd4b8a5d513647f7b95ad357adbf
+SHA256: 90b1d948c015964fbb7fb10040751208758413c12780ac47f4c7abbce423a871
+Section: QQ 插件
+Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
+Author: Tsangbaby
+Name: DragEnablerX
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.tsangbaby.dragenablerx-arm64e.json
+
 Package: com.tsangbaby.galaxy
 Version: 5.2.0-6
 Architecture: iphoneos-arm64
