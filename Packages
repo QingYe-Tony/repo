@@ -19032,6 +19032,52 @@ Author: px86
 Name: Encore Lite
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm64e.json
 
+Package: dev.px86.encore-lite
+Version: 0.5.5
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17316
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.5.5_iphoneos-arm.deb
+Size: 2900876
+MD5sum: c0208adfc02be28b0ef9dc7f9bff4373
+SHA1: 1ff64e7c770dea4d78a418505091ca2e7794417a
+SHA256: 80063da30cde4015e229f96db2b8abc9fe15272ffb6ed00b4e2f14b4080cfa89
+Section: 依赖库
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm.json
+
+Package: dev.px86.encore-lite
+Version: 0.5.5
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 42890
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.5.5_iphoneos-arm64.deb
+Size: 4831380
+MD5sum: f4f2746ee726c265a2a6c5547667c792
+SHA1: 60fdfeb97459fdeae4203e152455753531f75345
+SHA256: 89ef592e4176979114420b891755d995b30e26f3e229f269b900f67b769a2555
+Section: 依赖库
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm64.json
+
 Package: dylv.liquidass.zh-hans
 Version: 0.0.9a
 Architecture: iphoneos-arm
