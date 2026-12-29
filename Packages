@@ -15314,6 +15314,49 @@ Icon: https://mlgm66.github.io/icon/clippa.png
 Name: Clippa
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.mlgm.clippa-arm64e.json
 
+Package: com.qy.mlgm.clippa
+Version: 4.9.1.2
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 46352
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/com.qy.mlgm.clippa_4.9.1.2_iphoneos-arm64.deb
+Size: 37175968
+MD5sum: 10b3f44ccdea528ec50428d7cebb4592
+SHA1: 218ee7f7506aef202c7a3d1bbf86ccaa40a222d1
+SHA256: 0ed6ee53939e93dd2b1caa1f5c8a2ddcd5ea30bcd93ecd3f7ee9d3df98b67119
+Section: 后台与内存
+Priority: optional
+Description: 截图与悬浮贴图工具。清野二改
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Name: Clippa
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.mlgm.clippa-arm64.json
+
+Package: com.qy.mlgm.clippa
+Version: 4.9.1.2
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 46352
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
+Filename: debs/com.qy.mlgm.clippa_4.9.1.2_iphoneos-arm64e.deb
+Size: 37175176
+MD5sum: 3d095e295d52c6c3e657973b107f1f44
+SHA1: 16ade78350b735982445f027e48c3871a89370e0
+SHA256: ab2f2d57a29fad708206913c68a735b9e40f8410a0969b2c5665886264ca186a
+Section: 后台与内存
+Priority: optional
+Description: 截图与悬浮贴图工具。清野二改
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Name: Clippa
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.mlgm.clippa-arm64e.json
+
 Package: com.qy.picsewcc
 Version: 4.9.1.1
 Architecture: iphoneos-arm64
