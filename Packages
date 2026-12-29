@@ -15461,6 +15461,66 @@ Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
 Name: Ultra Switcher
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64e.json
 
+Package: com.qy.ultraswitcher
+Version: 4.9.1.10
+Architecture: iphoneos-arm
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher_4.9.1.10_iphoneos-arm.deb
+Size: 1009570
+MD5sum: 5a802b4e0aa0275cef61326704057d06
+SHA1: bbc582d98aca05d6cd67415cc6a5c067de56213c
+SHA256: 4c4991615f42204e1168fef506e0580956a7eed0c9ee5b30c1e6f7da1f332bcb
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm.json
+
+Package: com.qy.ultraswitcher
+Version: 4.9.1.10
+Architecture: iphoneos-arm64
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher_4.9.1.10_iphoneos-arm64.deb
+Size: 1009542
+MD5sum: 5a9e4bbd101ee66766ff4aeef903b5b0
+SHA1: 21eae90280b6cc301927e880b02b88db65f4cd7f
+SHA256: 42ccd7d654e31a09e9a3875dd7eb38575f37802a886749891a3962541e9fd29d
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64.json
+
+Package: com.qy.ultraswitcher
+Version: 4.9.1.10
+Architecture: iphoneos-arm64e
+Maintainer: Ultra Team
+Installed-Size: 1648
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 26.0.1)
+Conflicts: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Replaces: com.ultrateam.ultraswitcher, com.qy.ultraswitcher.whitelist, com.ultrateam.ultraswitcher.whitelist
+Filename: debs/com.qy.ultraswitcher_4.9.1.10_iphoneos-arm64e.deb
+Size: 1008464
+MD5sum: acbeffafca7409c4f73b6af3dfe5df08
+SHA1: 0d13b1c45b00dc5b0ade5992bb773d36670e3e3b
+SHA256: a0df70b2637fe37b62c6811cf0614334770483026af0b854c959ee2fc71c4929
+Section: 后台与内存
+Description: 全新 3D 应用切换器，提供 12 种切换样式（含「iPad 模式」分页网格总览）与 6 种关闭特效。向上滑动卡片关闭单个应用，也可一键关闭全部。支持 iOS 15.0 - 26.0.1，兼容无根、RootHide 与有根环境。内置应用白名单功能：在设置中勾选需保留的应用后，点击「清理后台」时这些应用不会被关闭。
+Author: Ultra Team
+Icon: https://repo.nexusjb.com/icons/com.ultrateam.ultraswitcher.png
+Name: Ultra Switcher
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.ultraswitcher-arm64e.json
+
 Package: com.rain.wallpapergenerator
 Version: 1.0.0-15+debug
 Architecture: iphoneos-arm64
