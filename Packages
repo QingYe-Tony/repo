@@ -16009,6 +16009,44 @@ Icon: https://media.havoc.app/672ab6f3a80bcf5e2e0abe8c?w=1920&q=75
 Name: Immortalizer
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sergy.immortalizer-arm64e.json
 
+Package: com.sharehotspotvpn.tweak
+Version: 1.4.10
+Architecture: iphoneos-arm64
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.sharehotspotvpn.tweak-1.4.10-rootless.deb
+Size: 122248
+MD5sum: 2eb090e8561f5bc71e5925e20bf9ba9a
+SHA1: 9d338210e04fa8576a71345ebfd84ff7c18c2058
+SHA256: 2fa2cf770e2baab3bd2063cf64dac418ae4b032482e3935bd25937da8f4850a1
+Section: 状态栏
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Author: zhuifeng
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+Name: VPN热点共享
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sharehotspotvpn.tweak-arm64.json
+
+Package: com.sharehotspotvpn.tweak
+Version: 1.4.10
+Architecture: iphoneos-arm64e
+Maintainer: zhuifeng
+Installed-Size: 1200
+Depends: preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.sharehotspotvpn.tweak-1.4.10-roothide.deb
+Size: 121588
+MD5sum: adfc7c6370298464dbb994c37927eb42
+SHA1: 8faa2c73c69666402207a20f9f2ef2e16e568783
+SHA256: 2af602cd1a96cf30b494b627fad05d5eb1c578bf49aa4be86633802b289fe3aa
+Section: 状态栏
+Description: 一键通过个人热点共享本机 Wi-Fi、移动数据或 Shadowrocket/VPN（Wi-Fi 与 Wi-Fi+VPN 叠加需 iPhone XS 及以上机型，支持无卡/关蜂窝/飞行模式、状态栏保留 Wi-Fi 图标；老机型支持插卡蜂窝+VPN 共享），连入设备零配置，控制中心支持轻点开关与长按 5 模式菜单切换，事件驱动超省电，兼容 iOS 15–17 Rootless/RootHide。
+Author: zhuifeng
+Depiction: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn.html
+Icon: https://temple002.github.io/zhuifeng/depictions/sharehotspotvpn/icon.png
+Name: VPN热点共享
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.sharehotspotvpn.tweak-arm64e.json
+
 Package: com.sini.3dnetworkfixer
 Version: 1.1-8
 Architecture: iphoneos-arm64
