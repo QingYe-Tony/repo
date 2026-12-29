@@ -10419,6 +10419,40 @@ Author: 🐶
 Name: SystemX
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.gou.systembox.json
 
+Package: com.hang.adpicker
+Version: 1.0-3
+Architecture: iphoneos-arm64
+Maintainer: 航
+Installed-Size: 272
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
+Filename: debs/com.hang.adpicker_1.0-3_iphoneos-arm64.deb
+Size: 27130
+MD5sum: 55ac68a80f1bbdcd2e2068026bddc231
+SHA1: 023bd1531159330e8d8fada069d74b7e289fba2c
+SHA256: dad57dd7ff593ee47b0078eee6e1d44ba184ba418307acb0aae0789e6a6a4567
+Section: 修复与兼容
+Description: 为 iOS 17 的隔空投送添加「打开方式」菜单。
+Author: 航
+Name: ADPicker
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.hang.adpicker-arm64.json
+
+Package: com.hang.adpicker
+Version: 1.0-3
+Architecture: iphoneos-arm64e
+Maintainer: 航
+Installed-Size: 272
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 17.0)
+Filename: debs/com.hang.adpicker_1.0-3_iphoneos-arm64e.deb
+Size: 25754
+MD5sum: babb3a37b277f62377c1849cbb00de2a
+SHA1: 2a5d6068c935be3d661bd70e12273c12c9a5a273
+SHA256: 3468e404fb747c99121b1ae37f82fd5b6902a7c178da492ef61d535a36e85fce
+Section: 修复与兼容
+Description: 为 iOS 17 的隔空投送添加「打开方式」菜单。
+Author: 航
+Name: ADPicker
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.hang.adpicker-arm64e.json
+
 Package: com.hang.squidgesturepro-ios17fix
 Version: 2.3
 Architecture: iphoneos-arm64e
