@@ -873,6 +873,60 @@ Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
 Name: Hello Memory Status
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
 
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-17
+Architecture: iphoneos-arm
+Maintainer: zqbb
+Installed-Size: 22788
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-17_iphoneos-arm.deb
+Size: 6063616
+MD5sum: e7cf5e331684656ae4f5c51325a23a32
+SHA1: 46b3764f69bf59a78a3139a3c0b6be32e09637be
+SHA256: 0e571f934ab83b7a944bf395a47e127da27e102d178172243c25a67d69d81c10
+Section: 后台与内存
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm.json
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-17
+Architecture: iphoneos-arm64
+Maintainer: zqbb
+Installed-Size: 22788
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-17_iphoneos-arm64.deb
+Size: 6038382
+MD5sum: f29ffaf2ce5daeda0f7187c53f8589ad
+SHA1: 132e646bd7c6e5b548ce90181c6e6c565b99be3f
+SHA256: 80b0c51954cfd41fa4bcd6b432d070e0b8116534c7ad0b0ed61ca475128b4c4b
+Section: 后台与内存
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64.json
+
+Package: cn.zqbb.hello.memorystatus
+Version: 3.9.0-17
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 22644
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 14.0), preferenceloader, launchctl, com.opa334.libsandy
+Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-17_iphoneos-arm64e.deb
+Size: 6130920
+MD5sum: 21312692bd0b70cb1bd715fbb83f4f49
+SHA1: 61aaf17b668c79c1432efd5f0a18c9b7914bf975
+SHA256: cc432b2ed4c6f069493e6f93248d6dc7e9ecd7c25535268cadc5ad5294450719
+Section: 后台与内存
+Description: Set memorystatus to avoid being killed by the system
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.memorystatus.png
+Name: Hello Memory Status
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cn.zqbb.hello.memorystatus-arm64e.json
+
 Package: cn.zqbb.hello.qactions
 Version: 1.3.0-1
 Architecture: iphoneos-arm64e
@@ -8642,6 +8696,43 @@ Author: crctdd
 Name: ShortBar
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.crctdd.shorbar-arm64e.json
 
+Package: com.crctdd.siripromax
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.siripromax_1.0.1_iphoneos-arm64.deb
+Size: 1219326
+MD5sum: 3d62e0f0b2f5156e4323d3c6f0f9debc
+SHA1: 7abaeb42ccbb95b4669e73b0a30179a2d3bed9f1
+SHA256: 74d89b3d19497b48f1a5633f8de9a2f82df4d713ea71c6d5df607fd736d1f351
+Section: 后台与内存
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.crctdd.siripromax-arm64.json
+
+Package: com.crctdd.siripromax
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.siripromax_1.0.1_iphoneos-arm64e.deb
+Size: 1218458
+MD5sum: 77cb17502313f75ee5380602a3b6cc3f
+SHA1: 3d040c7632ab9535ebaa3875f9a7138b3c738210
+SHA256: b8f52aeaab427cbade2830b0b8b17ceeed0e366bf0fc0c617cdfd0091600970d
+Section: 后台与内存
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.crctdd.siripromax-arm64e.json
+
 Package: com.crctdd.stayalivelite
 Version: 0.1.3
 Architecture: iphoneos-arm64
@@ -10634,6 +10725,57 @@ Icon: https://huayuarc.github.io/icon/cputhermal.png
 Name: CPU 解除温控
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.huayuarc.cputhermal-arm64e.json
 
+Package: com.icraze.fuckoffairdrop
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.icraze.fuckoffairdrop_1.0_iphoneos-arm.deb
+Size: 2572
+MD5sum: 2b51eaee2038ae07b37d2a208a6f0815
+SHA1: c4df2a3455ce1cebe97d2c225aa7970239e50937
+SHA256: 3183a9f16c11bf5c9d41c6a8a60abd7214a73fc0fff49d6671731fa3fa28fac2
+Section: 修复与兼容
+Description: Stop AirDrop from automatically installing .ipa files
+Author: iCraze
+Name: Fuck Off AirDrop
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.icraze.fuckoffairdrop-arm.json
+
+Package: com.icraze.fuckoffairdrop
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.icraze.fuckoffairdrop_1.0_iphoneos-arm64.deb
+Size: 2656
+MD5sum: 359ff2c8439d811274f3cddd099a15a2
+SHA1: 6140eec5f9fa1137b56fc958834188435d77c4e4
+SHA256: d601c4342f096834401ef3e58bd6306df034e16df9aa231a93b74ef1f1b22b52
+Section: 修复与兼容
+Description: Stop AirDrop from automatically installing .ipa files
+Author: iCraze
+Name: Fuck Off AirDrop
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.icraze.fuckoffairdrop-arm64.json
+
+Package: com.icraze.fuckoffairdrop
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.icraze.fuckoffairdrop_1.0_iphoneos-arm64e.deb
+Size: 2874
+MD5sum: 51dd62db38d427b833a07f9bc9991d05
+SHA1: 1d90b10189940a59b62b6043a65147969610d29f
+SHA256: 8bf600f7e2f34b657cb0b4d6e30d16ad99384e1edd577f951c27bdaecf97f5c8
+Section: 修复与兼容
+Description: Stop AirDrop from automatically installing .ipa files
+Author: iCraze
+Name: Fuck Off AirDrop
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.icraze.fuckoffairdrop-arm64e.json
+
 Package: com.icraze.keepmyjb
 Version: 1.1
 Architecture: iphoneos-arm64
@@ -10670,6 +10812,57 @@ Description: 隐藏“设置-通用-软件更新” & “设置-通用-传输或
 Author: iCraze
 Name: 隐藏系统更新窗口
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.icraze.keepmyjb-arm64e.json
+
+Package: com.icraze.nosettingsads
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.icraze.nosettingsads_1.0_iphoneos-arm.deb
+Size: 3970
+MD5sum: c1692489e2e5378ea7c7a038754c52b8
+SHA1: cc89c4fdc0419c4d7077c2a5127b8da5e77121a3
+SHA256: bdaa0bcf0dfcf75934ff513940c5006817746f5eb956a1eaed73e2085d15c50d
+Section: 系统工具
+Description: Remove iCloud ads from the Settings app
+Author: iCraze
+Name: NoSettingsAds
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.icraze.nosettingsads-arm.json
+
+Package: com.icraze.nosettingsads
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.icraze.nosettingsads_1.0_iphoneos-arm64.deb
+Size: 4054
+MD5sum: d0c91ae5696aedeca8588844a7404959
+SHA1: 8a155fdc72f128db3850c5c2c28ee4f949c39c37
+SHA256: df6ee8471aa2e52d56dc7dd5aa96620c82eccb48198f12c3ccaceb0c3e26fa04
+Section: 系统工具
+Description: Remove iCloud ads from the Settings app
+Author: iCraze
+Name: NoSettingsAds
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.icraze.nosettingsads-arm64.json
+
+Package: com.icraze.nosettingsads
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.icraze.nosettingsads_1.0_iphoneos-arm64e.deb
+Size: 3678
+MD5sum: 1e483689f30e84b5917a704411578831
+SHA1: 76bf5e4c8b7409de997787a56cdfcbd37b0fc5cb
+SHA256: 5b7be06b8e09d15ca261cf133ffb49edd032b5fef28db3df2aca0a3dae53c7c2
+Section: 系统工具
+Description: Remove iCloud ads from the Settings app
+Author: iCraze
+Name: NoSettingsAds
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.icraze.nosettingsads-arm64e.json
 
 Package: com.iface360.pandabeautyloader
 Version: 1.2.0
@@ -19063,6 +19256,46 @@ Author: zqbb
 Name: Hello Snapper3
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.zqbb.savephotos-arm64e.json
 
+Package: cz.kolbi.appenumguard
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: Kolbicz
+Installed-Size: 168
+Depends: firmware (>= 15.0), firmware (<< 18.5)
+Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Filename: debs/cz.kolbi.appenumguard_1.2_iphoneos-arm64.deb
+Size: 4262
+MD5sum: b175e1b0e0c7a280685e75be68a6c34d
+SHA1: dcf52cddd537b429da6ec20e88361093c74e9a13
+SHA256: f416d9b7db95c566312f65d590a9a919124dd195d6fe8d2118287b11a76f34da
+Section: 桌面美化
+Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
+Author: Kolbicz
+Name: AppEnumGuard
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cz.kolbi.appenumguard-arm64.json
+
+Package: cz.kolbi.appenumguard
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: Kolbicz
+Installed-Size: 72
+Depends: firmware (>= 15.0), firmware (<< 18.5)
+Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Filename: debs/cz.kolbi.appenumguard_1.2_iphoneos-arm64e.deb
+Size: 3454
+MD5sum: d4c47d024f6d15e94a7f2a3391ef35bb
+SHA1: eade2a1f5439ca34b59b54eaf32c48c81b6e3ef5
+SHA256: 677d5c336a3d5ffab42c475677af85b53531133745d1e4345586aa9fef0c17e8
+Section: 桌面美化
+Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
+Author: Kolbicz
+Name: AppEnumGuard
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/cz.kolbi.appenumguard-arm64e.json
+
 Package: daniel.batman
 Version: 0.0.2-1+debug
 Architecture: iphoneos-arm64e
@@ -19189,6 +19422,75 @@ Description: Run App Store apps that need a newer iOS, up to iOS 18.
 Author: px86
 Name: Encore Lite
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm64.json
+
+Package: dev.px86.encore-lite
+Version: 0.5.7
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17653
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite-0.5.7-rootful.deb
+Size: 2973596
+MD5sum: 8fb25358d3db0f45a103f7cf6946d29c
+SHA1: b6db5ebd628f1c2a9e28931004f05e9ad9a3867d
+SHA256: e726e9baf1cd8659322a0ca2342f4ba960f5a9875be14909b569f3a2a1a631df
+Section: 依赖库
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm.json
+
+Package: dev.px86.encore-lite
+Version: 0.5.7
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite-0.5.7-rootless.deb
+Size: 5911164
+MD5sum: fc61f94ab7c76d5c6d4d281a66ff2cce
+SHA1: 94218ceb29b0f62a797270fb57333e778d155e58
+SHA256: d75c426a89696a33506420566068f70b2675abc5e50a18ad80e0a5e72a85398c
+Section: 依赖库
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm64.json
+
+Package: dev.px86.encore-lite
+Version: 0.5.7
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 44034
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite-0.5.7-roothide.deb
+Size: 5910260
+MD5sum: f5dff74687ef9b6c255d1e117810aa20
+SHA1: 6a5cf60bc64429c8e087e847b5cb7aac4b3858a0
+SHA256: 6c9b4805ff697f97de2dd52aa789cc10e1bf8180fe71639eded3ea7d0f971985
+Section: 依赖库
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/dev.px86.encore-lite-arm64e.json
 
 Package: dylv.liquidass.zh-hans
 Version: 0.0.9a
