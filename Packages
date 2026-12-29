@@ -10269,6 +10269,57 @@ Author: DyKit
 Name: DyKit
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dyins.tweak-arm64e.json
 
+Package: com.dykit.douyin
+Version: 1.3.1-fix7
+Architecture: iphoneos-arm
+Maintainer: DyKit
+Installed-Size: 24232
+Depends: mobilesubstrate
+Filename: debs/DyKit-v1.3.1-rootful.deb
+Size: 12122538
+MD5sum: 408fa3525618366f0e8283a1b8222cb6
+SHA1: cc9f6134e6f4f4f51b6e63689701b08e0e89107e
+SHA256: 0985f8f4c48dd15af5496d0ee174d90201ca6a50565903d8f657037607d3800b
+Section: 抖音插件
+Description: DyKit 抖音增强插件 (有根 / fix7)
+Author: DyKit
+Name: DyKit
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dykit.douyin-arm.json
+
+Package: com.dykit.douyin
+Version: 1.3.1-fix7
+Architecture: iphoneos-arm64
+Maintainer: DyKit
+Installed-Size: 24232
+Depends: mobilesubstrate
+Filename: debs/DyKit-v1.3.1-rootless.deb
+Size: 12122564
+MD5sum: 588300436b9f420987e6772156c533ac
+SHA1: b321e7ae2108335581a16aa0ed3d5f63553f61c2
+SHA256: a6aa20149b7ec8b8cea9f0fcb6df552a54a9e44bf59f23891b0b5bca55069c1e
+Section: 抖音插件
+Description: DyKit 抖音增强插件 (无根 / fix7)
+Author: DyKit
+Name: DyKit
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dykit.douyin-arm64.json
+
+Package: com.dykit.douyin
+Version: 1.3.1-fix7
+Architecture: iphoneos-arm64e
+Maintainer: DyKit
+Installed-Size: 24232
+Depends: mobilesubstrate
+Filename: debs/DyKit-v1.3.1-roothide.deb
+Size: 12122540
+MD5sum: 706fadfd0e878a8debcfc6ee0d6305dd
+SHA1: 486aa5f3c571d270aebda7951a90d7790a88399b
+SHA256: 9113cc1975b6e87c51321e4b72920f46c0b5240a4c5fc249324f47650363e5b2
+Section: 抖音插件
+Description: DyKit 抖音增强插件 (隐根 / fix7)
+Author: DyKit
+Name: DyKit
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.dykit.douyin-arm64e.json
+
 Package: com.edge.siri
 Version: 3.1.1-9
 Architecture: iphoneos-arm64
