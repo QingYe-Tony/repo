@@ -19857,6 +19857,25 @@ Author: junhong
 Name: 番茄净化
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/fanqiefn.json
 
+Package: fanqiefn
+Version: 3.6.3
+Architecture: iphoneos-arm64
+Maintainer: junhong
+Installed-Size: 7588
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/番茄净化_3.6.3_rootless.deb
+Size: 3427952
+MD5sum: fd7c5cf515b6bd83128bd083829ae83b
+SHA1: 3537cabd825da9dacec2f095cbff11aed1f355f1
+SHA256: d72849e9d180536a241ee788d66d40e6965fd19b69701de845e3b58fb2078a59
+Section: 视频与社交 App
+Homepage: https://fanqie.weiaifadian.com
+Icon: https://repo.qingye-repo.workers.dev/icons/fanqiefn.png
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Author: junhong
+Name: 番茄净化
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/fanqiefn.json
+
 Package: fanqiefn.roothide
 Version: 3.5.3
 Architecture: iphoneos-arm64e
@@ -19893,6 +19912,28 @@ Size: 2119756
 MD5sum: 58d86a5a21631975e511430cd9481557
 SHA1: 17be9c2f4dbfe14e83b5629e582b0703e8ea62b2
 SHA256: a02f6fcb53e6c679c4bc9da1b3cfece0277e3cd740c8df2a6b00f6f30ff9d106
+Section: 视频与社交 App
+Homepage: https://fanqie.weiaifadian.com
+Icon: https://repo.qingye-repo.workers.dev/icons/fanqiefn.roothide.png
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Author: junhong
+Name: 番茄净化 (Roothide)
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/fanqiefn.roothide.json
+
+Package: fanqiefn.roothide
+Version: 3.6.3
+Architecture: iphoneos-arm64e
+Maintainer: junhong
+Installed-Size: 7588
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: fanqiefn
+Replaces: fanqiefn
+Provides: fanqiefn
+Filename: debs/番茄净化_3.6.3_roothide.deb
+Size: 3446312
+MD5sum: 71867b96753b1cb1c64ebb74a0737d80
+SHA1: c959e6660134144d660ebc1fceb6d82cfdccb49e
+SHA256: 5ba51c8a9c3177b7f2027c9d609b07d6409a472231ebd794bae396a60da81a6c
 Section: 视频与社交 App
 Homepage: https://fanqie.weiaifadian.com
 Icon: https://repo.qingye-repo.workers.dev/icons/fanqiefn.roothide.png
