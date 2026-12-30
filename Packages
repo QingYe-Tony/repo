@@ -11883,6 +11883,63 @@ Author: iosdump
 Name: SHELLX
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.iosdump.shellx-arm64e.json
 
+Package: com.iosdump.shellx
+Version: 12.0
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 11788
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Filename: debs/com.iosdump.shellx_12.0_iphoneos-arm.deb
+Size: 3052752
+MD5sum: a1e8d0a470581cef251a5b8b8ce8482f
+SHA1: e85404f691662aa91bebebcc518f2ad92a8151c5
+SHA256: 4a15f323eb4f3a2efd5a8b4be59e16c8724ced2e514f0448fcc14812b1d33d26
+Section: 截图与标注
+Icon: https://repo.qingye-repo.workers.dev/icons/com.iosdump.shellx.png
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.iosdump.shellx-arm.json
+
+Package: com.iosdump.shellx
+Version: 12.0
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Installed-Size: 11788
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Filename: debs/com.iosdump.shellx_12.0_iphoneos-arm64.deb
+Size: 3057168
+MD5sum: 933fb18a6927e4bba33e6c70aae03d7d
+SHA1: a765b2c02fa6dad07c67319cd8f8f6424ebce3db
+SHA256: 43267a0e4c3faba5ffa6d061d320ec96a594b4007864eee8ecb23abc10eef076
+Section: 截图与标注
+Icon: https://repo.qingye-repo.workers.dev/icons/com.iosdump.shellx.png
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.iosdump.shellx-arm64.json
+
+Package: com.iosdump.shellx
+Version: 12.0
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 11756
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Filename: debs/com.iosdump.shellx_12.0_iphoneos-arm64e.deb
+Size: 3057438
+MD5sum: d15d781cefbdf7005a71085f89065483
+SHA1: 34f9b4d75986d6fa85021ff46b910a6e9baf90b6
+SHA256: d00b953b768ec95e2d032721ab8f819fdc87f66b8331126780f4c847911626fb
+Section: 截图与标注
+Icon: https://repo.qingye-repo.workers.dev/icons/com.iosdump.shellx.png
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Author: iosdump
+Name: SHELLX
+SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.iosdump.shellx-arm64e.json
+
 Package: com.iosdump.tslite
 Version: 2.1.1
 Architecture: iphoneos-arm64
