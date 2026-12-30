@@ -15409,18 +15409,18 @@ Name: Clippa
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.mlgm.clippa-arm64e.json
 
 Package: com.qy.mlgm.clippa
-Version: 4.9.1.10
+Version: 4.9.1.13
 Architecture: iphoneos-arm64
 Maintainer: mlgm
 Installed-Size: 46372
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
 Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
-Filename: debs/com.qy.mlgm.clippa_4.9.1.10_iphoneos-arm64.deb
-Size: 37179476
-MD5sum: 023132428e46c54b65c907cc297e7c53
-SHA1: b3edc50074054d4fa81abac299807a1a5b9a3c75
-SHA256: e46aacf24854d7c5a20e5a50d6b46ad229e9a02c80c99679016169182d969db6
+Filename: debs/com.qy.mlgm.clippa_4.9.1.13_iphoneos-arm64.deb
+Size: 37177368
+MD5sum: 197b5ab1a18c30bee2b04f85a062b1d3
+SHA1: fdbde698d61895bf01df60add3facc656f3ac5cd
+SHA256: b937595ccbdaa3301e1cd0b32ab967df771e70665e689747fcdccfd49487135b
 Section: 后台与内存
 Priority: optional
 Description: 截图与悬浮贴图工具。清野二改
@@ -15430,7 +15430,7 @@ Name: Clippa
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.mlgm.clippa-arm64.json
 
 Package: com.qy.mlgm.clippa
-Version: 4.9.1.10
+Version: 4.9.1.13
 Architecture: iphoneos-arm64e
 Maintainer: mlgm
 Installed-Size: 46432
@@ -15438,11 +15438,11 @@ Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
 Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
-Filename: debs/com.qy.mlgm.clippa_4.9.1.10_iphoneos-arm64e.deb
-Size: 37192880
-MD5sum: 9f834892aee1d3c89bd2911ec31a7d33
-SHA1: e5d9433a76c73d3231b7a9074f72937b8411241b
-SHA256: 48a9e60e7576b21bfa869c96e1ce5d3ff193368414c37df23a87042f76332604
+Filename: debs/com.qy.mlgm.clippa_4.9.1.13_iphoneos-arm64e.deb
+Size: 37192100
+MD5sum: c0b4a446d43aed72b477a06eef47094a
+SHA1: da68d4ec653f0e8029c9523774fbb64c6eb30498
+SHA256: 44aece547e2e80a52fc7a91c658163d12fd9918105a8def767cbfb48bf61d9b8
 Section: 后台与内存
 Priority: optional
 Description: 截图与悬浮贴图工具。清野二改
