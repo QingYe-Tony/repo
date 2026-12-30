@@ -15409,18 +15409,18 @@ Name: Clippa
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.mlgm.clippa-arm64e.json
 
 Package: com.qy.mlgm.clippa
-Version: 4.9.1.8
+Version: 4.9.1.10
 Architecture: iphoneos-arm64
 Maintainer: mlgm
-Installed-Size: 46356
+Installed-Size: 46372
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
 Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
-Filename: debs/com.qy.mlgm.clippa_4.9.1.8_iphoneos-arm64.deb
-Size: 37182956
-MD5sum: 190bb5678d9e2ebac37990110dbfeecb
-SHA1: 9f5142b20ffeb55a548e5d4c055c941ed8ee0f86
-SHA256: 3418cace081c92c4f06310cb6fdb545483ce31023bd2769cf80a2cb5dfd762c9
+Filename: debs/com.qy.mlgm.clippa_4.9.1.10_iphoneos-arm64.deb
+Size: 37179476
+MD5sum: 023132428e46c54b65c907cc297e7c53
+SHA1: b3edc50074054d4fa81abac299807a1a5b9a3c75
+SHA256: e46aacf24854d7c5a20e5a50d6b46ad229e9a02c80c99679016169182d969db6
 Section: 后台与内存
 Priority: optional
 Description: 截图与悬浮贴图工具。清野二改
@@ -15430,19 +15430,19 @@ Name: Clippa
 SileoDepiction: https://repo.qingye-repo.workers.dev/sileodepiction/com.qy.mlgm.clippa-arm64.json
 
 Package: com.qy.mlgm.clippa
-Version: 4.9.1.8
+Version: 4.9.1.10
 Architecture: iphoneos-arm64e
 Maintainer: mlgm
-Installed-Size: 46416
+Installed-Size: 46432
 Pre-Depends: rootless-compat (>= 0.9)
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
 Replaces: com.mlgm.clippa, com.mlgm.clippa.shells, com.qy.mlgm.clippa.longengine, com.ntonia.scrollshotcc
-Filename: debs/com.qy.mlgm.clippa_4.9.1.8_iphoneos-arm64e.deb
-Size: 37194372
-MD5sum: 57e9563a520de51f0acec6228cd53f0b
-SHA1: 548510d1c64bfc7cf93752793340e1a60ddf32f7
-SHA256: 8bf592fc9ae806c970f2d851df0c274bc91074e6b63b1cb636a367f4ad89f22f
+Filename: debs/com.qy.mlgm.clippa_4.9.1.10_iphoneos-arm64e.deb
+Size: 37192880
+MD5sum: 9f834892aee1d3c89bd2911ec31a7d33
+SHA1: e5d9433a76c73d3231b7a9074f72937b8411241b
+SHA256: 48a9e60e7576b21bfa869c96e1ce5d3ff193368414c37df23a87042f76332604
 Section: 后台与内存
 Priority: optional
 Description: 截图与悬浮贴图工具。清野二改
